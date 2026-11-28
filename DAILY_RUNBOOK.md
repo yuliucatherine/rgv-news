@@ -286,3 +286,12 @@ YouTube Shorts were the reverse: Starship footage led (1,401 and 1,109), local t
   and fresh Blender angles when stock runs low.
 - ElevenLabs credits (owner, Nov 28, 2026): about 6,000-7,500 per episode. If a generation fails for lack of credits,
   stop new narration, tell the owner, and wait for the monthly reset; keep Shorts going from rendered stock meanwhile.
+
+## Show the real site, say the real status (viewer correction, Nov 28, 2026)
+A viewer correctly pointed out that our SpaceX data center coverage (Ep 5, Short s38) showed the Starbase launch and
+production sites, while the 444-acre data center site is near the Port of Brownsville, and said SpaceX "wants to build"
+it when construction was already underway.
+- Before showing a place for a project, confirm where the project actually is. If the exact site isn't sourced, show the
+  general area and label it as the area (no pin), never a nearby landmark that viewers will read as the site.
+- Re-check status (proposed / approved / under construction) on the day of scripting, and say it plainly.
+- When a viewer catches a real error: thank them, correct it in a pinned comment, and fix any not-yet-posted content.

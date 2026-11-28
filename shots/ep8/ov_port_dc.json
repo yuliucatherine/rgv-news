@@ -1,0 +1,16 @@
+{
+ "frames_dir": "demo/ep3/channel_frames",
+ "labels_json": "demo/ep3/channel_frames/labels.json",
+ "out_mp4": "demo/ep8/v_port_dc.mp4",
+ "fps_in": 24,
+ "labels_from": 0.12,
+ "callouts": [
+  {
+   "text": "Port of Brownsville area",
+   "sub": "SpaceX's 444-acre data center site is nearby \u00b7 under construction",
+   "start": 1.0,
+   "end": 9.8
+  }
+ ],
+ "credit": "Imagery: USGS The National Map \u00b7 Elevation: AWS Terrain Tiles"
+}
