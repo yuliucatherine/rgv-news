@@ -76,8 +76,8 @@ published it, and a "110 billion" regional total is described only as a headline
 (RGV Business Journal, Nov 23, 2026)
 **N19:** Court records show steep drops in revenue and heavy debt on their trucks, and the report points to immigration changes, record diesel prices and a sluggish economy. Across the Valley, business bankruptcies doubled last year, from sixty-two to a hundred twenty-seven.
 (RGV Business Journal, Nov 23, 2026 and Mar 7, 2026)
-**N20:** And this week, a new risk reached the ranches. Texas animal health officials confirmed New World screwworm in cattle in Hidalgo County on November twenty-first, then in Cameron County, and put parts of Cameron, Hidalgo and Willacy counties under animal movement restrictions.
-(Texas Animal Health Commission order, Nov 23, 2026; RGV Business Journal, Nov 24 and Nov 26, 2026)
+**N20:** And this month, a new risk reached the ranches. Federal and state officials confirmed New World screwworm in cattle in Hidalgo County on November eighteenth, and in Cameron County about a week later. Texas has put animal movement restrictions on parts of the Valley.
+(USDA and Texas Animal Health Commission via KRGV, Nov 18 and Nov 24, 2026; RGV Business Journal, Nov 24, 2026. Corrected Nov 28: first Hidalgo case was Nov 18, not Nov 21)
 **N21:** For ranch land and the lenders behind it, that's a new line on the risk list, at least until the quarantine lifts.
 
 ## PART 5: WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS

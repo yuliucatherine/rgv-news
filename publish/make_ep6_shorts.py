@@ -13,7 +13,7 @@ S = [
   "South Padre Island has one road in and out, the Queen Isabella Causeway. TxDOT has narrowed a second causeway to two routes, about 8 miles across the Laguna Madre, and estimates it could cost up to $1 billion and take 5 to 6 years to build. There's no construction start date yet.",
   "Sources: TxDOT; KRGV (Nov 2025). 3D flyovers over USGS imagery. Photos: G. Lamar, CC BY 2.0; Shannon247, public domain.", "Inspired",
   ["South Padre Island", "second causeway", "Queen Isabella Causeway", "TxDOT", "Port Isabel", "Texas"], "#SouthPadreIsland #TxDOT #RioGrandeValley #RealEstate #Texas"),
- ("s52_donna_100_trucks", "2026-12-03T14:20:00", "100 trucks an hour are coming to the Donna bridge",
+ ("s52_donna_100_trucks", "2026-12-03T14:20:00", "Donna bridge plan: up to 100 trucks an hour",
   "A $62 million project at the Donna bridge would put U.S. and Mexican inspectors in one facility with six dedicated lanes, handling up to 100 trucks an hour once finished before the end of 2028. But the toll-free, 13-mile International Bridge Trade Corridor behind it has hit a funding snag.",
   "Source: RGV Business Journal (Feb 26, 2026). 3D flyover and aerials over USGS imagery; map: U.S. Census TIGER. Photo: Congressman Ruben Hinojosa, public domain.", "Industrial Cinematic",
   ["Donna bridge", "trade corridor", "trucks", "Hidalgo County", "Pharr", "Texas"], "#Donna #Pharr #Trade #RioGrandeValley #Texas"),

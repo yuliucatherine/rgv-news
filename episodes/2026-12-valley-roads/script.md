@@ -91,6 +91,6 @@ Legend: **NARRATION** (James) · *ON SCREEN* · [VISUAL] · (SOURCE)
 ## Short hook lines (one standalone sentence each, recorded separately)
 - "Ten times the traffic on the only road to Starbase, and the fix isn't even out for bids yet."
 - "South Padre Island has one bridge. A second one could cost a billion dollars."
-- "A hundred trucks an hour are coming to the Donna bridge. The truck road behind it is stuck."
+- "A planned upgrade at the Donna bridge could handle up to a hundred trucks an hour. The truck road behind it is stuck."
 - "The Valley has three truck corridors, and none of them connect."
 - "The Rio Grande Valley's interstates still don't connect to the rest of America."

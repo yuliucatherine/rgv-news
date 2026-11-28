@@ -8,7 +8,7 @@ CHAPTERS
 2:07 Part 2: The jobs on the ground
 3:16 Part 3: Why the paychecks lag
 4:39 Part 4: The cracks to watch
-5:35 Part 5: What it means for builders, buyers and lenders
+5:34 Part 5: What it means for builders, buyers and lenders
 
 SOURCES
 - Federal Reserve Bank of Dallas: Rio Grande Valley Economic Indicators, first, second and third quarter 2026; Texas Employment Forecast (Oct 19 and Nov 23, 2026)
@@ -21,7 +21,7 @@ SOURCES
 - RGV Business Journal (Mar 7, 2026): Rio Grande Valley business bankruptcies doubled in 2025
 - RGV Business Journal (Nov 24 and Nov 26, 2026): New World screwworm cases in Hidalgo and Cameron counties
 - RGV Business Journal (Nov 25, 2026): Valley sales tax revenue through October (Texas Comptroller)
-- Texas Animal Health Commission: Executive Director Order on New World screwworm, Cameron, Hidalgo and Willacy counties (Nov 23, 2026)
+- USDA and Texas Animal Health Commission via KRGV (Nov 18 and Nov 24, 2026): first New World screwworm cases in Hidalgo and Cameron counties
 - NextDecade: Third Quarter 2026 Business Update (Oct 29, 2026)
 - KSAT, Cameron County (Jun 2026); USNI News and Defense News (Jul 2026): Saronic Port Alpha
 - Strategic Partnerships Inc.; San Antonio Express-News (Nov 2026): regional project tallies

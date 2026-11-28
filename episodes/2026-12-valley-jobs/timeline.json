@@ -262,7 +262,7 @@
       "label": "Rio Grande LNG · NextDecade",
       "big": "~80%",
       "lines": [
-       "Trains 1 and 2 complete, September 2026",
+       "Trains 1 and 2 built, as of September 2026",
        "first LNG expected Q2 2027"
       ],
       "accent": "teal"
@@ -880,11 +880,11 @@
     {
      "card": {
       "type": "stat",
-      "label": "New World screwworm",
-      "big": "3 COUNTIES",
+      "label": "New World screwworm in cattle",
+      "big": "HIDALGO + CAMERON",
       "lines": [
-       "first Hidalgo County detection, Nov 21",
-       "parts of Cameron, Hidalgo and Willacy restricted"
+       "first Hidalgo case Nov 18 · first Cameron case Nov 24",
+       "animal movement restrictions in parts of the Valley"
       ],
       "accent": "orange"
      },
@@ -895,7 +895,7 @@
     0.15,
     0.3
    ],
-   "credit": "Sources: Texas Animal Health Commission order, Nov 23, 2026; RGV Business Journal, Nov 24 and 26, 2026"
+   "credit": "Sources: USDA and Texas Animal Health Commission via KRGV, Nov 18 and 24, 2026; RGV Business Journal, Nov 24, 2026"
   },
   {
    "narr": "n21",

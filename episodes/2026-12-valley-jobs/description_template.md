@@ -16,7 +16,7 @@ SOURCES
 - RGV Business Journal (Mar 7, 2026): Rio Grande Valley business bankruptcies doubled in 2025
 - RGV Business Journal (Nov 24 and Nov 26, 2026): New World screwworm cases in Hidalgo and Cameron counties
 - RGV Business Journal (Nov 25, 2026): Valley sales tax revenue through October (Texas Comptroller)
-- Texas Animal Health Commission: Executive Director Order on New World screwworm, Cameron, Hidalgo and Willacy counties (Nov 23, 2026)
+- USDA and Texas Animal Health Commission via KRGV (Nov 18 and Nov 24, 2026): first New World screwworm cases in Hidalgo and Cameron counties
 - NextDecade: Third Quarter 2026 Business Update (Oct 29, 2026)
 - KSAT, Cameron County (Jun 2026); USNI News and Defense News (Jul 2026): Saronic Port Alpha
 - Strategic Partnerships Inc.; San Antonio Express-News (Nov 2026): regional project tallies

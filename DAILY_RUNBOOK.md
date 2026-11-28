@@ -313,3 +313,11 @@ it when construction was already underway.
    - Stat cards, kinetic text, headlines, thumbnails, Short hooks and covers must say the same thing as the narration.
 4. **Captions and titles match too.** Post text, titles and hooks are checked against the claims sheet before scheduling.
 Short re-cuts inherit their episode's claims sheet, plus a check that the hook line and the picture under it are accurate.
+
+### Accuracy gate additions (audit, Nov 28, 2026)
+- Capacity is not a forecast: say "could handle up to", never "are coming", for design capacity.
+- "Planned" is wrong for anything already under construction; check status the day you record.
+- Relative time words ("this week", "this fall", "just") must match the source date on the day the video posts, not the day it's written. RGV Business Journal URLs are /news/DD/MM/YYYY/.
+- Maps: every marker sits where the thing actually is; label approximate sites "(approx.)"; never reuse a launch-site marker for a different SpaceX facility; check for overlapping labels.
+- Short hooks get the same check as the episode: county, status and numbers must match the claims sheet, and the hook picture must be in the place the hook names.
+- Full audit and the fixes made: audit/AUDIT_REPORT_2026-11-28.md.
