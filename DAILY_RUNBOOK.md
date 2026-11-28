@@ -295,3 +295,21 @@ it when construction was already underway.
   general area and label it as the area (no pin), never a nearby landmark that viewers will read as the site.
 - Re-check status (proposed / approved / under construction) on the day of scripting, and say it plainly.
 - When a viewer catches a real error: thank them, correct it in a pinned comment, and fix any not-yet-posted content.
+
+## Accuracy gate (owner rule, Nov 28, 2026): nothing is rendered or posted until all four checks pass
+1. **Claims sheet.** Every script gets `episodes/<ep>/claims.md`: one row per factual claim (number, date, place, status,
+   quote, attribution) with the source and the date it was verified. A claim with no source, or with sources that
+   disagree, is cut or stated as a range with both sources named. Re-verify status claims (proposed / approved /
+   under construction / open) on the day of recording; things move.
+2. **Say it so it can't be misheard.** The voiceover names exactly what is being claimed and where:
+   - Status words are explicit: "is building", "has proposed", "approved but not funded", "under construction".
+   - Places are specific when it matters: "near the Port of Brownsville, inside Starbase city limits", not "at Starbase".
+   - Numbers say what they count and where they come from: "county estimates", "annualized", "by one count".
+   - Anything easy to confuse is spelled out (two different tax deals, two different LNG terminals, metro vs. city).
+3. **Picture matches the words.** For every block, check what is on screen while each claim is spoken:
+   - A place, label, pin or map shown during a claim must be the place the claim is about. If the exact site isn't
+     sourced, show the general area labeled as the area, or a neutral card, never a nearby landmark.
+   - Labels baked into flyovers ("Starbase launch site", "LNG site") must not sit under narration about a different site.
+   - Stat cards, kinetic text, headlines, thumbnails, Short hooks and covers must say the same thing as the narration.
+4. **Captions and titles match too.** Post text, titles and hooks are checked against the claims sheet before scheduling.
+Short re-cuts inherit their episode's claims sheet, plus a check that the hook line and the picture under it are accurate.
