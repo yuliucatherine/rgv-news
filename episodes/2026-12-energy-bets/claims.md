@@ -52,3 +52,9 @@ Written before the script (Nov 29). Status, forecast and time-word rows must be 
 | h09 | resolutions against LNG plans since 2015 (Port Isabel, SPI, Laguna Madre Water District) | fact | Pulitzer Center / Texas Standard | 2026-11-29 |
 | h10 | AFR shares ownership with Element Fuels (took over Dec 2025) | fact | Inside Climate News Mar 12, 2026; news reports | 2026-11-29 |
 | h10 | s80 hook shows map seconds 2.5-7.0 only: Port of Brownsville (refinery planned) pin; the Rio Grande LNG pin appears at 7.2 s, after the hook ends | visual-ok | - | 2026-11-29 |
+| n05s | Trains 4 and 5 FIDs Sep 9 and Oct 16, 2025, ~$6.7B each; completion H2 2030 and H1 2031; Train 6 in FERC pre-filing | status-word | NextDecade Train 4 8-K (SEC); Rigzone Oct 17, 2025; JPT; NextDecade Train 6 page | 2026-11-29 |
+| n05s | 'last year' = 2025 | time-word | as above | 2026-11-29 |
+| n05s | completion around 2030-2031 | forecast | as above | 2026-11-29 |
+| n14s | Same ownership as Element Fuels (AFR took over Dec 2025); groundbreaking announced for April 2026, not confirmed; mid-Oct Morgan Stanley still raising; TCEQ extended start-of-construction deadline to Oct 19, 2027 | status-word | Inside Climate News Mar 12, 2026; KRGV; Reuters via Energy Connects (Oct 2026); BIC Magazine (Nov 1, 2026, still raising; mech. completion late 2028); TCEQ via news (Feb 26, 2026) | 2026-11-29 |
+| n20s | Port Isabel, South Padre Island and Laguna Madre Water District resolutions against LNG since 2015; Texas LNG timeline stretched by litigation | fact | Pulitzer Center / Texas Standard; MyRGV Nov 20, 2026 | 2026-11-29 |
+| n14s | 'now requires' = permit deadline as extended Feb 2026 | time-word | TCEQ via news (Feb 26, 2026) | 2026-11-29 |
