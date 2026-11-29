@@ -4,3 +4,5 @@ s73_pharr_fast_lanes uploaded 2026-11-29T17:33:31Z (superseded: re-render pendin
 s74_reynosa_2500_jobs uploaded 2026-11-29T17:33:33Z
 s79_coastal_opposition uploaded 2026-11-29T17:41:34Z
 s80_refinery_same_owners uploaded 2026-11-29T17:41:36Z
+s69_lng_7500_to_700 uploaded 2026-11-29T17:43:59Z (v2, fixed)
+s70_screwworm_ranches uploaded 2026-11-29T17:44:01Z (v2, fixed)
