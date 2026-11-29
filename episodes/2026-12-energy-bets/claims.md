@@ -1,0 +1,45 @@
+# Episode 9 claims sheet (Brownsville's energy bets). Post date: Thu Dec 3, 2026, 5:00 PM CT
+Written before the script (Nov 29). Status, forecast and time-word rows must be re-checked within 3 days of posting.
+
+| id | claim | status | source (with date) | checked |
+|---|---|---|---|---|
+| n00 | Three energy projects on the Brownsville Ship Channel within a few miles; one LNG plant expects first gas by year end; one has permits and buyers but no FID; refinery still raising money | status-word | NextDecade Q3 2026 update (Oct 29); MyRGV Nov 20, 2026; Reuters via Energy Connects (Oct 2026) | 2026-11-29 |
+| n00 | 'before the end of this year' = 2026 | time-word | NextDecade Q3 2026 update | 2026-11-29 |
+| n00 | first gas before year end | forecast | NextDecade Q3 2026 update; LNG Prime Oct 30, 2026 | 2026-11-29 |
+| n01 | Only one (Rio Grande LNG) has full financing to build | status-word | NextDecade FIDs Phase 1 (2023), Train 4 (Sep 9, 2025), Train 5 (Oct 16, 2025); no Texas LNG FID found; refinery raise ongoing Oct 2026 | 2026-11-29 |
+| n01 | 'right now' = as of Nov 29, 2026 | time-word | as above | 2026-11-29 |
+| n02 | (framing) | none | - | - |
+| n03 | Rio Grande LNG on the north side of the ship channel between the Port of Brownsville and Port Isabel; five trains approved, ~30 MTPA | status-word | NextDecade project page; Rigzone Oct 17, 2025 (~30 MTPA with Train 5); NS Energy / LNG Industry (location) | 2026-11-29 |
+| n04 | Trains 1-2 ~80% (79.7%) complete Sept 30; Bay Runner pipeline in service Q3 2026; first gas expected by YE 2026; first LNG Q2 2027 | forecast | NextDecade Q3 2026 update via Downstream Calendar, LNG Prime; SEC 10-Q | 2026-11-29 |
+| n04 | 'this year' = 2026 | time-word | as above | 2026-11-29 |
+| n05 | Trains 4 and 5 FIDs Sep 9 and Oct 16, 2025, ~$6.7B each; completion H2 2030 and H1 2031; Train 6 in FERC pre-filing | status-word | NextDecade Train 4 8-K (SEC); Rigzone Oct 17, 2025; JPT; NextDecade Train 6 page | 2026-11-29 |
+| n05 | 'last year' = 2025 | time-word | as above | 2026-11-29 |
+| n05 | completion around 2030-2031 | forecast | as above | 2026-11-29 |
+| n06 | NextDecade documents give peak construction of 5,500 and 7,500; mostly local; ~700 permanent jobs | estimate | NextDecade one-pager (Apr 2026) and project page | 2026-11-29 |
+| n06 | 'once the plant runs' ~700 jobs | forecast | NextDecade project page | 2026-11-29 |
+| n07 | Cameron County approved a Chapter 312 abatement for Rio Grande LNG; Point Isabel ISD rejected its school tax deal in 2016 | status-word | Inside Climate News, Mar 3, 2026; TPR, Jan 10, 2024 | 2026-11-29 |
+| n08 | Texas LNG, a smaller export terminal on the same ship channel, developer Glenfarne | fact | Glenfarne; MyRGV; Canary Media | 2026-11-29 |
+| n09 | Fully contracted incl. 20-yr RWE SPA (Jan 2026); ~$5.7B bank debt group (Feb 2026); $500M from HPS/BlackRock funds (Jul 14, 2026); limited notice to proceed to Kiewit (Jul 2, 2026): engineering, long-lead equipment, geotechnical | status-word | Glenfarne releases; P&GJ Feb and Jul 2026; Business Wire Jul 2, 2026; LNG Industry Jul 6, 2026 | 2026-11-29 |
+| n10 | FID had been targeted for Q2 2026; no FID announcement found as of Nov 29; Nov 20 asked FERC to extend the Feb 10, 2027 export deadline citing prolonged litigation; said in Feb production around 2030 | status-word | Texas LNG update Jul 2, 2026; MyRGV Nov 20, 2026; OGJ | 2026-11-29 |
+| n10 | 'this year' = 2026; 'late November' | time-word | as above | 2026-11-29 |
+| n10 | production around 2030 | forecast | MyRGV Nov 20, 2026 (company statement, Feb 2026) | 2026-11-29 |
+| n11 | County abatement for Texas LNG approved 2024 (4-1); Point Isabel ISD rejected $160M tax break Mar 2, 2026; ~110 permanent jobs in state filing | status-word | LNG Prime (Jun 2024); KRGV and Inside Climate News, Mar 2026; Texas Comptroller JETI J0023 (Dec 2025) | 2026-11-29 |
+| n12 | March 2026: Trump announced America First Refining, billed as first new U.S. refinery in ~50 years, at the Port of Brownsville | fact | KBTX Mar 11, 2026; Port of Brownsville release | 2026-11-29 |
+| n13 | ~160,000 bpd Permian shale oil; 240 acres leased from the port; ~$4B (company); ~500 permanent jobs; operations targeted 2029; 20-yr offtake with a global buyer widely reported as Reliance (Reliance hasn't commented) | forecast | Port of Brownsville; Reuters via Energy Connects (Oct 2026); BIC Magazine; P&GJ Mar 2026; Inside Climate News Mar 12, 2026 | 2026-11-29 |
+| n13 | 'promises', 'is targeting' | status-word | as above | 2026-11-29 |
+| n14 | Same developer as Element Fuels; groundbreaking announced for April 2026, not confirmed; mid-Oct Morgan Stanley still raising; TCEQ extended start-of-construction deadline to Oct 19, 2027 | status-word | Inside Climate News Mar 12, 2026; KRGV; Reuters via Energy Connects (Oct 2026); TCEQ via news (Feb 26, 2026) | 2026-11-29 |
+| n15 | Company says civil site work has started (attributed); treat as proposal until financing closes | status-word | BIC Magazine (company statement) | 2026-11-29 |
+| n16 | RG LNG biggest phase (Trains 1-3) wraps up 2027; Trains 4-5 run toward 2031 | forecast | NextDecade (Phase 1 substantial completion 2027; Trains 4-5 2030-31) | 2026-11-29 |
+| n17 | (analysis: Texas LNG FID would start multi-year construction) | opinion | - | - |
+| n18 | (analysis) | opinion | - | - |
+| n19 | (advice) | opinion | - | - |
+| n20 | Port Isabel, South Padre Island and Laguna Madre Water District resolutions against LNG since 2015; Texas LNG timeline stretched by litigation | fact | Pulitzer Center / Texas Standard; MyRGV Nov 20, 2026 | 2026-11-29 |
+| n21 | Watch list: RG LNG first gas by YE; Texas LNG FID and extension request; refinery financing vs permit deadline | forecast | as n04, n10, n14 | 2026-11-29 |
+| n22 | (closing) | opinion | - | - |
+| h01 | Three projects on the channel; only one has the money to build | status-word | as n01 | 2026-11-29 |
+| h02 | RG LNG expects first gas by end of this year; ~700 permanent jobs once it runs | forecast | as n04, n06 | 2026-11-29 |
+| h02 | 'this year' = 2026 | time-word | as n04 | 2026-11-29 |
+| h03 | Texas LNG has buyers, banks and a contractor but no FID | status-word | as n09, n10 | 2026-11-29 |
+| h04 | First new U.S. refinery in 50 years announced for Brownsville in March; still raising money | status-word | as n12, n14 | 2026-11-29 |
+| h05 | Refinery promises 500 jobs; permit says construction must start by Oct 2027 | status-word | as n13, n14 | 2026-11-29 |
+| h06 | (framing: construction crews leave as phases finish) | forecast | as n16 | 2026-11-29 |
