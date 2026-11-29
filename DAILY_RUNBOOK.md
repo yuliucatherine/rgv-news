@@ -367,3 +367,10 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   its own claims row) rather than re-recording. Cut a repeat that adds nothing new; keep one that adds facts or a caveat.
 - A Short's burned-in source line and its caption must name a source for every fact the Short shows or says, including
   facts from reused episode blocks (s69, s74 and s75 were missing one on Nov 29; fixed before posting).
+
+## Stay neutral (owner rule, Nov 29, 2026)
+- SpaceX/Musk stories draw both fans and critics; that's why they get views. We report, we don't take sides.
+- No opinions about Musk or any public figure, and no "what if X left/collapsed" hypotheticals. Report what was
+  decided, built, spent or voted, by whom, with sources, and what it means for land, rents and loans.
+- Quote both sides only when they are on the record (e.g. a vote: who voted yes and no). Hooks and titles state facts,
+  never loaded words ("disaster", "genius", "betrayal").
