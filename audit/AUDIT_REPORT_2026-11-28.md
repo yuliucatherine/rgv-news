@@ -84,3 +84,10 @@ The owner deleted Episode 5, s38 and s40, so the pinned corrections for them are
 still linked to Episode 5; its caption now says "More Rio Grande Valley breakdowns on our YouTube channel: search RGV
 News" (posts 446716424 social, 446716563 YouTube). Already-posted Ep5 Shorts s39, s41 and s42 still carry the dead
 Episode 5 link in their captions; the owner can edit or leave them.
+
+## Update, Nov 29 (evening): Episode 9 corrected before posting
+Ep9 said Texas LNG "on November twentieth asked federal regulators for more time" and a card said "Nov 20: asked FERC".
+The request was filed Sep 28, 2026 with the U.S. Department of Energy (Federal Register notice Oct 20); Nov 20 is when
+MyRGV reported it, and FERC's own deadline (Nov 22, 2029) was set in Aug 2025. Line n10 re-recorded (351 credits),
+cards, watch list, captions (s65), sources and claims fixed; Ep9 media replaced in the scheduled post (446874427).
+Lesson: a news article's date is not the event's date. Claims rows must give the date of the event itself.

@@ -374,3 +374,6 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   decided, built, spent or voted, by whom, with sources, and what it means for land, rents and loans.
 - Quote both sides only when they are on the record (e.g. a vote: who voted yes and no). Hooks and titles state facts,
   never loaded words ("disaster", "genius", "betrayal").
+- A news story's publication date is not the date of the event (Nov 29: Ep9 said Texas LNG asked "on November
+  twentieth" because MyRGV reported it then; the filing was Sep 28, with the Energy Department, not FERC). In claims.md,
+  date the event itself and name the agency from the primary record (Federal Register, docket, filing).
