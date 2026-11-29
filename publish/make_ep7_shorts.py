@@ -10,7 +10,7 @@ S = [
   "Cameron County counts about $41.1 billion in just four projects; Rio Grande LNG alone is about $31.8 billion by the county's figures. Yet the Dallas Fed says Valley employment fell at an annualized 0.6% in the third quarter, roughly 700 jobs, while Texas and the U.S. still grew.",
   "Sources: Cameron County via RGV Business Journal (Oct 3, 2026); Federal Reserve Bank of Dallas (Q3 2026). 3D flyovers over USGS imagery. Photo: Anthony Acosta, CC BY-SA 4.0.", "Crusade - Heavy Industry",
   ["Rio Grande Valley", "jobs", "Cameron County", "Rio Grande LNG", "Brownsville", "Texas"], "#RioGrandeValley #Jobs #Brownsville #RioGrandeLNG #Texas"),
- ("s47_trucking_bankruptcies", "2026-11-29T18:20:00", "2 Valley trucking companies file bankruptcy as filings double",
+ ("s47_trucking_bankruptcies", "2026-11-29T18:20:00", "2 Valley trucking companies file for bankruptcy. Valley filings doubled in 2025",
   "Xoco Transport of Hidalgo and American Petroleum Carriers of McAllen filed for Chapter 11 protection in recent weeks, and three more carriers filed in Laredo. Court records show steep revenue drops and heavy truck debt. Valley business bankruptcies doubled last year, from 62 to 127.",
   "Sources: RGV Business Journal (Nov 23 and Mar 7, 2026). 3D flyovers over USGS imagery. Photo: formulanone, CC BY-SA 2.0.", "I Can Feel it Coming",
   ["trucking", "bankruptcy", "McAllen", "Hidalgo County", "Rio Grande Valley", "Texas"], "#Trucking #Bankruptcy #McAllen #RioGrandeValley #Texas"),
