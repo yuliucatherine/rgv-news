@@ -78,3 +78,9 @@ Updated pinned comment, s40:
 | 10 | LOW | Episode 3 says the county estimated ~21,000 indirect jobs tied to SpaceX and that SpaceX signaled ~4,000 more jobs this year. The 21,400 figure comes from an earlier county report (the 2026 report says 24,000+ local jobs supported), and "4,000 more" couldn't be re-confirmed. | Episode 3 | No action on the episode. Short s13 was pulled to draft. |
 
 Fixed before posting: s19 (Nov 30, 22:20) no longer ends on the unconfirmed quote (post 446441394). s13 (Nov 30, 10:20) was pulled to draft (446441537), and its slot now goes to s50, the SH 4 traffic Short, which passes the gate (446441759 / 446441810). Dec 2 22:20 is now open for an Ep8 Short.
+
+## Update, Nov 29 (afternoon)
+The owner deleted Episode 5, s38 and s40, so the pinned corrections for them are no longer needed. s43 (Nov 29, 14:20)
+still linked to Episode 5; its caption now says "More Rio Grande Valley breakdowns on our YouTube channel: search RGV
+News" (posts 446716424 social, 446716563 YouTube). Already-posted Ep5 Shorts s39, s41 and s42 still carry the dead
+Episode 5 link in their captions; the owner can edit or leave them.

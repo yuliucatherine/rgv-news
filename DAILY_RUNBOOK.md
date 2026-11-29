@@ -160,7 +160,7 @@ Posts per episode:
   Episode 1: https://www.youtube.com/watch?v=Fp4NCLi_k-I
   Episode 3: https://www.youtube.com/watch?v=EHK9LqRBihU
   Episode 4: https://www.youtube.com/watch?v=6wr0QbbNtj0 (Metricool post 436790086)
-  Episode 5: https://www.youtube.com/watch?v=0ZlIy0C5ByI (Metricool post 439528128)
+  Episode 5: DELETED by the owner (Nov 2026, misinformation); never link it. Data-center Shorts say "search RGV News" instead.
   Episode 6: https://www.youtube.com/watch?v=VAxBJ711ChE (Metricool post 441130808)
   (Find a published post's links with getScheduledPosts over its date: providers[].detailedStatus holds the URL.)
 - Instagram and TikTok captions don't make links clickable: keep the YouTube channel link in both profile bios.
