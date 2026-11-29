@@ -1,3 +1,6 @@
 ep9 episode 446544202 uuid -2800714811856633644 2026-12-03 17:00 CT
 Ep9 v2 (Texas LNG DOE correction) uploaded to R2 episodes/2026-11-29/episode9_v2.mp4 2026-11-29T21:56:27Z
 ep9 episode 446874427 uuid -2800714811856633644 2026-12-03 17:00 CT (v2: Texas LNG DOE correction, media replaced Nov 29)
+s63_one_of_three re-uploaded 2026-11-29T22:05:31Z (Texas LNG DOE correction)
+s65_texas_lng_waiting re-uploaded 2026-11-29T22:05:34Z (Texas LNG DOE correction)
+s68_crews_leave re-uploaded 2026-11-29T22:05:36Z (Texas LNG DOE correction)
