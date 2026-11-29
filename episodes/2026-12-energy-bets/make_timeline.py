@@ -8,6 +8,7 @@ import json, os
 E9 = "demo/ep9"
 P = [0.15, 0.3]
 HL, DUSK, MAP = f"{E9}/headlines.mp4", f"{E9}/v_channel_dusk_s.mp4", f"{E9}/map_channel.mp4"
+DUSKNL = f"{E9}/v_channel_dusk_nolabels_s.mp4"   # no pins: for Texas LNG lines (its site is not confirmed)
 USGS = "Imagery: USGS The National Map"
 ND = "Source: NextDecade Q3 2026 business update (Oct 29, 2026)"
 GF = "Sources: Glenfarne / Texas LNG releases (Jan-Jul 2026); P&GJ; Business Wire"
@@ -58,7 +59,7 @@ B = [
               IMG("a_port_isabel", 0.5, zoom=(1.12, 1.0), place="Port Isabel")]),
     {"label": "on the record", "dur": 6.0, "visuals": [V(HL, 0, 6.0)], "pad": [0, 0]},
     {"label": "title", "dur": 2.5, "visuals": [C({"type": "title", "title": "BROWNSVILLE'S ENERGY BETS",
-                                                "sub": "One plant almost running. Two still on paper."})], "pad": [0.5, 0.8]},
+                                                "sub": "One plant being built. Two still waiting on money."})], "pad": [0.5, 0.8]},
     # ---------------- part 1
     section("PART 1", "THE ONE THAT'S BEING BUILT", "Part 1: Rio Grande LNG, the one that's being built"),
     N("n03", [V(MAP, 0, 15.0)], credit="Sources: NextDecade; Rigzone (Oct 17, 2025)"),
@@ -81,12 +82,12 @@ B = [
       credit="Sources: Inside Climate News (Mar 3, 2026); Texas Public Radio (Jan 10, 2024)"),
     # ---------------- part 2
     section("PART 2", "READY, BUT WAITING", "Part 2: Texas LNG, ready but waiting", "blue"),
-    N("n08", [V(MAP, 9.5, 7.0)], credit="Texas LNG's site is not pinned: exact location not confirmed"),
+    N("n08", [V(DUSKNL, 3.0, 7.5)], credit="Texas LNG's exact site is not shown: location not confirmed"),
     N("n09", [lst("TEXAS LNG · GLENFARNE: WHAT IT HAS", ["Buyers for all its output (RWE 20-year deal, Jan 2026)",
                                                          "~$5.7B bank group lined up (Feb 2026)",
                                                          "$500M from HPS / BlackRock funds (Jul 2026)",
                                                          "Kiewit: early work only (Jul 2026)"], "blue", w=0.55),
-              V(DUSK, 6.0, w=0.45)], credit=GF),
+              V(DUSKNL, 12.0, w=0.45)], credit=GF),
     N("n10", [stat("Texas LNG · final investment decision", "NOT YET", ["had targeted Q2 2026; none announced as of Nov 29",
                                                                         "Nov 20: asked FERC for more time to start exports",
                                                                         "company: production around 2030"], "blue", w=0.55),
@@ -106,7 +107,8 @@ B = [
     N("n13", [stat("The plan (company figures)", "160,000 BBL/DAY", ["Permian Basin shale oil · 240 acres leased from the port",
                                                                      "~$4B · ~500 permanent jobs",
                                                                      "operations targeted for 2029"], w=0.5),
-              V(MAP, 3.0, w=0.5)], credit=AFR),
+              V(MAP, 2.5, 4.5, w=0.25),   # ends before the Rio Grande LNG pin appears (7.2 s)
+              IMG("a_port_wide", 0.25, zoom=(1.0, 1.15), pan=(0.35, 0.55, 0.45, 0.5), place="Port of Brownsville area")], credit=AFR),
     N("n14", [lst("WHERE IT STANDS", ["Same owners as Element Fuels' earlier refinery plan",
                                       "April groundbreaking: not confirmed",
                                       "Financing: still being raised (Oct 2026)",

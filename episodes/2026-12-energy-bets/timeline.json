@@ -166,7 +166,7 @@
      "card": {
       "type": "title",
       "title": "BROWNSVILLE'S ENERGY BETS",
-      "sub": "One plant almost running. Two still on paper."
+      "sub": "One plant being built. Two still waiting on money."
      },
      "weight": 1.0
     }
@@ -381,17 +381,17 @@
    "narr": "n08",
    "visuals": [
     {
-     "video": "demo/ep9/map_channel.mp4",
-     "ss": 9.5,
+     "video": "demo/ep9/v_channel_dusk_nolabels_s.mp4",
+     "ss": 3.0,
      "weight": 1.0,
-     "len": 7.0
+     "len": 7.5
     }
    ],
    "pad": [
     0.15,
     0.3
    ],
-   "credit": "Texas LNG's site is not pinned: exact location not confirmed",
+   "credit": "Texas LNG's exact site is not shown: location not confirmed",
    "credit_y": 1000
   },
   {
@@ -412,8 +412,8 @@
      "weight": 0.55
     },
     {
-     "video": "demo/ep9/v_channel_dusk_s.mp4",
-     "ss": 6.0,
+     "video": "demo/ep9/v_channel_dusk_nolabels_s.mp4",
+     "ss": 12.0,
      "weight": 0.45
     }
    ],
@@ -578,8 +578,24 @@
     },
     {
      "video": "demo/ep9/map_channel.mp4",
-     "ss": 3.0,
-     "weight": 0.5
+     "ss": 2.5,
+     "weight": 0.25,
+     "len": 4.5
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 0.25,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.35,
+      0.55,
+      0.45,
+      0.5
+     ],
+     "credit": "Port of Brownsville area · Imagery: USGS The National Map"
     }
    ],
    "pad": [

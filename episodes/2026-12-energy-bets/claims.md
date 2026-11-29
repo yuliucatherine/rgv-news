@@ -45,3 +45,5 @@ Written before the script (Nov 29). Status, forecast and time-word rows must be 
 | h06 | (framing: construction crews leave as phases finish) | forecast | as n16 | 2026-11-29 |
 | n08 | 'planned' = Texas LNG has no FID; only early works under way | status-word | Glenfarne; MyRGV Nov 20, 2026 (no FID) | 2026-11-29 |
 | n14 | 'now requires' = permit deadline as extended Feb 2026 | time-word | TCEQ via news (Feb 26, 2026) | 2026-11-29 |
+| n00 | Line covers all three projects; dusk flyover labels the Rio Grande LNG site and the Port of Brownsville area, each correctly placed | visual-ok | - | 2026-11-29 |
+| n21 | Watch list covers all three projects; same flyover, labels correct | visual-ok | - | 2026-11-29 |

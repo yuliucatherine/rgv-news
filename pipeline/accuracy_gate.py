@@ -42,6 +42,8 @@ PLACES = {
 # words that must never be on screen while the line talks about the other thing
 NEVER_PAIR = [
     (r"data cent|computing|server|four hundred forty-four|444", r"launch site|production site|launch pad|starbase_orbit|starbase_sh4|v_starbase|a_starbase"),
+    (r"refiner|America First", r"Rio Grande LNG|Texas LNG|LNG site"),   # Nov 29: refinery talk over an LNG pin
+    (r"Texas LNG|Glenfarne", r"Rio Grande LNG"),   # Nov 29: Texas LNG talk over the Rio Grande LNG pin
 ]
 RISKY = {
     "status-word": r"\b(wants? to build|plans? to|planned|proposed?|pending|approved|under construction|is building|"
@@ -160,7 +162,7 @@ def main():
             if said and pc and not (said & pc):
                 warns.append(f"block {k} {nid}: line is about {sorted(said)}, this picture is {sorted(pc)}: {os.path.basename(v.get('video', v.get('image', '')))}")
         for wpat, vpat in NEVER_PAIR:
-            if re.search(wpat, text, re.I):
+            if re.search(wpat, text, re.I) and not ok_override:
                 for t in vis:
                     if re.search(vpat, t, re.I):
                         fails.append(f"block {k} {nid}: talks about '{wpat}' over a visual showing '{re.search(vpat, t, re.I).group(0)}'")

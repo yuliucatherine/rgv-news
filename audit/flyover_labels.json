@@ -116,5 +116,17 @@
   "Port of Brownsville",
   "Brownsville",
   "SH 4 to Starbase"
+ ],
+ "map_channel": [
+  "Brownsville",
+  "Port Isabel",
+  "Port of Brownsville (refinery planned)",
+  "Rio Grande LNG (approx.)"
+ ],
+ "channel_dusk_west": [
+  "Rio Grande LNG site (approx.)",
+  "Brownsville Ship Channel",
+  "Port of Brownsville area",
+  "Port Isabel"
  ]
 }
