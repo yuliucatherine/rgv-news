@@ -1,6 +1,6 @@
 {title}
 
-Three big energy projects line the Brownsville Ship Channel, and they're at three very different stages. Rio Grande LNG is being built and expects first gas before the end of 2026, with first LNG in the second quarter of 2027. Texas LNG has its buyers, banks and a contractor, but no final investment decision yet. And America First Refining, announced in March as the first new U.S. refinery in nearly 50 years, is still raising its money. We break down what's real, what's still on paper, and what it means if you build, buy or lend in the Rio Grande Valley.
+Three big energy projects line the Brownsville Ship Channel, and they're at three very different stages. Rio Grande LNG is being built and expects first gas before the end of 2026, with first LNG in the second quarter of 2027. Texas LNG has its buyers, banks and a contractor, but no final investment decision yet. And America First Refining, announced in March and billed as the first new U.S. refinery in nearly 50 years, is still raising its money. We break down what's real, what's still on paper, and what it means if you build, buy or lend in the Rio Grande Valley.
 
 CHAPTERS
 {chapters}
