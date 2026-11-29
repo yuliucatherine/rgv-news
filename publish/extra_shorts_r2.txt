@@ -1,4 +1,4 @@
 s71_sales_tax_up uploaded 2026-11-29T17:31:32Z
 s72_41b_how_far uploaded 2026-11-29T17:31:35Z
-s73_pharr_fast_lanes uploaded 2026-11-29T17:33:31Z
+s73_pharr_fast_lanes uploaded 2026-11-29T17:33:31Z (superseded: re-render pending, repeat line cut)
 s74_reynosa_2500_jobs uploaded 2026-11-29T17:33:33Z

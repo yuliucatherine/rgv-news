@@ -361,3 +361,7 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   their post date, like narration. If a check fails, edit the post (updateScheduledPost) before it goes out.
 - Schedule one Metricool call at a time and log each id right away (worker restarts drop parallel calls); check
   getScheduledPosts for an existing post before any retry.
+- Shorts reuse episode lines days later (added Nov 29): the gate FAILS a reused line with "this month"/"this week"
+  when the post date falls in a different month/week than the fact, and WARNS when a reused line repeats the hook.
+  Fix by cutting the sentence out of the existing audio (ffmpeg at a silence gap; new narration id like n20s with
+  its own claims row) rather than re-recording. Cut a repeat that adds nothing new; keep one that adds facts or a caveat.

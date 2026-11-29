@@ -185,6 +185,29 @@ def main():
                             if re.search(vpat, t, re.I):
                                 fails.append(f"short {f} {b['narr']}: '{wpat}' over a visual showing '{re.search(vpat, t, re.I).group(0)}'")
 
+    # Nov 29: Shorts reuse episode lines days later. "this month"/"this week" must still be true on the post date,
+    # and a reused line must not repeat the hook (s69, s75, s76, s79, s80 did).
+    for nid in ids:
+        text = narr.get(nid, "")
+        for r in claims.get(nid, []):
+            try: d = datetime.date.fromisoformat(r["checked"][:10])
+            except ValueError: continue
+            if re.search(r"\bthis month\b", text, re.I) and (d.year, d.month) != (post.year, post.month):
+                fails.append(f"{nid}: says 'this month' but the fact is from {d:%B} and the post date is in {post:%B}")
+            if re.search(r"\bthis week\b", text, re.I) and d.isocalendar()[:2] != post.isocalendar()[:2]:
+                fails.append(f"{nid}: says 'this week' but was checked in a different week than the post date")
+            break
+    if only_short:
+        def grams(t):
+            w = re.findall(r"[a-z0-9']+", t.lower()); return {" ".join(w[i:i + 4]) for i in range(len(w) - 3)}
+        hooks = [i for i in ids if i.startswith("h")]
+        for h in hooks:
+            for nid in ids:
+                if nid == h: continue
+                shared = grams(narr.get(h, "")) & grams(narr.get(nid, ""))
+                if len(shared) >= 5:   # QC call: cut it if it adds nothing new; keep it if it adds facts or a caveat
+                    warns.append(f"{nid} repeats much of the hook {h} ({len(shared)} shared phrases, e.g. '{sorted(shared)[0]}'): cut unless it adds new facts")
+
     out = [f"ACCURACY GATE {ep}  post date {post}  {'PASS' if not fails else 'FAIL'}", ""]
     out += ["FAIL " + f for f in fails] + ["WARN " + w for w in warns]
     out += ["", "Risky wording to read aloud once more (status, capacity, time words, superlatives):"] + ["  " + n for n in notes]

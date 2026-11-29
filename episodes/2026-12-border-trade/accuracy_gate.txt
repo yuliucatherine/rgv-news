@@ -2,5 +2,5 @@ ACCURACY GATE episodes/2026-12-border-trade  post date 2026-11-30  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n15: time-word ['now']
-  n15: superlative ['first']
+  h09: forecast ['expected']
+  n04: capacity ['capacity']
