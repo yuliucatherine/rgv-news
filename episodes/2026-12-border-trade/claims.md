@@ -55,3 +55,5 @@ within 3 days of posting (pipeline/accuracy_gate.py).
 | h11 | Pharr TIRZ +384 acres; vote slated by end of Dec 2026 | status-word | RGV Business Journal Nov 23, 2026 | 2026-11-27 |
 | h12 | Ebrard: ten-year deal with annual review; U.S.: annual reviews after declining 16-year extension | fact | Rio Times Oct 2026; White & Case; CRS | 2026-11-28 |
 | h10 | 'still plans to expand' = Vertiv's announced $150M expansion | status-word | Mexico News Daily; Clúster Industrial (Jul 2026) | 2026-11-28 |
+| n19s | Cut of n19 for Shorts: "Some investment isn't waiting." (framing; the 384-acre fact is in hook h11) | opinion | - | - |
+| n17s | Cut of n17 for Shorts: lease/loan risk from the gap between Mexico's and Washington's readings (advice; facts per n15, n17, h12) | opinion | - | - |
