@@ -1,0 +1,30 @@
+{
+ "fps": 60,
+ "seconds": 6.0,
+ "step": 0.5,
+ "title": "ON THE RECORD",
+ "subtitle": "What the reporting shows",
+ "footer": "Full sources linked in the description",
+ "items": [
+  {
+   "outlet": "LNG Prime",
+   "date": "Oct 30, 2026",
+   "headline": "NextDecade progresses commissioning of first Rio Grande LNG train"
+  },
+  {
+   "outlet": "MyRGV",
+   "date": "Nov 20, 2026",
+   "headline": "Texas LNG requests export extension due to prolonged litigation"
+  },
+  {
+   "outlet": "Energy Connects (Reuters)",
+   "date": "Oct 2026",
+   "headline": "Morgan Stanley leads fundraise for Texas refinery, company says"
+  },
+  {
+   "outlet": "KBTX",
+   "date": "Mar 11, 2026",
+   "headline": "President Trump announces first new U.S. oil refinery in 50 years at Port of Brownsville"
+  }
+ ]
+}

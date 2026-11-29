@@ -1,0 +1,920 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep9/episode9.mp4",
+ "audio_dir": "episodes/2026-12-energy-bets/audio",
+ "narration_json": "episodes/2026-12-energy-bets/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 0,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 1,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 2,
+    "offset": 25
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 4,
+    "offset": 30
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 0,
+     "weight": 0.6,
+     "len": 11.5
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Brownsville Ship Channel",
+      "big": "3 PROJECTS",
+      "lines": [
+       "Rio Grande LNG: first gas expected by end of 2026",
+       "Texas LNG: no final go-ahead yet",
+       "Refinery: still raising money"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.4
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: three projects, three stages",
+   "credit": "Source: NextDecade Q3 2026 business update (Oct 29, 2026); MyRGV, Nov 20, 2026; Reuters via Energy Connects, Oct 2026",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville and the ship channel · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "ONLY ONE",
+     "IS FULLY",
+     "FINANCED"
+    ],
+    "at": 5.0,
+    "step": 0.4,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   }
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_isabel.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port Isabel · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep9/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "title",
+   "dur": 2.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "title",
+      "title": "BROWNSVILLE'S ENERGY BETS",
+      "sub": "One plant almost running. Two still on paper."
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE ONE THAT'S BEING BUILT",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Rio Grande LNG, the one that's being built",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "video": "demo/ep9/map_channel.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 15.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: NextDecade; Rigzone (Oct 17, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Rio Grande LNG · NextDecade",
+      "big": "79.7%",
+      "lines": [
+       "Trains 1 and 2 built, end of September 2026",
+       "first gas expected by end of 2026",
+       "first LNG expected Q2 2027"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_rglng_site.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Rio Grande LNG site, north bank (imagery predates construction) · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: NextDecade Q3 2026 business update (Oct 29, 2026)"
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Trains 4 and 5 · financed",
+      "big": "~$6.7B EACH",
+      "lines": [
+       "final investment decisions Sep 9 and Oct 16, 2025",
+       "completion expected 2030 and 2031",
+       "Train 6: early federal review"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 12.0,
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: NextDecade (SEC filing); Rigzone; JPT",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Rio Grande LNG jobs",
+      "big": "~700",
+      "lines": [
+       "permanent jobs once it runs",
+       "peak construction: 5,500 to 7,500 (company documents)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.4,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville area · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: NextDecade project page and one-pager (2026)"
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "TAXES",
+      "items": [
+       "Cameron County: property tax abatement approved",
+       "Point Isabel ISD: school tax break rejected (2016)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_isabel.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port Isabel · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Inside Climate News (Mar 3, 2026); Texas Public Radio (Jan 10, 2024)"
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "READY, BUT WAITING",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Texas LNG, ready but waiting",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "video": "demo/ep9/map_channel.mp4",
+     "ss": 9.5,
+     "weight": 1.0,
+     "len": 7.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Texas LNG's site is not pinned: exact location not confirmed",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "TEXAS LNG · GLENFARNE: WHAT IT HAS",
+      "items": [
+       "Buyers for all its output (RWE 20-year deal, Jan 2026)",
+       "~$5.7B bank group lined up (Feb 2026)",
+       "$500M from HPS / BlackRock funds (Jul 2026)",
+       "Kiewit: early work only (Jul 2026)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    },
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 6.0,
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Glenfarne / Texas LNG releases (Jan-Jul 2026); P&GJ; Business Wire",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas LNG · final investment decision",
+      "big": "NOT YET",
+      "lines": [
+       "had targeted Q2 2026; none announced as of Nov 29",
+       "Nov 20: asked FERC for more time to start exports",
+       "company: production around 2030"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep6/aerial/a_laguna.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Laguna Madre · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas LNG update (Jul 2, 2026); MyRGV (Nov 20, 2026)"
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "LOCAL DEALS",
+      "items": [
+       "Cameron County abatement: approved 2024",
+       "Point Isabel ISD: rejected $160M break (Mar 2026)",
+       "~110 permanent jobs (state filing)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.5
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_isabel.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.4,
+      0.6,
+      0.5,
+      0.5
+     ],
+     "credit": "Port Isabel · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: LNG Prime (Jun 2024); KRGV, Inside Climate News (Mar 2026); Texas Comptroller JETI J0023"
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "THE REFINERY ON PAPER",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The refinery on paper",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_docks.jpg",
+     "weight": 0.55,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "America First Refining",
+      "big": "MARCH 2026",
+      "lines": [
+       "announced for the Port of Brownsville",
+       "billed as first new U.S. refinery in ~50 years"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KBTX (Mar 11, 2026); Port of Brownsville"
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "The plan (company figures)",
+      "big": "160,000 BBL/DAY",
+      "lines": [
+       "Permian Basin shale oil · 240 acres leased from the port",
+       "~$4B · ~500 permanent jobs",
+       "operations targeted for 2029"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep9/map_channel.mp4",
+     "ss": 3.0,
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Port of Brownsville; KBTX (Mar 11, 2026); Reuters via Energy Connects and BIC Magazine (Oct-Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHERE IT STANDS",
+      "items": [
+       "Same owners as Element Fuels' earlier refinery plan",
+       "April groundbreaking: not confirmed",
+       "Financing: still being raised (Oct 2026)",
+       "Permit: construction must start by Oct 19, 2027"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_docks.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Inside Climate News (Mar 12, 2026); Reuters via Energy Connects (Oct 2026); TCEQ via news reports"
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville area · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "A PROPOSAL,",
+     "NOT A PLANT"
+    ],
+    "at": 1.0,
+    "step": 0.5,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   },
+   "credit": "Source: BIC Magazine (company statement)"
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Follow construction schedules, not announcements",
+       "Rio Grande LNG: first train producing in 2027",
+       "Trains 4 and 5: crews toward 2031"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 1.0,
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "narr": "n17",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "TEXAS LNG: AN OPTION",
+      "items": [
+       "Final decision = another multi-year build",
+       "No decision = nothing to underwrite"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep6/aerial/a_laguna.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Laguna Madre · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "narr": "n18",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_docks.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "NO CLOSED",
+     "FINANCING YET"
+    ],
+    "at": 0.6,
+    "step": 0.4,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   }
+  },
+  {
+   "narr": "n19",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Which project does the income depend on?",
+       "Does that project have its financing?",
+       "Crew rentals lose tenants as phases finish"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "narr": "n20",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "LOCAL POLITICS",
+      "items": [
+       "Port Isabel, South Padre Island, Laguna Madre Water District: resolutions against LNG since 2015",
+       "Texas LNG: timeline stretched by litigation"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep6/aerial/a_spi_north.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Pulitzer Center / Texas Standard; MyRGV (Nov 20, 2026)"
+  },
+  {
+   "narr": "n21",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Rio Grande LNG: first gas by end of 2026",
+       "Texas LNG: final decision; FERC extension request",
+       "Refinery: financing vs. Oct 2027 permit deadline"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 16.0,
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "narr": "n22",
+   "visuals": [
+    {
+     "video": "demo/ep9/v_channel_dusk_s.mp4",
+     "ss": 13.0,
+     "weight": 1.0,
+     "len": 11.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "label": "end",
+   "dur": 3,
+   "visuals": [
+    {
+     "card": {
+      "type": "title",
+      "title": "RGV NEWS",
+      "sub": "Not financial advice · Sources in the description"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.5,
+    0.8
+   ]
+  }
+ ]
+}

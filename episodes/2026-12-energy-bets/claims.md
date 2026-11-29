@@ -43,3 +43,5 @@ Written before the script (Nov 29). Status, forecast and time-word rows must be 
 | h04 | Refinery billed as first new U.S. refinery in ~50 years announced for Brownsville in March; still raising money | status-word | as n12, n14 | 2026-11-29 |
 | h05 | Refinery promises 500 jobs; permit says construction must start by Oct 2027 | status-word | as n13, n14 | 2026-11-29 |
 | h06 | (framing: construction crews leave as phases finish) | forecast | as n16 | 2026-11-29 |
+| n08 | 'planned' = Texas LNG has no FID; only early works under way | status-word | Glenfarne; MyRGV Nov 20, 2026 (no FID) | 2026-11-29 |
+| n14 | 'now requires' = permit deadline as extended Feb 2026 | time-word | TCEQ via news (Feb 26, 2026) | 2026-11-29 |

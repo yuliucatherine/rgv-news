@@ -1,0 +1,93 @@
+{
+ "terrain_dir": "data/terrain_channel",
+ "texture": "data/terrain_channel/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 4,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 30,
+ "imagery_glow": 0.12,
+ "imagery_tint": [
+  1.07,
+  0.93,
+  0.8
+ ],
+ "world_color": [
+  0.09,
+  0.05,
+  0.035
+ ],
+ "world_strength": 0.6,
+ "sun": {
+  "elevation": 7,
+  "energy": 3.0,
+  "color": [
+   1.0,
+   0.7,
+   0.45
+  ],
+  "angle": 3,
+  "azimuth": -60
+ },
+ "sky": {
+  "sun_elevation": 5,
+  "sun_rotation": 250,
+  "strength": 0.06
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -97.19,
+    26.052
+   ],
+   "height": 34,
+   "look_at": [
+    -97.29,
+    25.995
+   ]
+  },
+  "end": {
+   "over": [
+    -97.225,
+    26.038
+   ],
+   "height": 24,
+   "look_at": [
+    -97.33,
+    25.975
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "Rio Grande LNG site (approx.)",
+   "lon": -97.25,
+   "lat": 26.027
+  },
+  {
+   "name": "Brownsville Ship Channel",
+   "lon": -97.29,
+   "lat": 26.0
+  },
+  {
+   "name": "Port of Brownsville area",
+   "lon": -97.352,
+   "lat": 25.958
+  },
+  {
+   "name": "Port Isabel",
+   "lon": -97.212,
+   "lat": 26.074
+  }
+ ]
+}

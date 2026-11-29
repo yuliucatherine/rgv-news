@@ -1,0 +1,67 @@
+{
+ "terrain_dir": "data/terrain_channel",
+ "texture": "data/terrain_channel/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 4,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 10,
+ "lens": 32,
+ "imagery_glow": 0.15,
+ "imagery_tint": [
+  1.0,
+  0.98,
+  0.95
+ ],
+ "world_color": [
+  0.05,
+  0.07,
+  0.1
+ ],
+ "world_strength": 0.6,
+ "sun": {
+  "elevation": 32,
+  "azimuth": -130,
+  "energy": 2.2,
+  "angle": 2
+ },
+ "sky": {
+  "sun_elevation": 28,
+  "sun_rotation": 220,
+  "strength": 0.08
+ },
+ "camera": {
+  "orbit": {
+   "center": [
+    -97.345,
+    25.962
+   ],
+   "radius_m": 3200,
+   "height": 40,
+   "start_deg": 200,
+   "end_deg": 250,
+   "end_height": 32
+  }
+ },
+ "labels": [
+  {
+   "name": "Port of Brownsville",
+   "lon": -97.352,
+   "lat": 25.958
+  },
+  {
+   "name": "Brownsville Ship Channel",
+   "lon": -97.31,
+   "lat": 25.985
+  }
+ ]
+}
