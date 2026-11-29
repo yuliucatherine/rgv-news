@@ -1,4 +1,5 @@
 ACCURACY GATE episodes/2026-12-valley-jobs  post date 2026-12-02  PASS
 
+WARN n15 repeats much of the hook h05 (8 shared phrases, e.g. 'but jobs grew just'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
