@@ -13,7 +13,7 @@ the scripts were written and were spot-checked, not all re-verified.
 | 1 | HIGH | SpaceX data center shown and described as being at the Starbase launch/production site and as something SpaceX "wants to build". It's a 444-acre site near the Port of Brownsville (annexed by Starbase in Sept) and already under construction; only the tax break is pending. Also: Ep5's Cameron County map puts the orange SpaceX marker on the launch site (shown during the Nov 17 county-vote segment). | Episode 5 (YouTube, Facebook); Short s38 (all platforms) | Pin the correction already drafted (below) on Ep5 and s38. Decision still yours: keep s38 with the pinned correction (my recommendation) or delete and repost. |
 | 2 | MEDIUM | Short s40 title/caption: "$42B in Cameron County plans in limbo?" Two of those projects (Fluidstack, SpaceX) are already under construction; what's uncertain is state permits and tax breaks. | s40 (posted Nov 28, 14:20) | Pin a clarification (text below). |
 | 3 | LOW | Episode 1 said SH 4 construction bids "aren't expected until the fall of 2027". TxDOT's 2027 plan (Aug 2026) schedules bids before August 2027; fall 2027 was the older construction-start estimate. Off by a few months. | Episode 1 | Optional pinned update (text below). |
-| 4 | LOW | Channel deepening cost: Ep3 / s14 use $539M (RGV Business Journal); USACE / FreightWaves cite $295M for the same work. Likely different scopes; not resolved. | Ep3, s14 | No action now; future scripts will name the scope. |
+| 4 | RESOLVED | Channel deepening cost $539M checks out: NextDecade's ~$400M Phase 1 plus a $139.5M Phase 2 (MyRGV, Dredging Today). Not an error. | Ep3, s14 | None. |
 | 5 | LOW | Ep4 shows three McAllen listing figures from different sources and dates (757 May 2021 MLS; 796 June 2021 low; 997 Oct 2021). Each is labeled and correct, but together they're confusing. | Ep4 | No action. |
 | 6 | LOW | NADBank/TWDB $164M canal package called "proposed / approvals pending" (pilot, Ep1, Ep2). I couldn't confirm whether the boards have since approved it, so it may now be out of date. | Pilot, Ep1, Ep2 | No action unless approval is confirmed. |
 | 7 | COSMETIC | s39's map: airport, Rio Hondo and Fluidstack labels overlap. No factual error (the misplaced SpaceX dot appears later in the map clip and isn't in s39). | s39 | None. |
@@ -54,3 +54,19 @@ checked. Each line of voiceover must state status plainly ("approved", "proposed
 where something is, and say what a number counts. The picture under each line must match it, so no landmark that
 implies the wrong site and no Hidalgo footage for a Cameron claim. Captions, titles and Short hooks are checked
 against the same sheet.
+
+
+## Update, Nov 28 evening (daily check)
+| # | Severity | What's wrong | Posted where | Recommended action |
+|---|---|---|---|---|
+| 8 | MEDIUM | The state permit freeze was over before Ep5 posted. TCEQ resumed data center permitting and issued SpaceX's air permit for its 750 MW gas plant on Nov 16 (MyRGV, Nov 18; Politico via FracTracker). Ep5 (Nov 23) and s40 (Nov 28) present the freeze as still in force. | Episode 5; Short s40 | Add to the pinned comments (texts below). |
+
+Fixed before posting: s41 (Nov 29, 10:20) no longer ends on "a project that still needs state permits could sit for months"; its caption now notes the Nov 16 air permit. Posts 446004990 / 446006377.
+
+Updated pinned comment, Ep5 (replaces the earlier one):
+> Corrections: (1) SpaceX's 444-acre data center site is near the Port of Brownsville (inside Starbase city limits since a September annexation), not at the launch site shown in this video, and construction has already started. (2) Texas regulators resumed data center permitting before this video posted and issued the air permit for SpaceX's gas power plant on Nov 16. What's still pending is the tax break: Cameron County declined to hold a hearing on Nov 17, and the city of Starbase holds its own hearing on Dec 9.
+
+Updated pinned comment, s38: same as Ep5.
+
+Updated pinned comment, s40:
+> Correction: the state's data center permit pause has ended. Regulators resumed permitting in November and issued SpaceX's gas plant air permit on Nov 16. Two of the projects in that $42B total (Fluidstack near Rio Hondo and SpaceX near the Port of Brownsville) are already under construction. What's still uncertain is tax breaks and the governor-elect's promised moratorium on new approvals after Jan 19.

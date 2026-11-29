@@ -2,7 +2,8 @@
 with matching pictures. Built after the Nov 28, 2026 audit (SpaceX data center shown at the launch site, a wrong
 screwworm date, "planned" for projects under construction, Hidalgo footage under a Cameron County claim).
 
-Usage: python3 pipeline/accuracy_gate.py <episode_dir> --post-date YYYY-MM-DD [--shorts]
+Usage: python3 pipeline/accuracy_gate.py <episode_dir> --post-date YYYY-MM-DD [--shorts | --short <short_name>]
+(--short checks one Short only: its hook plus the episode blocks it reuses; claims rows are needed only for those.)
 Exit code 0 = PASS, 1 = FAIL. Writes <episode_dir>/accuracy_gate.txt.
 
 claims.md format (one row per narration line or hook that states a fact; lines with no facts get a row with
@@ -99,8 +100,21 @@ def main():
         fails.append(f"no claims sheet: {ep}/claims.md")
         claims = {}
 
-    ids = [b["narr"] for b in tl["blocks"] if b.get("narr")]
-    if shorts: ids += sorted(k for k in narr if k.startswith("h"))
+    only_short = sys.argv[sys.argv.index("--short") + 1] if "--short" in sys.argv else None
+    if only_short:   # check just one Short: its own blocks plus the episode blocks it reuses
+        sc = json.load(open(os.path.join(ep, "shorts", only_short + ".json")))
+        ids = []
+        for b in sc["blocks"]:
+            nid = b.get("narr") if isinstance(b, dict) else tl["blocks"][b].get("narr")
+            if nid: ids.append(nid)
+        keep = {b for b in sc["blocks"] if isinstance(b, int)}
+        tl = dict(tl, blocks=[b if k in keep else {} for k, b in enumerate(tl["blocks"])])
+        shorts = True
+        short_files = [only_short + ".json"]
+    else:
+        ids = [b["narr"] for b in tl["blocks"] if b.get("narr")]
+        short_files = None
+    if shorts and not only_short: ids += sorted(k for k in narr if k.startswith("h"))
     for nid in ids:
         text = narr.get(nid, "")
         rows = claims.get(nid)
@@ -153,7 +167,7 @@ def main():
 
     if shorts and os.path.isdir(os.path.join(ep, "shorts")):
         for f in sorted(os.listdir(os.path.join(ep, "shorts"))):
-            if not f.endswith(".json"): continue
+            if not f.endswith(".json") or (short_files and f not in short_files): continue
             sc = json.load(open(os.path.join(ep, "shorts", f)))
             for b in sc.get("blocks", []):
                 if not isinstance(b, dict) or not b.get("narr"): continue
