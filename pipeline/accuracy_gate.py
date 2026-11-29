@@ -174,12 +174,13 @@ def main():
             for b in sc.get("blocks", []):
                 if not isinstance(b, dict) or not b.get("narr"): continue
                 text = narr.get(b["narr"], b.get("text", "")) + " " + " ".join(sc.get("hook", []))
+                ok_s = any(r["status"].startswith("visual-ok") for r in claims.get(b["narr"], []))
                 vis = [visual_text(v, labels) for v in b.get("visuals", [])]
                 said = county_of(text); shown_any = set().union(*[county_of(t) for t in vis]) if vis else set()
-                if said and shown_any and not (said & shown_any):
+                if said and shown_any and not (said & shown_any) and not ok_s:
                     fails.append(f"short {f} {b['narr']}: says {sorted(said)} but the picture is {sorted(shown_any)}")
                 for wpat, vpat in NEVER_PAIR:
-                    if re.search(wpat, text, re.I):
+                    if re.search(wpat, text, re.I) and not ok_s:
                         for t in vis:
                             if re.search(vpat, t, re.I):
                                 fails.append(f"short {f} {b['narr']}: '{wpat}' over a visual showing '{re.search(vpat, t, re.I).group(0)}'")

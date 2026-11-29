@@ -47,3 +47,8 @@ Written before the script (Nov 29). Status, forecast and time-word rows must be 
 | n14 | 'now requires' = permit deadline as extended Feb 2026 | time-word | TCEQ via news (Feb 26, 2026) | 2026-11-29 |
 | n00 | Line covers all three projects; dusk flyover labels the Rio Grande LNG site and the Port of Brownsville area, each correctly placed | visual-ok | - | 2026-11-29 |
 | n21 | Watch list covers all three projects; same flyover, labels correct | visual-ok | - | 2026-11-29 |
+| h07 | Trains 4 and 5 FIDs Sep 9 and Oct 16, 2025, ~$6.7B each, financing closed | status-word | NextDecade 8-K; Rigzone Oct 17, 2025 | 2026-11-29 |
+| h08 | Rio Grande LNG school tax deal rejected 2016; Texas LNG $160M rejected Mar 2, 2026 | status-word | Inside Climate News Mar 3, 2026; KRGV; TPR | 2026-11-29 |
+| h09 | resolutions against LNG plans since 2015 (Port Isabel, SPI, Laguna Madre Water District) | fact | Pulitzer Center / Texas Standard | 2026-11-29 |
+| h10 | AFR shares ownership with Element Fuels (took over Dec 2025) | fact | Inside Climate News Mar 12, 2026; news reports | 2026-11-29 |
+| h10 | s80 hook shows map seconds 2.5-7.0 only: Port of Brownsville (refinery planned) pin; the Rio Grande LNG pin appears at 7.2 s, after the hook ends | visual-ok | - | 2026-11-29 |

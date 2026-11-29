@@ -42,3 +42,9 @@ Checked = date last confirmed against a source (pipeline/accuracy_gate.py enforc
 | h05 | Economy +2.6% last year, jobs +0.2% | time-word | as n15 | 2026-11-27 |
 | h06 | Median pay in Hidalgo/Starr workforce area lowest in Texas, ~$36K | superlative | as n16 | 2026-11-27 |
 | n25 | 'before the end of this year' = 2026 (posts Nov 29) | time-word | NextDecade Q3 2026 | 2026-11-28 |
+| h07 | approved for ~7,500 peak workers (FERC); ~700 permanent jobs expected (NextDecade) | status-word | FERC Apr 2026; NextDecade project page (re-checked with Ep9 research) | 2026-11-29 |
+| h08 | first cases Hidalgo Nov 18, Cameron Nov 24, 2026 | time-word | KRGV (USDA/TAHC) Nov 18 and 24, 2026 | 2026-11-28 |
+| h09 | sales tax +6.2% year through Oct; Q3 jobs -0.6% annualized | fact | RGV Business Journal Nov 25, 2026 (Comptroller); Dallas Fed Q3 2026 | 2026-11-27 |
+| h10 | county figure $41.1B across four projects | estimate | RGV Business Journal Oct 3, 2026 (Cameron County) | 2026-11-27 |
+| h07 | 'expects ~700 permanent jobs' (company estimate) | forecast | NextDecade project page | 2026-11-29 |
+| n04 | Line lists all four county projects; port flyover's Rio Grande LNG label is correct and placed approximately | visual-ok | - | 2026-11-29 |

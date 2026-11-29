@@ -50,3 +50,8 @@ within 3 days of posting (pipeline/accuracy_gate.py).
 | h06 | 'just upriver' is geography, not time | time-word | n/a | 2026-11-28 |
 | h07 | A Texas congressman says investment is frozen (attributed) | status-word | Rio Grande Guardian (Cuellar) | 2026-11-27 |
 | h08 | Trade deal on a one-year (annual review) clock | time-word | as n15 | 2026-11-28 |
+| h09 | FAST lanes since Mar 2, 2026; truck park operational Q1 2027 (expected) | forecast | Rio Grande Guardian (Bazán interview, 2026); Texas Border Business | 2026-11-28 |
+| h10 | ~2,500 maquila jobs lost early 2026; Vertiv announced $150M expansion (Jul 2026) | time-word | RGV Business Journal Mar 4, 2026; Mexico News Daily / Clúster Industrial Jul 2026 | 2026-11-28 |
+| h11 | Pharr TIRZ +384 acres; vote slated by end of Dec 2026 | status-word | RGV Business Journal Nov 23, 2026 | 2026-11-27 |
+| h12 | Ebrard: ten-year deal with annual review; U.S.: annual reviews after declining 16-year extension | fact | Rio Times Oct 2026; White & Case; CRS | 2026-11-28 |
+| h10 | 'still plans to expand' = Vertiv's announced $150M expansion | status-word | Mexico News Daily; Clúster Industrial (Jul 2026) | 2026-11-28 |
