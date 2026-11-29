@@ -8,3 +8,4 @@
 | n06 | 'today's count' = 2024 count (~6,700) | time-word | RGV Business Journal, Dec 16, 2025 | 2026-11-28 |
 | n01 | This August (2026) Texas put $192M on the widening; bids scheduled before August 2027 | time-word | RGV Business Journal, Aug 26, 2026 ($192M, 2027 UTP); ConstructConnect / Zabalist (solicitation due Jul 1, 2027) | 2026-11-28 |
 | n01 | 'scheduled to go out for bids' | status-word | as above | 2026-11-28 |
+| hook:s52_donna_100_trucks | POSTED Nov 2026. Source words: local officials say corridor funding "has hit a snag"; the hook's "STUCK" says a bit more than that. Left as posted (owner informed Nov 29); future hooks use the source's words | posted-review | RGV Business Journal, Feb 26, 2026 | 2026-11-29 |

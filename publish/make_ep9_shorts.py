@@ -26,7 +26,7 @@ S = [
   "The company's plan: about 160,000 barrels a day of Permian Basin shale oil on 240 acres leased from the Port of Brownsville, about $4 billion and about 500 permanent jobs. Its state air permit requires construction to begin by Oct 19, 2027.",
   "Sources: Port of Brownsville; Reuters via Energy Connects (Oct 2026); TCEQ via news reports (Feb 2026).", "Rising Tide",
   ["America First Refining", "refinery", "permit", "Port of Brownsville", "jobs", "Texas"], "#Refinery #Brownsville #Jobs #PortOfBrownsville #Texas"),
- ("s68_crews_leave", "2026-12-07T10:20:00", "Renting to LNG crews near the port? Here's when they leave",
+ ("s68_crews_leave", "2026-12-07T10:20:00", "Renting to LNG crews near the port? Here's when construction phases end",
   "Rio Grande LNG's first train should start producing in 2027, but Trains 4 and 5 keep crews working toward 2031. If Texas LNG reaches a final decision, that's another multi-year build. Rentals tied to construction crews lose tenants as each phase finishes.",
   "Sources: NextDecade (2025-2026); Glenfarne (2026).", "Rising Tide",
   ["rentals", "LNG", "Brownsville", "construction workers", "real estate", "Texas"], "#RealEstate #Rentals #LNG #Brownsville #Texas"),
@@ -50,3 +50,9 @@ for n, when, title, body, src, track, tags, hashtags in S:
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
 json.dump(out, open("publish/ep9_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out), "max chars")
+
+# Headline check (owner rule Nov 29, 2026): titles and caption openers may not say more than the source did.
+import subprocess, os as _os
+_r = subprocess.run([sys.executable if "sys" in dir() else "python3", "pipeline/headline_check.py", "--payload", "publish/ep9_shorts.json"])
+if _r.returncode != 0:
+    _os.remove("publish/ep9_shorts.json"); print("HEADLINE CHECK FAILED: publish/ep9_shorts.json deleted; fix the titles/captions or add hook:<name> headline-ok rows"); raise SystemExit(1)

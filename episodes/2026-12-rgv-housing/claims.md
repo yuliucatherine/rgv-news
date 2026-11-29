@@ -1,0 +1,1 @@
+| hook:s31_prices_slipping | "crashing" appears only as a question answered "No": prices slipping, not crashing (listing data in the episode) | headline-ok | Episode 4 sources (MLS / Texas A&M Real Estate Research Center) | 2026-11-29 |

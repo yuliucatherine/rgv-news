@@ -11,3 +11,5 @@ Rows below cover the lines reused in Shorts still to post. Gate each Short with 
 | n22 | 'just spent two years' = 2023-2025 drought and treaty shortfall | time-word | RGV News Episode 2 sources (TCEQ, IBWC) | 2026-11-21 |
 | n21 | Full taxes add millions a year locally; a full abatement adds very little for a decade | estimate | Cameron County appraisal context; RGV Business Journal, Nov 11, 2026 | 2026-11-21 |
 | h06 | 'Texas now wants proof' = reporting rule since Sep 2026, still in force | time-word | Office of the Texas Governor, Sep 2026 | 2026-11-21 |
+| hook:s38_spacex_24b | "TAX BREAK: DENIED" overstated: the county declined to schedule a hearing; the city of Starbase hearing (Dec 9) was pending. Owner deleted the Short (Nov 29) | retired | audit/AUDIT_REPORT_2026-11-28.md | 2026-11-29 |
+| hook:s40_texas_freeze | "FREEZES ... IN LIMBO?" overstated: permitting had resumed; two projects under construction. Owner deleted the Short (Nov 29) | retired | audit/AUDIT_REPORT_2026-11-28.md | 2026-11-29 |

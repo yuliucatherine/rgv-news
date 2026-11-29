@@ -58,3 +58,9 @@ for n, when, title, body, src, track, tags, hashtags in S:
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
 json.dump(out, open("publish/ep8_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out), "max chars")
+
+# Headline check (owner rule Nov 29, 2026): titles and caption openers may not say more than the source did.
+import subprocess, os as _os
+_r = subprocess.run([sys.executable if "sys" in dir() else "python3", "pipeline/headline_check.py", "--payload", "publish/ep8_shorts.json"])
+if _r.returncode != 0:
+    _os.remove("publish/ep8_shorts.json"); print("HEADLINE CHECK FAILED: publish/ep8_shorts.json deleted; fix the titles/captions or add hook:<name> headline-ok rows"); raise SystemExit(1)

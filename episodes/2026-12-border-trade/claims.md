@@ -57,3 +57,5 @@ within 3 days of posting (pipeline/accuracy_gate.py).
 | h10 | 'still plans to expand' = Vertiv's announced $150M expansion | status-word | Mexico News Daily; Clúster Industrial (Jul 2026) | 2026-11-28 |
 | n19s | Cut of n19 for Shorts: "Some investment isn't waiting." (framing; the 384-acre fact is in hook h11) | opinion | - | - |
 | n17s | Cut of n17 for Shorts: lease/loan risk from the gap between Mexico's and Washington's readings (advice; facts per n15, n17, h12) | opinion | - | - |
+| hook:s61_investment_freezing | Rio Grande Guardian headline: "Cuellar: U.S. decision to drop long-term USMCA renewal is 'freezing' South Texas investment" -> title quotes his word 'freezing' and attributes it to "a Texas congressman" | headline-ok | Rio Grande Guardian (2026) | 2026-11-29 |
+| hook:s74_reynosa_2500_jobs | RGV Business Journal: Reynosa "lost" about 2,500 maquila jobs early 2026 | headline-ok | RGV Business Journal, Mar 4, 2026 | 2026-11-29 |

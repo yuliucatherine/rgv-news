@@ -51,3 +51,8 @@ Checked = date last confirmed against a source (pipeline/accuracy_gate.py enforc
 | n17s | Cut of n17 for Shorts: Saronic says up to 10,000 jobs over a decade (company estimate) | forecast | Texas Tribune / USNI / Defense News 2026 (as n17) | 2026-11-27 |
 | n20s | Cut of n20 for Shorts ("this month" removed so it stays right in December): Hidalgo Nov 18, Cameron about a week later (Nov 24); movement restrictions | fact | KRGV (USDA/TAHC), Nov 18 and Nov 24, 2026 | 2026-11-28 |
 | n20s | 'Texas has put' restrictions = still in force at post date (re-check) | status-word | TAHC via KRGV, Nov 24, 2026 | 2026-11-28 |
+| hook:s44_41b_700_jobs | Dallas Fed: RGV employment "fell" ~0.6% annualized in Q3, roughly 700 jobs -> "lost" names the Valley and the quarter (Q3, "last quarter"); not tied to the projects | headline-ok | Dallas Fed RGV Economic Indicators, Q3 2026 | 2026-11-29 |
+| hook:s46_mcallen_vs_brownsville | TWC via RGV Business Journal: year through October, McAllen metro +4,500, Brownsville metro -300 -> "lost 300" with "over the past year" | headline-ok | RGV Business Journal, Nov 20, 2026 | 2026-11-29 |
+| hook:s49_lowest_wages | TWC report: 2025 median annual wage in the Lower RGV (Hidalgo/Starr) workforce area $35,971, "the lowest" in Texas -> "lowest median pay", named area | headline-ok | RGV Business Journal, Aug 2, 2026 | 2026-11-29 |
+| hook:s69_lng_7500_to_700 | FERC "approved" the project with peak construction of ~7,500 workers | headline-ok | FERC Apr 2026 | 2026-11-29 |
+| hook:s70_screwworm_ranches | USDA/TAHC "confirmed" screwworm in cattle, Hidalgo Nov 18, Cameron Nov 24 | headline-ok | KRGV, Nov 18 and 24, 2026 | 2026-11-29 |

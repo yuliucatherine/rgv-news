@@ -377,3 +377,20 @@ Order for every episode: research → `claims.md` → script → **gate** → re
 - A news story's publication date is not the date of the event (Nov 29: Ep9 said Texas LNG asked "on November
   twentieth" because MyRGV reported it then; the filing was Sep 28, with the Energy Department, not FERC). In claims.md,
   date the event itself and name the agency from the primary record (Federal Register, docket, filing).
+
+## Headlines say no more than the source (owner rule, Nov 29, 2026: "don't do any misleading stuff like that ever again")
+Short s41's hook and title said "SpaceX warns it could leave Cameron County"; SpaceX had said it could send *future
+investment* elsewhere. Viewers read it as SpaceX leaving the Valley. Earlier: s38 "TAX BREAK: DENIED" (hearing not
+scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (source: funding "hit a snag").
+- `python3 pipeline/headline_check.py --short <config>` / `--payload <json>` / `--all` checks on-screen hooks, YouTube/
+  Facebook/TikTok titles and the first sentence of captions for strong words (leave, denied, frozen, cancelled, dead,
+  lost, warns, crisis, record, lowest, approved, confirmed...). Each one needs a `hook:<short_name>` row with status
+  `headline-ok` that quotes the source's own words and mentions every strong word used; otherwise rewrite.
+- The payload scripts (publish/make_ep*_shorts.py, make_extra_shorts.py) run it automatically and delete their output
+  if it fails, so a failing title can't be scheduled. Episode titles and carousel covers get the same check by hand.
+- Use the source's verb: "could send future investment elsewhere", not "could leave"; "declined to schedule a hearing",
+  not "denied"; "funding hit a snag", not "stuck". Name who and when ("the Valley lost ~700 jobs in Q3", not "700 jobs
+  lost" next to "$41B in projects"). Don't pair two facts in a headline so they read as cause and effect unless the
+  source says so. A question mark doesn't fix a misleading headline.
+- Read hooks the way a stranger scrolling past would: if the top line alone could be repeated as a false claim
+  ("SpaceX is leaving"), rewrite it.
