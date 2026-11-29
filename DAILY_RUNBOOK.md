@@ -345,3 +345,19 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   (updateScheduledPost) or pull it to draft and tell the owner.
 - Shorts payloads: publish/make_ep<N>_shorts.py <youtube_url> (captions written from claims.md). Episode 9 is
   Metricool post 446544202 (Dec 3, 5:00 PM).
+
+## Using Metricool's unlimited posts (owner choice, Nov 29, 2026): carousels, Stories, 6 Shorts a day
+- **Shorts: 6 a day** at 10:20 AM, 12:20 PM, 2:20 PM, 4:20 PM, 6:20 PM and 10:20 PM Central (12:20 and 4:20 added
+  Dec 2). Supply: ~12 Shorts per episode (8 base hooks + 4 extra hooks, each with its own claims row), so one episode
+  every other day fills the calendar. Extra hooks: `publish/make_extra_shorts.py` (s69-s80 pattern). Never put the
+  same picture back to back across the day; mix episodes in the extra slots.
+- **Carousel: 1 a day** (Instagram + Facebook, 12:00 PM or 8:00 PM), 4-6 fact slides from one episode:
+  `python3 pipeline/carousel.py publish/carousels/<name>.json --post-date YYYY-MM-DD`. Every slide names its
+  claims.md row; the build refuses stale or unsourced rows (same freshness rules as the gate). Post with
+  providers facebook + instagram, instagramData type POST, slide URLs in order. Log ids in publish/carousels_scheduled.txt.
+- **Story on episode days** at 5:10 PM (just after the episode): config kind "story", no slides, aerial background with
+  the thumbnail inset; facebookData/instagramData type STORY, no text.
+- Captions that contain status words (pending, under construction, still raising) get re-checked within 3 days of
+  their post date, like narration. If a check fails, edit the post (updateScheduledPost) before it goes out.
+- Schedule one Metricool call at a time and log each id right away (worker restarts drop parallel calls); check
+  getScheduledPosts for an existing post before any retry.
