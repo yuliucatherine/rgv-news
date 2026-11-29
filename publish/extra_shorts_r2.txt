@@ -8,3 +8,5 @@ s69_lng_7500_to_700 uploaded 2026-11-29T17:43:59Z (v2, fixed) (superseded: sourc
 s70_screwworm_ranches uploaded 2026-11-29T17:44:01Z (v2, fixed)
 s76_ten_year_or_one uploaded 2026-11-29T17:46:54Z (v2, fixed)
 s78_point_isabel_isd uploaded 2026-11-29T17:48:27Z (v2, cards name the project)
+s69_lng_7500_to_700 uploaded 2026-11-29T17:50:30Z (final)
+s73_pharr_fast_lanes uploaded 2026-11-29T17:50:32Z (final)
