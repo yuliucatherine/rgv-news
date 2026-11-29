@@ -51,7 +51,7 @@ Reliance link is stated as reported, since Reliance hasn't commented. Site pins 
 
 ## PART 4: WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS
 [VISUAL: checklist cards over aerials of Brownsville, Port Isabel and Los Fresnos]
-**N16:** If you build, follow the construction schedules, not the announcements. Rio Grande LNG's biggest phase wraps up in twenty twenty-seven, but trains four and five keep crews working toward twenty thirty-one.
+**N16:** If you build, follow the construction schedules, not the announcements. Rio Grande LNG's first train should start producing in twenty twenty-seven, but trains four and five keep crews working toward twenty thirty-one.
 **N17:** Texas LNG is an option, not a certainty. If it reaches a final decision, that's another multi-year construction wave. If it doesn't, there's nothing to underwrite.
 **N18:** The refinery is further back still. No closed financing means no demand you can count on yet.
 **N19:** If you lend, ask which project a borrower's income actually depends on, and whether that project has its financing. Rentals built around construction crews will lose tenants as each phase finishes.
@@ -65,7 +65,7 @@ Reliance link is stated as reported, since Reliance hasn't commented. Site pins 
 **H01:** Three energy projects sit on the Brownsville Ship Channel. Only one has the money to build.
 **H02:** Rio Grande LNG expects its first gas before the end of this year, but only about seven hundred permanent jobs once it runs.
 **H03:** Texas LNG has buyers, banks and a contractor, but still no final go-ahead.
-**H04:** The first new U.S. oil refinery in fifty years was announced for Brownsville in March. It's still raising its money.
+**H04:** A refinery billed as America's first new one in nearly fifty years was announced for Brownsville in March. It's still raising its money.
 **H05:** A Brownsville refinery promises five hundred jobs. Its permit says construction has to start by October twenty twenty-seven.
 **H06:** If you rent to construction crews near the Port of Brownsville, here's when they leave.
 
