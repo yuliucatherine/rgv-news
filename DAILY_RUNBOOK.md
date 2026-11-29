@@ -365,3 +365,5 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   when the post date falls in a different month/week than the fact, and WARNS when a reused line repeats the hook.
   Fix by cutting the sentence out of the existing audio (ffmpeg at a silence gap; new narration id like n20s with
   its own claims row) rather than re-recording. Cut a repeat that adds nothing new; keep one that adds facts or a caveat.
+- A Short's burned-in source line and its caption must name a source for every fact the Short shows or says, including
+  facts from reused episode blocks (s69, s74 and s75 were missing one on Nov 29; fixed before posting).
