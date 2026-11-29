@@ -336,3 +336,12 @@ Order for every episode: research → `claims.md` → script → **gate** → re
   unemployment line that had gone stale (Brownsville rose to 6.1% in October; the line now says "In September").
 - The gate can't judge everything: still read each line aloud against the picture before scheduling, and treat a
   number you can't re-confirm the same day as a number you cut or soften.
+
+## Owner rule, Nov 29, 2026: fact-checked = approved
+- Anything that passes the accuracy gate (claims sheet + fresh re-checks + picture checks + a frame-by-frame QC look)
+  is approved to post. Episodes no longer wait for the owner's review: build, gate, QC, schedule in the fixed
+  every-other-day 5:00 PM slot, then send the owner the file, the post id and a short summary of what was checked.
+- If a fact can't be confirmed, cut or soften the line; if something changes after scheduling, fix the post
+  (updateScheduledPost) or pull it to draft and tell the owner.
+- Shorts payloads: publish/make_ep<N>_shorts.py <youtube_url> (captions written from claims.md). Episode 9 is
+  Metricool post 446544202 (Dec 3, 5:00 PM).
