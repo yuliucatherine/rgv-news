@@ -70,3 +70,11 @@ Updated pinned comment, s38: same as Ep5.
 
 Updated pinned comment, s40:
 > Correction: the state's data center permit pause has ended. Regulators resumed permitting in November and issued SpaceX's gas plant air permit on Nov 16. Two of the projects in that $42B total (Fluidstack near Rio Hondo and SpaceX near the Port of Brownsville) are already under construction. What's still uncertain is tax breaks and the governor-elect's promised moratorium on new approvals after Jan 19.
+
+## Update, Nov 29 (re-check of every Short posting through Nov 30)
+| # | Severity | What's wrong | Posted where | Recommended action |
+|---|---|---|---|---|
+| 9 | LOW-MEDIUM | Episode 1 voices a SpaceX "quote", "take the deal today, or we'll look at our other facilities." The same-day deadline is confirmed, but reports say SpaceX would look at property near its operations. "Other facilities" isn't a confirmed quote. | Episode 1 | Optional pinned note: "Clarification: SpaceX told Brownsville the offer was only good that day and that it would look at property near its operations otherwise. It didn't say 'other facilities.'" |
+| 10 | LOW | Episode 3 says the county estimated ~21,000 indirect jobs tied to SpaceX and that SpaceX signaled ~4,000 more jobs this year. The 21,400 figure comes from an earlier county report (the 2026 report says 24,000+ local jobs supported), and "4,000 more" couldn't be re-confirmed. | Episode 3 | No action on the episode. Short s13 was pulled to draft. |
+
+Fixed before posting: s19 (Nov 30, 22:20) no longer ends on the unconfirmed quote (post 446441394). s13 (Nov 30, 10:20) was pulled to draft (446441537), and its slot now goes to s50, the SH 4 traffic Short, which passes the gate (446441759 / 446441810). Dec 2 22:20 is now open for an Ep8 Short.

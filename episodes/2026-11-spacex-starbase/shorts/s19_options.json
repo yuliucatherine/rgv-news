@@ -2,8 +2,7 @@
  "timeline": "episodes/2026-11-spacex-starbase/timeline.json",
  "blocks": [
   36,
-  37,
-  38
+  37
  ],
  "out": "demo/shorts/s19_options.mp4",
  "hook": [
