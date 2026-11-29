@@ -89,7 +89,7 @@ B = [
                                                          "Kiewit: early work only (Jul 2026)"], "blue", w=0.55),
               V(DUSKNL, 12.0, w=0.45)], credit=GF),
     N("n10", [stat("Texas LNG · final investment decision", "NOT YET", ["had targeted Q2 2026; none announced as of Nov 29",
-                                                                        "Sept 28: asked the U.S. Energy Dept. for 5 more years to start exports",
+                                                                        "Sept 28: asked U.S. Energy Dept. for 5 more years",
                                                                         "company: production around 2030"], "blue", w=0.55),
               IMG("a_laguna", 0.45, zoom=(1.0, 1.12), place="Laguna Madre")],
       credit="Sources: Texas LNG update (Jul 2, 2026); Federal Register (Oct 20, 2026); MyRGV (Nov 20, 2026)"),
