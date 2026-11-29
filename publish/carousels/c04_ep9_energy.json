@@ -1,0 +1,57 @@
+{
+ "post_date": "2026-12-03",
+ "episode": "episodes/2026-12-energy-bets",
+ "bg": "assets/photos/ep9/aerial/a_port_docks.jpg",
+ "bg_credit": "Port of Brownsville · Imagery: USGS The National Map",
+ "kicker": "BY THE NUMBERS",
+ "title": "Brownsville's energy bets",
+ "sub": "Two LNG plants and a refinery, in five numbers",
+ "slides": [
+  {
+   "claim": "n12",
+   "label": "America First Refining",
+   "big": "MARCH 2026",
+   "lines": [
+    "announced for the Port of Brownsville",
+    "billed as first new U.S. refinery in ~50 years"
+   ],
+   "source": "KBTX (Mar 11, 2026)"
+  },
+  {
+   "claim": "n08",
+   "label": "Texas LNG (Glenfarne)",
+   "big": "4 MTPA",
+   "lines": [
+    "planned export terminal on the ship channel",
+    "Rio Grande LNG: ~30 MTPA approved"
+   ],
+   "source": "Glenfarne / Business Wire (Jan 15, 2026)"
+  },
+  {
+   "claim": "n06",
+   "label": "Rio Grande LNG jobs (company figures)",
+   "big": "~700",
+   "lines": [
+    "permanent jobs once it runs",
+    "peak construction: 5,500 to 7,500"
+   ],
+   "source": "NextDecade (2026)"
+  },
+  {
+   "claim": "n11",
+   "label": "Texas LNG local tax deals",
+   "big": "$160M",
+   "lines": [
+    "school tax break rejected by Point Isabel ISD (Mar 2026)",
+    "county abatement approved in 2024"
+   ],
+   "source": "KRGV; Inside Climate News (Mar 2026); LNG Prime (Jun 2024)"
+  }
+ ],
+ "end": {
+  "title": "Full episode on YouTube",
+  "sub": "Search “RGV News” · One LNG plant is being built, two are still waiting on money"
+ },
+ "kind": "carousel",
+ "out_dir": "demo/carousels/c04_ep9_energy"
+}

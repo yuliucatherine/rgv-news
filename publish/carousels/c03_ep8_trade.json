@@ -1,0 +1,65 @@
+{
+ "post_date": "2026-12-01",
+ "episode": "episodes/2026-12-border-trade",
+ "bg": "assets/photos/ep6/aerial/a_pharr_bridge.jpg",
+ "bg_credit": "Pharr International Bridge · Imagery: USGS The National Map",
+ "kicker": "BY THE NUMBERS",
+ "title": "A bigger bridge, emptier factories",
+ "sub": "Border trade in five numbers",
+ "slides": [
+  {
+   "claim": "n04",
+   "label": "Pharr International Bridge",
+   "big": "4 → 8 LANES",
+   "lines": [
+    "second structure: +100% capacity",
+    "about 5,000 trucks a day, both directions"
+   ],
+   "source": "RGV Business Journal (Oct 8, 2026)"
+  },
+  {
+   "claim": "n06",
+   "label": "Trade across the Pharr bridge",
+   "big": "~$50B",
+   "lines": [
+    "a year, supporting about 92,000 jobs"
+   ],
+   "source": "Texas Comptroller via RGV Business Journal"
+  },
+  {
+   "claim": "n09",
+   "label": "Reynosa industrial vacancy, Q1 2026",
+   "big": "~10.4%",
+   "lines": [
+    "highest DATOZ has recorded since 2016",
+    "about 4.2M sq ft empty; other trackers ~8%"
+   ],
+   "source": "DATOZ via RGV Business Journal (Jun 22, 2026)"
+  },
+  {
+   "claim": "n13",
+   "label": "Matamoros industrial vacancy",
+   "big": "~3%",
+   "lines": [
+    "across the river from Brownsville"
+   ],
+   "source": "DATOZ via RGV Business Journal (Jun 22, 2026)"
+  },
+  {
+   "claim": "n12",
+   "label": "Leased in Reynosa and Matamoros",
+   "big": "550,000+ SQ FT",
+   "lines": [
+    "over the past year, up 59%",
+    "led by electronics"
+   ],
+   "source": "RGV Business Journal (Jun 22, 2026)"
+  }
+ ],
+ "end": {
+  "title": "Full episode on YouTube",
+  "sub": "Search “RGV News” · Pharr doubled its bridge"
+ },
+ "kind": "carousel",
+ "out_dir": "demo/carousels/c03_ep8_trade"
+}

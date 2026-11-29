@@ -1,0 +1,55 @@
+{
+ "post_date": "2026-11-30",
+ "episode": "episodes/2026-12-valley-roads",
+ "bg": "assets/photos/ep6/aerial/a_sh4_flats.jpg",
+ "bg_credit": "State Highway 4 · Imagery: USGS The National Map",
+ "kicker": "BY THE NUMBERS",
+ "title": "The only road to Starbase",
+ "sub": "State Highway 4, in four numbers",
+ "slides": [
+  {
+   "claim": "n04",
+   "label": "State Highway 4",
+   "big": "~14 MILES",
+   "lines": [
+    "Brownsville to Starbase",
+    "two lanes through refuge and tidal flats"
+   ],
+   "source": "TxDOT SH 4 project materials (2025)"
+  },
+  {
+   "claim": "h01",
+   "label": "Vehicles a day",
+   "big": "645 → 6,700+",
+   "lines": [
+    "2019 to 2024: more than tenfold"
+   ],
+   "source": "TxDOT counts via RGV Business Journal (Dec 16, 2025)"
+  },
+  {
+   "claim": "n06",
+   "label": "TxDOT projection for 2050",
+   "big": "~19,700",
+   "lines": [
+    "vehicles a day, nearly 3x today's count"
+   ],
+   "source": "TxDOT (Mar 2025)"
+  },
+  {
+   "claim": "n01",
+   "label": "Four-lane widening",
+   "big": "$192M",
+   "lines": [
+    "in Texas' 2027 transportation plan (Aug 2026)",
+    "bids scheduled before August 2027"
+   ],
+   "source": "RGV Business Journal (Aug 26, 2026)"
+  }
+ ],
+ "end": {
+  "title": "Full episode on YouTube",
+  "sub": "Search “RGV News” · The Valley's road problem"
+ },
+ "kind": "carousel",
+ "out_dir": "demo/carousels/c02_ep6_sh4"
+}

@@ -1,0 +1,66 @@
+{
+ "post_date": "2026-11-29",
+ "episode": "episodes/2026-12-valley-jobs",
+ "bg": "assets/photos/ep4/aerial/a_mcallen_wide.jpg",
+ "bg_credit": "McAllen · Imagery: USGS The National Map",
+ "kicker": "BY THE NUMBERS",
+ "title": "The Valley's boom vs. its paychecks",
+ "sub": "Five numbers from our latest episode",
+ "slides": [
+  {
+   "claim": "n01",
+   "label": "Rio Grande Valley jobs, Q3 2026",
+   "big": "-0.6%",
+   "lines": [
+    "annualized: about 700 jobs lost",
+    "Texas and the U.S. still grew"
+   ],
+   "source": "Federal Reserve Bank of Dallas (Q3 2026)"
+  },
+  {
+   "claim": "n09",
+   "label": "Year through October",
+   "big": "+4,500",
+   "lines": [
+    "McAllen metro jobs, mostly health care and education",
+    "Brownsville metro: about -300"
+   ],
+   "source": "Texas Workforce Commission via RGV Business Journal (Nov 20, 2026)"
+  },
+  {
+   "claim": "n11",
+   "label": "Unemployment, September 2026",
+   "big": "6.0%",
+   "lines": [
+    "Brownsville (McAllen 5.8%, Texas 4.4%)",
+    "part of the drop: a shrinking labor force"
+   ],
+   "source": "Federal Reserve Bank of Dallas"
+  },
+  {
+   "claim": "n16",
+   "label": "Median annual wage, 2025",
+   "big": "~$36K",
+   "lines": [
+    "Hidalgo and Starr counties workforce area",
+    "lowest in Texas (state: ~$48,600)"
+   ],
+   "source": "Texas Workforce Commission via RGV Business Journal (Aug 2, 2026)"
+  },
+  {
+   "claim": "n19",
+   "label": "Valley business bankruptcies",
+   "big": "62 → 127",
+   "lines": [
+    "2024 to 2025: doubled"
+   ],
+   "source": "RGV Business Journal (Mar 7, 2026)"
+  }
+ ],
+ "end": {
+  "title": "Full episode on YouTube",
+  "sub": "Search “RGV News” · $41B in projects, 700 jobs lost"
+ },
+ "kind": "carousel",
+ "out_dir": "demo/carousels/c01_ep7_jobs"
+}
