@@ -2,5 +2,5 @@ ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-11-30  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n07: status-word ['approved']
-  n11: status-word ['approved']
+  n05s: forecast ['expected']
+  n16: superlative ['first']
