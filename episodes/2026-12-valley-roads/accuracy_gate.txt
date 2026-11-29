@@ -1,0 +1,30 @@
+ACCURACY GATE episodes/2026-12-valley-roads  post date 2026-11-23  FAIL
+
+FAIL no claims sheet: episodes/2026-12-valley-roads/claims.md
+FAIL n00: no claims row
+FAIL n01: no claims row
+FAIL n02: no claims row
+FAIL n03: no claims row
+FAIL n04: no claims row
+FAIL n05: no claims row
+FAIL n06: no claims row
+FAIL n07: no claims row
+FAIL n08: no claims row
+FAIL n09: no claims row
+FAIL n10: no claims row
+FAIL n11: no claims row
+FAIL n12: no claims row
+FAIL n13: no claims row
+FAIL n14: no claims row
+FAIL n15: no claims row
+FAIL n16: no claims row
+FAIL n17: no claims row
+FAIL n18: no claims row
+FAIL n19: no claims row
+FAIL n20: no claims row
+FAIL n21: no claims row
+FAIL n22: no claims row
+FAIL n23: no claims row
+FAIL n24: no claims row
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):

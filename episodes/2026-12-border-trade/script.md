@@ -89,7 +89,7 @@ director's "about five thousand". Reynosa vacancy is given as a range because DA
 **H02:** About fifty billion dollars in trade crosses one Rio Grande Valley bridge every year, and it just doubled in size.
 **H03:** Reynosa has about four million square feet of empty industrial space, and developers are still building.
 **H04:** The U.S. won't renew its trade deal with Mexico for the long term. Here's what that means for the Valley.
-**H05:** One AI power company is adding about a thousand jobs in Reynosa, even as other companies pull back.
+**H05:** One AI power company plans to add about a thousand jobs in Reynosa, even as other companies pull back.
 **H06:** Matamoros factory space is nearly full. Reynosa, just upriver, is at a ten-year vacancy high.
 **H07:** A Texas congressman says border investment in South Texas is frozen. Here's why.
 **H08:** If you lend to Valley truckers or warehouses, the trade deal is now on a one-year clock.

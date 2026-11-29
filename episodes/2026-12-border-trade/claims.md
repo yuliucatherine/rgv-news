@@ -1,0 +1,52 @@
+# Episode 8 claims sheet (border trade). Post date: Tue Dec 1, 2026, 5:00 PM CT
+Checked = the date the claim was last confirmed against a source. Status/forecast/time-word rows must be re-checked
+within 3 days of posting (pipeline/accuracy_gate.py).
+
+| id | claim | status | source (with date) | checked |
+|---|---|---|---|---|
+| n00 | Pharr bridge doubled capacity, 4 to 8 lanes, this fall | time-word | RGV Business Journal, Oct 8, 2026 (/news/08/10/2026/); Mexico Business News Aug 2026 (95% complete then) | 2026-11-28 |
+| n00 | About $50B in trade a year | fact | Texas Comptroller via RGV Business Journal podcast (Luis Bazán), 2026; Texas Border Business says $47B+ | 2026-11-28 |
+| n01 | Reynosa industrial vacancy at 10-year high earlier this year | superlative | DATOZ via RGV Business Journal, Jun 22, 2026 (Q1 2026) | 2026-11-28 |
+| n01 | USMCA now reviewed every year | time-word | White & Case; Greenberg Traurig; CRS R48787 (Jul-Sep 2026) | 2026-11-28 |
+| n02 | Road for trucks just got wider; factories hesitating | time-word | same as n00, n09 | 2026-11-28 |
+| n03 | (framing, no facts) | none | - | - |
+| n04 | Second structure adds 4 lanes, 100% capacity increase | fact | RGV Business Journal, Oct 8, 2026 | 2026-11-28 |
+| n04 | About 5,000 trucks a day, both directions (Bazán) | fact | RGV Business Journal podcast with Luis Bazán, 2026 | 2026-11-28 |
+| n05 | FAST lanes for pre-cleared cargo since March (DAP 15, Mar 2, 2026) | fact | Rio Grande Guardian, Bazán interview, ~Aug 2026 | 2026-11-28 |
+| n05 | 20-acre, ~300-space truck park expected early 2027 | forecast | Rio Grande Guardian, Bazán interview (operational Q1 2027) | 2026-11-28 |
+| n06 | Comptroller: ~$50B trade, ~92,000 jobs | fact | RGV Business Journal, Oct 8, 2026 | 2026-11-28 |
+| n06 | First Gateway Forum this fall; leaders named data centers, manufacturing, produce | time-word | RGV Business Journal, Oct 8, 2026; Texas Border Business | 2026-11-28 |
+| n07 | Trade corridor behind Pharr/Donna still waiting on funding | status-word | RGV Business Journal, Feb 26, 2026 (connector funding stuck); Oct 8, 2026 (roads concern) | 2026-11-28 |
+| n08 | (analysis) | opinion | - | - |
+| n09 | 'Now cross the river' is a transition, not a date | time-word | n/a (no date claim) | 2026-11-28 |
+| n09 | Q1 2026 Reynosa vacancy ~10.4%, highest DATOZ has recorded since 2016; ~4.2M sq ft empty | superlative | DATOZ via RGV Business Journal, Jun 22, 2026 | 2026-11-28 |
+| n10 | DATOZ: move-outs, adjustments, expansions on hold; other trackers ~8% | status-word | RGV Business Journal, Jun 22, 2026; Newmark and Solili 2026 reports | 2026-11-28 |
+| n11 | ~2,500 maquila jobs lost early this year; large logistics facility shut in March citing tariffs | time-word | RGV Business Journal, Mar 4 and Mar 24, 2026 | 2026-11-28 |
+| n12 | 550,000+ sq ft leased in Reynosa and Matamoros over the past year, up 59%, led by electronics | fact | RGV Business Journal, Jun 22, 2026 | 2026-11-28 |
+| n12 | Vertiv announced ~$150M Reynosa expansion, ~1,000 jobs (projected) | fact | Mexico Industry; Mexico News Daily; Clúster Industrial (Jul 9, 2026); RGV Business Journal, Jul 5, 2026 | 2026-11-28 |
+| n13 | Matamoros industrial vacancy ~3% | fact | DATOZ via RGV Business Journal, Jun 22, 2026 (3.19%) | 2026-11-28 |
+| n14 | (analysis) | opinion | - | - |
+| n15 | Jul 1: U.S. declined long-term renewal; deal stays in force; annual reviews | time-word | White & Case; Greenberg Traurig; DLA Piper; CRS (Jul-Sep 2026) | 2026-11-28 |
+| n16 | No immediate tariff/customs changes; Cuellar says investments frozen | status-word | RGV Business Journal, Jul 1, 2026; Rio Grande Guardian (Cuellar quote, attributed) | 2026-11-28 |
+| n17 | Ebrard: ten-year deal with annual review | fact | Rio Times, Oct 2026, citing Marcelo Ebrard | 2026-11-28 |
+| n18 | Valley trucking bankruptcies; business bankruptcies doubled last year (62 to 127) | time-word | RGV Business Journal, Nov 23 and Mar 7, 2026 | 2026-11-28 |
+| n19 | Pharr moving to add 384 acres to its TIRZ; vote by end of December | status-word | RGV Business Journal, Nov 23, 2026 (/news/23/11/2026/pharr-leaders-to-approve-384-acre-expansion...) | 2026-11-28 |
+| n20 | Bettcher Mission: $3M, ~50 jobs; Port of Harlingen $12.5M infrastructure push | fact | RGV Business Journal, Apr 30 and Jun 28, 2026 | 2026-11-28 |
+| n21 | Uber Freight scouting the Valley for drivers | status-word | RGV Business Journal, May 26 and Jun 12, 2026 | 2026-11-28 |
+| n22 | (advice) | opinion | - | - |
+| n22 | Pharr bridge picture is right: advice is about Texas-side land near the bridge; 'across the river' refers to tenants | visual-ok | - | 2026-11-28 |
+| n23 | Electronics and data-center suppliers leasing; e-commerce and auto parts pulled back | fact | RGV Business Journal, Jun 22 and Mar 4, 2026 | 2026-11-28 |
+| n24 | (advice; annual review cycle per n15) | opinion | - | - |
+| n24 | 'now live on the yearly review cycle' = since Jul 1, 2026 | time-word | as n15 | 2026-11-28 |
+| n25 | Calendar: TIRZ vote by end of Dec; truck park early 2027; next annual review | forecast | as n19, n05, n15 | 2026-11-28 |
+| n26 | (closing) | opinion | - | - |
+| h01 | Pharr bridge just doubled to 8 lanes; Reynosa vacancy at 10-year high | time-word | as n00, n09 | 2026-11-28 |
+| h02 | ~$50B a year crosses one bridge; it just doubled | time-word | as n00, n06 | 2026-11-28 |
+| h03 | ~4M sq ft empty in Reynosa (Q1 2026); developers still building | status-word | DATOZ via RGV Business Journal, Jun 22, 2026 ("developers keep building") | 2026-11-28 |
+| h04 | U.S. won't renew the deal long term | status-word | as n15 | 2026-11-28 |
+| h05 | One AI power company plans ~1,000 Reynosa jobs | forecast | as n12 | 2026-11-28 |
+| h05 | 'plans to add' = announced Jul 2026, not yet hired | status-word | as n12 | 2026-11-28 |
+| h06 | Matamoros nearly full (~3%); Reynosa at 10-year vacancy high | superlative | as n09, n13 | 2026-11-28 |
+| h06 | 'just upriver' is geography, not time | time-word | n/a | 2026-11-28 |
+| h07 | A Texas congressman says investment is frozen (attributed) | status-word | Rio Grande Guardian (Cuellar) | 2026-11-28 |
+| h08 | Trade deal on a one-year (annual review) clock | time-word | as n15 | 2026-11-28 |

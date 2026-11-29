@@ -321,3 +321,18 @@ Short re-cuts inherit their episode's claims sheet, plus a check that the hook l
 - Maps: every marker sits where the thing actually is; label approximate sites "(approx.)"; never reuse a launch-site marker for a different SpaceX facility; check for overlapping labels.
 - Short hooks get the same check as the episode: county, status and numbers must match the claims sheet, and the hook picture must be in the place the hook names.
 - Full audit and the fixes made: audit/AUDIT_REPORT_2026-11-28.md.
+
+### The accuracy gate is a hard step (Nov 29, 2026): nothing renders or schedules without a PASS
+Order for every episode: research → `claims.md` → script → **gate** → record → build → **gate** → schedule.
+- `python3 pipeline/accuracy_gate.py episodes/<ep> --post-date YYYY-MM-DD --shorts` must print PASS before
+  recording, again before scheduling, and again within 3 days of each post (the daily check does the last one).
+- What it enforces: a claims row with a source and a check date for every narration line and Short hook; fresh
+  re-checks (3 days) for status, forecast and time words; a status row for every risky word ("planned", "approved",
+  "just", "this month", "expected"...); no line that names one county or country over pictures that are all
+  somewhere else; no data center talk over launch-site footage or labels. A flagged picture that a person judges
+  correct gets a `visual-ok` row saying why.
+- Retro-tested Nov 29: it catches the Ep5 / s38 SpaceX site error, the old s43 Hidalgo-for-Cameron hook, and the
+  s59 Donna-for-Reynosa hook. It caught the Ep8 "across the river" line over a Weslaco aerial and the Ep7
+  unemployment line that had gone stale (Brownsville rose to 6.1% in October; the line now says "In September").
+- The gate can't judge everything: still read each line aloud against the picture before scheduling, and treat a
+  number you can't re-confirm the same day as a number you cut or soften.

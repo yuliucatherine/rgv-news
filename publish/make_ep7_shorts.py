@@ -14,7 +14,7 @@ S = [
   "Xoco Transport of Hidalgo and American Petroleum Carriers of McAllen filed for Chapter 11 protection in recent weeks, and three more carriers filed in Laredo. Court records show steep revenue drops and heavy truck debt. Valley business bankruptcies doubled last year, from 62 to 127.",
   "Sources: RGV Business Journal (Nov 23 and Mar 7, 2026). 3D flyovers over USGS imagery. Photo: formulanone, CC BY-SA 2.0.", "I Can Feel it Coming",
   ["trucking", "bankruptcy", "McAllen", "Hidalgo County", "Rio Grande Valley", "Texas"], "#Trucking #Bankruptcy #McAllen #RioGrandeValley #Texas"),
- ("s45_jobless_rate_catch", "2026-12-01T22:20:00", "Brownsville's jobless rate fell to 6%. Here's the catch",
+ ("s45_jobless_rate_catch", "2026-12-01T22:20:00", "Brownsville's jobless rate fell to 6% in September. Here's the catch",
   "Unemployment fell to 6.0% in Brownsville and 5.8% in McAllen in September, against 4.4% statewide. But the Dallas Fed notes part of that drop comes from a shrinking labor force: Brownsville's is down about 2% from a year ago, and its employment shrank at an annualized 2.8% last quarter.",
   "Source: Federal Reserve Bank of Dallas, Rio Grande Valley Economic Indicators (Q3 2026). Aerials: USGS. Photos: Billy D. Wagner, CC BY-SA 4.0; Mig Esc, CC BY 3.0.", "Unanswered Questions",
   ["Brownsville", "unemployment", "labor force", "Dallas Fed", "Rio Grande Valley", "Texas"], "#Brownsville #Jobs #Unemployment #RioGrandeValley #Texas"),

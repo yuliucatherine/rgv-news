@@ -1,0 +1,32 @@
+ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-01  PASS
+
+WARN block 15 n11: line is about ['Mexico'], this picture is ['Hidalgo']: v_donna_dusk_s.mp4
+WARN block 29 n22: line is about ['Mexico'], this picture is ['Hidalgo']: a_pharr_bridge.jpg
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n00: capacity ['capacity']
+  n00: time-word ['This fall']
+  n01: time-word ['now', 'this year']
+  n01: superlative ['highest']
+  n02: time-word ['just got', 'now']
+  n04: capacity ['capacity']
+  n05: forecast ['expected']
+  n06: time-word ['this fall']
+  n06: superlative ['first']
+  n08: superlative ['only']
+  n09: time-word ['Now']
+  n09: superlative ['first', 'highest']
+  n10: status-word ['on hold']
+  n11: time-word ['this year']
+  n11: superlative ['largest']
+  n15: time-word ['now']
+  n15: superlative ['first']
+  n16: status-word ['frozen']
+  n22: capacity ['capacity']
+  n24: time-word ['now']
+  n26: superlative ['only']
+  h01: time-word ['just doubled']
+  h02: time-word ['just doubled']
+  h05: status-word ['plans to']
+  h07: status-word ['frozen']
+  h08: time-word ['now']

@@ -547,19 +547,9 @@
    "narr": "n14",
    "visuals": [
     {
-     "image": "assets/photos/ep4/aerial/a_weslaco_wide.jpg",
-     "weight": 1.0,
-     "zoom": [
-      1.12,
-      1.0
-     ],
-     "pan": [
-      0.5,
-      0.5,
-      0.5,
-      0.5
-     ],
-     "credit": "Weslaco · Imagery: USGS The National Map"
+     "video": "demo/flyovers/v2/v_reynosa_south_s.mp4",
+     "ss": 2.0,
+     "weight": 1.0
     }
    ],
    "pad": [

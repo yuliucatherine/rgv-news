@@ -1,0 +1,46 @@
+ACCURACY GATE episodes/2026-12-data-centers  post date 2026-11-23  FAIL
+
+FAIL no claims sheet: episodes/2026-12-data-centers/claims.md
+FAIL n00: no claims row
+FAIL n01: no claims row
+FAIL n02: no claims row
+FAIL n03: no claims row
+FAIL n04: no claims row
+FAIL n05: no claims row
+FAIL n06: no claims row
+FAIL n07: no claims row
+FAIL n08: no claims row
+FAIL n09: no claims row
+FAIL n10: no claims row
+FAIL n11: no claims row
+FAIL n12: no claims row
+FAIL n13: no claims row
+FAIL n14: no claims row
+FAIL n15: no claims row
+FAIL n16: no claims row
+FAIL n17: no claims row
+FAIL n18: no claims row
+FAIL n19: no claims row
+FAIL n20: no claims row
+FAIL n21: no claims row
+FAIL n22: no claims row
+FAIL n23: no claims row
+FAIL n24: no claims row
+FAIL n25: no claims row
+FAIL n26: no claims row
+FAIL n27: no claims row
+FAIL h01: no claims row
+FAIL h02: no claims row
+FAIL h03: no claims row
+FAIL h04: no claims row
+FAIL h05: no claims row
+FAIL h06: no claims row
+FAIL block 0 n00: talks about 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'v_starbase'
+FAIL block 2 n02: talks about 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'a_starbase'
+FAIL block 13 n09: talks about 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'v_starbase'
+FAIL block 14 n10: talks about 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'a_starbase'
+FAIL block 17 n13: talks about 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'v_starbase'
+FAIL short s38_spacex_24b.json h01: 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'v_starbase'
+FAIL short s38_spacex_24b.json n09: 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'v_starbase'
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):

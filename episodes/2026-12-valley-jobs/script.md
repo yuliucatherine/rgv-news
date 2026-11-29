@@ -51,7 +51,7 @@ published it, and a "110 billion" regional total is described only as a headline
 **N10:** In the third quarter alone, the Dallas Fed says Brownsville's employment shrank at an annualized rate of almost three percent, while McAllen still grew a little.
 *ON SCREEN: Brownsville -2.8% · McAllen +0.6%*
 (Federal Reserve Bank of Dallas, Q3 2026)
-**N11:** Here's the part that's easy to misread. Unemployment actually fell, to six percent in Brownsville and five point eight in McAllen, against four point four statewide. But the Dallas Fed notes that part of that drop comes from a shrinking labor force. In Brownsville, the labor force is down about two percent from a year ago.
+**N11:** Here's the part that's easy to misread. In September, unemployment actually fell, to six percent in Brownsville and five point eight in McAllen, against four point four statewide. But the Dallas Fed notes that part of that drop comes from a shrinking labor force. In Brownsville, the labor force is down about two percent from a year ago.
 (Federal Reserve Bank of Dallas, Q3 2026)
 **N12:** A falling jobless rate usually sounds like good news. Here, some of it simply means fewer people are working or looking for work.
 
@@ -94,7 +94,7 @@ published it, and a "110 billion" regional total is described only as a headline
 
 ## SHORT HOOKS (one standalone line each; place + number + twist)
 **H01:** The Rio Grande Valley has more than forty-one billion dollars in projects on the books, and it still lost about seven hundred jobs last quarter.
-**H02:** Brownsville's unemployment rate just fell to six percent, but part of the reason is that fewer people are working or looking for work.
+**H02:** Brownsville's unemployment rate fell to about six percent in September, but part of the reason is that fewer people are working or looking for work.
 **H03:** The McAllen metro added forty-five hundred jobs in a year. Brownsville, home to the LNG and SpaceX boom, lost three hundred.
 **H04:** Two Valley trucking companies just filed for bankruptcy, and Valley business bankruptcies doubled last year.
 **H05:** The Valley's economy grew two point six percent last year, but jobs grew just two tenths of a percent. Here's why.

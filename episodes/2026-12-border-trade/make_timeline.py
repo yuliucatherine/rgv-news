@@ -88,7 +88,7 @@ B = [
       credit=RGVBJ + ", Jun 22 and Jul 5, 2026"),
     N("n13", [IMG("a_brownsville_n", zoom=(1.0, 1.12), place="Brownsville, across from Matamoros")],
       credit="Source: DATOZ via RGV Business Journal", kinetic=K(["MATAMOROS", "ABOUT 3%"], at=1.0, step=0.5, size=120)),
-    N("n14", [IMG("a_weslaco_wide", zoom=(1.12, 1.0), place="Weslaco")], kinetic=K(["A PAUSE,", "NOT A COLLAPSE"], at=1.5, step=0.5, size=120)),
+    N("n14", [{"video": f"{FLY}/v2/v_reynosa_south_s.mp4", "ss": 2.0, "weight": 1.0}], kinetic=K(["A PAUSE,", "NOT A COLLAPSE"], at=1.5, step=0.5, size=120)),
     # ---------------- part 3
     section("PART 3", "A TRADE DEAL ON A ONE-YEAR CLOCK", "Part 3: A trade deal on a one-year clock"),
     N("n15", [stat("U.S.-Mexico-Canada Agreement · July 1, 2026", "NOT RENEWED", ["stays in force", "reviewed every year"], w=0.5),
