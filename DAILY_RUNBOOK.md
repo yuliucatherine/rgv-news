@@ -162,6 +162,7 @@ Posts per episode:
   Episode 4: https://www.youtube.com/watch?v=6wr0QbbNtj0 (Metricool post 436790086)
   Episode 5: DELETED by the owner (Nov 2026, misinformation); never link it. Data-center Shorts say "search RGV News" instead.
   Episode 6: https://www.youtube.com/watch?v=VAxBJ711ChE (Metricool post 441130808)
+  Episode 7: https://www.youtube.com/watch?v=6_M4iVhp2XQ (Metricool post uuid -595226052810029786, live Nov 29)
   (Find a published post's links with getScheduledPosts over its date: providers[].detailedStatus holds the URL.)
 - Instagram and TikTok captions don't make links clickable: keep the YouTube channel link in both profile bios.
 - Schedule Metricool posts that pull from R2 one at a time: parallel downloads from the r2.dev URL can time out
