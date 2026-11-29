@@ -48,3 +48,6 @@ Checked = date last confirmed against a source (pipeline/accuracy_gate.py enforc
 | h10 | county figure $41.1B across four projects | estimate | RGV Business Journal Oct 3, 2026 (Cameron County) | 2026-11-27 |
 | h07 | 'expects ~700 permanent jobs' (company estimate) | forecast | NextDecade project page | 2026-11-29 |
 | n04 | Line lists all four county projects; port flyover's Rio Grande LNG label is correct and placed approximately | visual-ok | - | 2026-11-29 |
+| n17s | Cut of n17 for Shorts: Saronic says up to 10,000 jobs over a decade (company estimate) | forecast | Texas Tribune / USNI / Defense News 2026 (as n17) | 2026-11-27 |
+| n20s | Cut of n20 for Shorts ("this month" removed so it stays right in December): Hidalgo Nov 18, Cameron about a week later (Nov 24); movement restrictions | fact | KRGV (USDA/TAHC), Nov 18 and Nov 24, 2026 | 2026-11-28 |
+| n20s | 'Texas has put' restrictions = still in force at post date (re-check) | status-word | TAHC via KRGV, Nov 24, 2026 | 2026-11-28 |
