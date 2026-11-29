@@ -10,3 +10,6 @@ ep9 h07 4fz4rrl2D1lQXylkirbC
 ep9 h08 LtwsVm0duv5Vm6pUovRl
 ep9 h09 JWXjk58AS7sLjpayd7Cp
 ep9 h10 2PiY9zEtdpbGmQpG4pKD
+ep9 n10 v2 (Sep 28 DOE request, not Nov 20 FERC): REQUESTED 2026-11-29T21:37:32Z
+ep9 n10 v2 session skQztyrsxuJzln5N531p (flow JREDT01V59enC613FLPX)
+ep9 n10 v2 DONE, downloaded 20.3s

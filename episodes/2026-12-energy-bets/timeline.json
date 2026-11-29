@@ -434,7 +434,7 @@
       "big": "NOT YET",
       "lines": [
        "had targeted Q2 2026; none announced as of Nov 29",
-       "Nov 20: asked FERC for more time to start exports",
+       "Sept 28: asked the U.S. Energy Dept. for 5 more years to start exports",
        "company: production around 2030"
       ],
       "accent": "blue"
@@ -461,7 +461,7 @@
     0.15,
     0.3
    ],
-   "credit": "Sources: Texas LNG update (Jul 2, 2026); MyRGV (Nov 20, 2026)"
+   "credit": "Sources: Texas LNG update (Jul 2, 2026); Federal Register (Oct 20, 2026); MyRGV (Nov 20, 2026)"
   },
   {
    "narr": "n11",
@@ -881,7 +881,7 @@
       "title": "OUR WATCH LIST",
       "items": [
        "Rio Grande LNG: first gas by end of 2026",
-       "Texas LNG: final decision; FERC extension request",
+       "Texas LNG: final decision; Energy Dept. extension request",
        "Refinery: financing vs. Oct 2027 permit deadline"
       ],
       "accent": "teal"

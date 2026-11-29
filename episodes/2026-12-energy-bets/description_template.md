@@ -11,6 +11,7 @@ SOURCES
 - NextDecade project page and one-pager (2026): construction and permanent workforce
 - Inside Climate News and Texas Standard (Mar 3, 2026); Texas Public Radio (Jan 10, 2024): local tax deals for Rio Grande LNG and Texas LNG
 - Glenfarne / Texas LNG: RWE 20-year agreement (Jan 15, 2026), bank group (Feb 2026), limited notice to proceed to Kiewit (Jul 2, 2026), HPS investment (Jul 14, 2026)
+- Federal Register (Oct 20, 2026): Texas LNG Brownsville LLC, request for extension of export commencement deadline (filed Sep 28, 2026)
 - MyRGV (Nov 20, 2026): Texas LNG requests export extension due to prolonged litigation
 - LNG Prime (Jun 2024): Cameron County tax abatement for Texas LNG; KRGV (Mar 2026): Point Isabel ISD vote
 - Texas Comptroller, JETI application J0023 (Dec 2025): Texas LNG permanent jobs
