@@ -1,8 +1,9 @@
 s71_sales_tax_up uploaded 2026-11-29T17:31:32Z
 s72_41b_how_far uploaded 2026-11-29T17:31:35Z
 s73_pharr_fast_lanes uploaded 2026-11-29T17:33:31Z (superseded: re-render pending, repeat line cut)
-s74_reynosa_2500_jobs uploaded 2026-11-29T17:33:33Z
+s74_reynosa_2500_jobs uploaded 2026-11-29T17:33:33Z (superseded: source line fix pending)
 s79_coastal_opposition uploaded 2026-11-29T17:41:34Z
 s80_refinery_same_owners uploaded 2026-11-29T17:41:36Z
-s69_lng_7500_to_700 uploaded 2026-11-29T17:43:59Z (v2, fixed)
+s69_lng_7500_to_700 uploaded 2026-11-29T17:43:59Z (v2, fixed) (superseded: source line fix pending)
 s70_screwworm_ranches uploaded 2026-11-29T17:44:01Z (v2, fixed)
+s76_ten_year_or_one uploaded 2026-11-29T17:46:54Z (v2, fixed)
