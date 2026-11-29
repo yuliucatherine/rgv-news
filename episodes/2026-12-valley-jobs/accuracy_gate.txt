@@ -1,11 +1,4 @@
-ACCURACY GATE episodes/2026-12-valley-jobs  post date 2026-12-04  FAIL
+ACCURACY GATE episodes/2026-12-valley-jobs  post date 2026-12-02  PASS
 
-FAIL n05: 'RG LNG under construction; Trains 1-2 79.7% complete end of Sept; first LNG expected Q2 2027' last checked 2026-11-28, needs re-check within 3 days of 2026-12-04
-FAIL n05: 'First LNG Q2 2027' last checked 2026-11-28, needs re-check within 3 days of 2026-12-04
-FAIL n06: 'Texas LNG FID delayed two years running; Saronic 95% county abatement (June 16); phases from 2029' last checked 2026-11-27, needs re-check within 3 days of 2026-12-04
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n04: superlative ['biggest']
-  n05: status-word ['under construction']
-  n05: forecast ['expects']
-  n05: superlative ['first']

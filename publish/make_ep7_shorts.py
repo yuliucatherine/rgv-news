@@ -19,7 +19,7 @@ S = [
   "Source: Federal Reserve Bank of Dallas, Rio Grande Valley Economic Indicators (Q3 2026). Aerials: USGS. Photos: Billy D. Wagner, CC BY-SA 4.0; Mig Esc, CC BY 3.0.", "Unanswered Questions",
   ["Brownsville", "unemployment", "labor force", "Dallas Fed", "Rio Grande Valley", "Texas"], "#Brownsville #Jobs #Unemployment #RioGrandeValley #Texas"),
  ("s46_mcallen_vs_brownsville", "2026-12-01T18:20:00", "Over the past year, McAllen added 4,500 jobs and Brownsville lost 300",
-  "Over the year through October, the McAllen metro added about 4,500 jobs, mostly in health care and education, to 311,800. The Brownsville metro, home of the LNG and SpaceX boom, lost about 300. Valley job growth went from +1.4% annualized in the first quarter to -0.6% in the third.",
+  "Over the year through October, the McAllen metro added about 4,500 jobs, mostly in health care and education, to 311,800. The Brownsville metro lost about 300 over the same period. Valley job growth went from +1.4% annualized in the first quarter to -0.6% in the third.",
   "Sources: Texas Workforce Commission via RGV Business Journal (Nov 20, 2026); Federal Reserve Bank of Dallas. 3D flyover and aerials over USGS imagery. Photo: Billy D. Wagner, CC BY-SA 4.0.", "Deliberate Thought",
   ["McAllen", "Brownsville", "jobs", "Texas Workforce Commission", "Rio Grande Valley", "Texas"], "#McAllen #Brownsville #Jobs #RioGrandeValley #Texas"),
  ("s48_output_vs_jobs", "2026-12-02T10:20:00", "Valley economy grew 2.6%, jobs just 0.2%: why the gap?",
