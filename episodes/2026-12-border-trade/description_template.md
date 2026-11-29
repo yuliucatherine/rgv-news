@@ -8,7 +8,7 @@ CHAPTERS
 SOURCES
 - RGV Business Journal (Oct 8, 2026): Pharr doubles bridge capacity as data centers and produce drive new trade demand
 - RGV Business Journal (Dec 30, 2025): Pharr International Bridge expansion nears completion as trade growth accelerates (Luis Bazán; Texas Comptroller trade value)
-- Texas Border Business (2026): Pharr bridge FAST lanes and planned truck park
+- Rio Grande Guardian (2026), interview with bridge director Luis Bazán; Texas Border Business (2026): Pharr bridge FAST lanes (since Mar 2, 2026) and 20-acre truck park (expected Q1 2027)
 - RGV Business Journal (Jun 22, 2026): More industrial space sits empty in Reynosa as vacancy hits 10-year high, but developers keep building (DATOZ)
 - Newmark and Solili (2026): Reynosa industrial market reports
 - RGV Business Journal (Mar 4, 2026): Reynosa loses 2,500 maquila jobs as e-commerce and auto demand slow in the U.S.

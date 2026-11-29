@@ -1,14 +1,14 @@
 Rio Grande Valley: $41B in Projects, 700 Jobs Lost. What Builders & Investors Need to Know
 
-Cameron County counts more than $41 billion in just four projects, two LNG export terminals, SpaceX's Starbase and Saronic's Port Alpha shipyard. Yet the Dallas Fed says Rio Grande Valley employment fell at an annualized 0.6% in the third quarter, about 700 jobs. The McAllen metro added 4,500 jobs over the year while Brownsville lost 300, unemployment fell partly because the labor force shrank, and Valley wages are still the lowest in Texas. We break down where each big project really stands, why the paychecks lag, the cracks to watch (trucking bankruptcies and the screwworm quarantine), and what it means if you build, buy or lend in the Rio Grande Valley.
+Cameron County counts more than $41 billion in just four projects, two LNG export terminals, SpaceX's Starbase and Saronic's Port Alpha shipyard. Yet the Dallas Fed says Rio Grande Valley employment fell at an annualized 0.6% in the third quarter, about 700 jobs. The McAllen metro added 4,500 jobs over the year while Brownsville lost 300, unemployment fell in September partly because the labor force shrank, and Valley wages are still the lowest in Texas. We break down where each big project really stands, why the paychecks lag, the cracks to watch (trucking bankruptcies and the screwworm quarantine), and what it means if you build, buy or lend in the Rio Grande Valley.
 
 CHAPTERS
 0:00 Cold open: $41 billion in projects, 700 jobs lost
 1:00 Part 1: The money on paper
 2:07 Part 2: The jobs on the ground
-3:16 Part 3: Why the paychecks lag
-4:39 Part 4: The cracks to watch
-5:34 Part 5: What it means for builders, buyers and lenders
+3:17 Part 3: Why the paychecks lag
+4:40 Part 4: The cracks to watch
+5:36 Part 5: What it means for builders, buyers and lenders
 
 SOURCES
 - Federal Reserve Bank of Dallas: Rio Grande Valley Economic Indicators, first, second and third quarter 2026; Texas Employment Forecast (Oct 19 and Nov 23, 2026)

@@ -1,2 +1,3 @@
 ep7 episode 445040056 uuid -595226052810029786 2026-11-29 17:00 CT
 ep7 episode 445926633 uuid -595226052810029786 2026-11-29 17:00 CT (v2: screwworm date fix, Nov 28)
+ep7 episode 445965229 uuid -595226052810029786 2026-11-29 17:00 CT (v3: 'In September' unemployment line, Nov 28)

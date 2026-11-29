@@ -1,4 +1,4 @@
-Pharr Doubled Its Bridge. Reynosa's Factories Are Emptying. What Builders & Investors Need to Know
+Pharr Doubled Its Bridge. Reynosa Vacancy Hit a 10-Year High. What Builders & Investors Need to Know
 
 This fall the Pharr International Bridge doubled its capacity, from four lanes to eight, and it already carries about $50 billion in trade a year. Just across the river, Reynosa's industrial vacancy hit its highest level in a decade, about 10.4% by one count, as manufacturers waited out tariffs and a trade deal that's now reviewed every year. We break down what's growing at the border, what's holding trade back, which companies are still expanding, and what it means if you build, buy or lend in the Rio Grande Valley.
 
@@ -13,7 +13,7 @@ CHAPTERS
 SOURCES
 - RGV Business Journal (Oct 8, 2026): Pharr doubles bridge capacity as data centers and produce drive new trade demand
 - RGV Business Journal (Dec 30, 2025): Pharr International Bridge expansion nears completion as trade growth accelerates (Luis Bazán; Texas Comptroller trade value)
-- Texas Border Business (2026): Pharr bridge FAST lanes and planned truck park
+- Rio Grande Guardian (2026), interview with bridge director Luis Bazán; Texas Border Business (2026): Pharr bridge FAST lanes (since Mar 2, 2026) and 20-acre truck park (expected Q1 2027)
 - RGV Business Journal (Jun 22, 2026): More industrial space sits empty in Reynosa as vacancy hits 10-year high, but developers keep building (DATOZ)
 - Newmark and Solili (2026): Reynosa industrial market reports
 - RGV Business Journal (Mar 4, 2026): Reynosa loses 2,500 maquila jobs as e-commerce and auto demand slow in the U.S.
