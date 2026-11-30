@@ -1,5 +1,29 @@
-ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-01  PASS
+ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-04  FAIL
 
+FAIL n00: ''is building' = SpaceX says construction activity has generated 3,000+ jobs; facilities not running (see n08)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n01: 'Land, water money (MOU) and air permit done; tax breaks, state action, start of operations undecided; Starbase public hearing Dec 9' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n03: ''In late August' / 'In September'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n06: ''what's planned' / 'proposes to construct' per notice' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n07: ''had been on hold' / 'resumed'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n08: 'SpaceX says construction activity has already generated 3,000+ jobs (company, attributed); no report of the compute facility or plant operating (grading detail dropped: not confirmed by a local outlet)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n09: ''500+ permanent once it's running'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n10: 'County request: 10-year, 100% abatement; Nov 17, 2026 commissioners voted 3-2 against moving it to a public hearing; ends county application at notice stage; doesn't cancel the development' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n11: 'Starbase City Commission: public hearing Dec 9, 2026 (7 p.m.) on a Ch. 312 abatement and Ch. 380 economic development agreement; notice doesn't disclose size or length' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n11: ''December ninth' (future date)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n13: 'Governor-elect Gina Hinojosa (takes office January 2027) pledged a moratorium on new data center approvals until the Legislature passes protections; one report: not for projects operating or under construction; analysts dispute governor's authority' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n13: ''takes office in January'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n16: '(advice) done vs pending, as n03-n13' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n17: 'Watch list: Dec 9 hearing; state action after the new governor takes office; operations start' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
+FAIL n18: '(closing) 'after the December ninth hearing'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-04
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n00: status-word ['is building']
+  n04: capacity ['up to']
+  n06: status-word ['planned']
+  n07: status-word ['on hold']
+  n09: forecast ['expects']
+  n11: status-word ['proposed']
+  n13: status-word ['under construction']
   n16: status-word ['pending']
+  n17: superlative ['first']
+  n18: superlative ['only']
