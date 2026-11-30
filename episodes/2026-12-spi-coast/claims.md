@@ -44,3 +44,4 @@ desal 100 MGD rendering, RGV Reef. Status rows must be re-checked within 3 days 
 | h10 | Valley ~$347M through September | fact | as n03 | 2026-11-30 |
 | h11 | (advice) near-term vs years away | opinion | as n13 | - |
 | h12 | (framing) | none | - | - |
+| hook:s106_str_rules | KRGV: the ordinance "was approved on Wednesday, February 4"; caption says "the ordinance South Padre Island approved in February" -> approved = council adoption of the ordinance, as reported; says no more than KRGV | headline-ok | KRGV, "South Padre Island rental owners face license suspension for guest violations under new ordinance" (Feb 2026) | 2026-11-30 |

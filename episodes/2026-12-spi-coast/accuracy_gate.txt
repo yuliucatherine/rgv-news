@@ -13,6 +13,9 @@ FAIL n09: 'RGV-Desal = US Desalination + IDE Technologies JV; ~$1B privately fun
 FAIL n09: ''In this summer's reports' (no later filing found)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n15: ''for now' = TWIA rates flat for 2026 policies; 0% filing directed for 2027' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n16: 'Watch list: mayor's budget moves; TxDOT hearing; RGV Desal permit filings; convention center next step' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
+FAIL h05: '~$750M; construction not expected before 2029' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
+FAIL h06: '~$1B, privately funded, not permitted yet' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
+FAIL h07: 'convention center still undecided; county land' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
   n07: status-word ['denied']
@@ -23,3 +26,5 @@ Risky wording to read aloud once more (status, capacity, time words, superlative
   n15: time-word ['now']
   n16: superlative ['first']
   n17: superlative ['only']
+  h05: forecast ['expected']
+  h06: status-word ['planned']
