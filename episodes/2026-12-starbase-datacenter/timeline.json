@@ -88,18 +88,6 @@
     0.15,
     0.3
    ],
-   "kinetic": {
-    "words": [
-     "DEC 9",
-     "STARBASE",
-     "HEARING"
-    ],
-    "at": 10.0,
-    "step": 0.4,
-    "hold": 2.8,
-    "size": 120,
-    "box": "0x091020@0.55"
-   },
    "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
    "credit_y": 1000
   },
