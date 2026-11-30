@@ -98,6 +98,35 @@ def main():
     labels = json.load(open(os.path.join(ROOT, "audit", "flyover_labels.json")))
     claims = load_claims(os.path.join(ep, "claims.md"))
     fails, warns, notes = [], [], []
+    # Reuse rule (owner, Nov 30, 2026): a 3D flyover/animation shows up in ONE episode (and that episode's own Shorts).
+    # Viewers noticed the Falcon "water draining" flyover ~6 times. Headlines montages are per-episode files and exempt.
+    import glob as _g
+    def _vids(blocks, tl_blocks=None):
+        out = []
+        for b in blocks:
+            vis = b.get("visuals", []) if isinstance(b, dict) else ((tl_blocks or [])[b].get("visuals", []) if isinstance(b, int) and tl_blocks and b < len(tl_blocks) else [])
+            out += [v["video"] for v in vis if v.get("video") and not v["video"].endswith("headlines.mp4")]
+        return out
+    mine = _vids(tl.get("blocks", []))
+    for sc in _g.glob(os.path.join(ep, "shorts", "s*.json")):
+        mine += _vids(json.load(open(sc)).get("blocks", []), tl.get("blocks", []))
+    others = {}
+    for otl in _g.glob(os.path.join(ROOT, "episodes", "*", "timeline.json")):
+        oep = os.path.dirname(otl)
+        if os.path.abspath(oep) == os.path.abspath(ep): continue
+        try: ob = json.load(open(otl)).get("blocks", [])
+        except Exception: continue
+        for v in _vids(ob): others.setdefault(v, os.path.basename(oep))
+        for sc in _g.glob(os.path.join(oep, "shorts", "s*.json")):
+            try:
+                for v in _vids(json.load(open(sc)).get("blocks", []), ob): others.setdefault(v, os.path.basename(oep))
+            except Exception: pass
+    for v in sorted(set(mine)):
+        if v in others:
+            fails.append(f"animation reused from another episode ({others[v]}): {v}; render a new angle instead")
+    from collections import Counter as _C
+    for v, n in _C(_vids(tl.get("blocks", []))).items():
+        if n > 3: warns.append(f"animation used {n} times in this episode: {v} (max 3; vary the visuals)")
     # Layout rule (Nov 30, 2026): big kinetic words may only sit over a photo or video, never over a text card
     for k, b in enumerate(tl.get("blocks", [])):
         if isinstance(b, dict) and b.get("kinetic") and any("card" in v for v in b.get("visuals", [])):

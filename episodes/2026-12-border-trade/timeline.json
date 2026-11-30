@@ -39,10 +39,19 @@
    "narr": "n00",
    "visuals": [
     {
-     "video": "demo/flyovers/v2/v_pharr_bridge_top_s.mp4",
-     "ss": 0,
+     "image": "assets/photos/ep6/aerial/a_pharr_bridge.jpg",
      "weight": 0.6,
-     "len": 6.0
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.5
+     ],
+     "credit": "Pharr International Bridge · Imagery: USGS The National Map"
     },
     {
      "card": {
@@ -63,8 +72,7 @@
     0.3
    ],
    "chapter": "Cold open: a bigger bridge, emptier factories",
-   "credit": "Source: RGV Business Journal, Oct 8, 2026; Texas Comptroller",
-   "credit_y": 1000
+   "credit": "Source: RGV Business Journal, Oct 8, 2026; Texas Comptroller"
   },
   {
    "narr": "n01",
@@ -137,10 +145,19 @@
    "narr": "n03",
    "visuals": [
     {
-     "video": "demo/flyovers/v2/v_donna_dusk_s.mp4",
-     "ss": 0,
+     "image": "assets/photos/ep13/aerial/a_pharr_industrial.jpg",
      "weight": 1.0,
-     "len": 9.9
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr, north of the international bridge · Imagery: USGS The National Map"
     }
    ],
    "pad": [
@@ -206,12 +223,6 @@
    "narr": "n04",
    "visuals": [
     {
-     "video": "demo/flyovers/v2/v_pharr_bridge_top_s.mp4",
-     "ss": 6.5,
-     "weight": 0.55,
-     "len": 8.0
-    },
-    {
      "card": {
       "type": "stat",
       "label": "Bridge director Luis Bazán",
@@ -222,15 +233,14 @@
       ],
       "accent": "teal"
      },
-     "weight": 0.45
+     "weight": 1.0
     }
    ],
    "pad": [
     0.15,
     0.3
    ],
-   "credit": "Source: RGV Business Journal, Oct 8, 2026 and Dec 30, 2025",
-   "credit_y": 1000
+   "credit": "Source: RGV Business Journal, Oct 8, 2026 and Dec 30, 2025"
   },
   {
    "narr": "n05",
@@ -458,18 +468,26 @@
      "weight": 0.5
     },
     {
-     "video": "demo/flyovers/v2/v_donna_dusk_s.mp4",
-     "ss": 10.0,
+     "image": "assets/photos/ep13/aerial/a_hidalgo.jpg",
      "weight": 0.5,
-     "len": 6.0
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Hidalgo, across the river from Reynosa · Imagery: USGS The National Map"
     }
    ],
    "pad": [
     0.15,
     0.3
    ],
-   "credit": "Source: RGV Business Journal, Mar 4 and Mar 24, 2026",
-   "credit_y": 1000
+   "credit": "Source: RGV Business Journal, Mar 4 and Mar 24, 2026"
   },
   {
    "narr": "n12",
@@ -1042,10 +1060,19 @@
    "narr": "n26",
    "visuals": [
     {
-     "video": "demo/flyovers/v2/v_pharr_bridge_top_s.mp4",
-     "ss": 0,
+     "image": "assets/photos/ep6/aerial/a_pharr_bridge.jpg",
      "weight": 0.5,
-     "len": 7.0
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.4,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr International Bridge · Imagery: USGS The National Map"
     },
     {
      "image": "assets/photos/ep4/aerial/a_mcallen_n.jpg",

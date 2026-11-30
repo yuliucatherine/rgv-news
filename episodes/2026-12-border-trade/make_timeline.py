@@ -29,7 +29,7 @@ def V(path, ss=0, ln=None, w=1.0):
 
 def IMG(name, w=1.0, zoom=(1.0, 1.12), pan=(0.5, 0.5, 0.5, 0.5), place=None):
     if name.startswith("a_"):
-        d = next(f"assets/photos/{e}/aerial" for e in ("ep6", "ep5", "ep4") if os.path.exists(f"assets/photos/{e}/aerial/{name}.jpg"))
+        d = next(f"assets/photos/{e}/aerial" for e in ("ep13", "ep6", "ep5", "ep4") if os.path.exists(f"assets/photos/{e}/aerial/{name}.jpg"))
         path, credit = f"{d}/{name}.jpg", (f"{place} · {USGS}" if place else USGS)
     else:
         c = CRED[name]; path = f"{PHOTO_DIRS[name[0]]}/{name}.jpg"
@@ -52,20 +52,19 @@ def section(tag, title, chapter, accent="orange"):
 
 B = [
     # ---------------- cold open
-    N("n00", [V(PHR, 0, 6.0, w=0.6),
+    N("n00", [IMG("a_pharr_bridge", 0.6, zoom=(1.0, 1.15), pan=(0.45, 0.5, 0.55, 0.5), place="Pharr International Bridge"),
               stat("Pharr International Bridge", "4 → 8 LANES", ["second structure open this fall", "about $50B in trade a year"], w=0.4)],
       chapter="Cold open: a bigger bridge, emptier factories", credit=RGVBJ + ", Oct 8, 2026; Texas Comptroller"),
     N("n01", [V(REY, 0, 12.0)], credit="Source: DATOZ via RGV Business Journal, Jun 22, 2026",
       kinetic=K(["10-YEAR HIGH", "IN VACANCY"], at=6.0, step=0.5, size=110)),
     N("n02", [IMG("a_pharr_n", 0.5, zoom=(1.0, 1.12), place="Pharr"), IMG("r09", 0.5, zoom=(1.0, 1.1), place="McAllen")]),
-    N("n03", [V(DON, 0, 9.9)]),
+    N("n03", [IMG("a_pharr_industrial", zoom=(1.0, 1.12), place="Pharr, north of the international bridge")]),
     {"label": "on the record", "dur": 6.0, "visuals": [V(HL, 0, 6.0)], "pad": [0, 0]},
     {"label": "title", "dur": 2.5, "visuals": [C({"type": "title", "title": "THE BORDER TRADE BET",
                                                 "sub": "A bigger bridge, emptier factories"})], "pad": [0.5, 0.8]},
     # ---------------- part 1
     section("PART 1", "THE BIGGER BRIDGE", "Part 1: The bigger bridge"),
-    N("n04", [V(PHR, 6.5, 8.0, w=0.55),
-              stat("Bridge director Luis Bazán", "~5,000", ["trucks a day, both directions", "new structure: 4 more lanes, 100% more capacity"], "teal", w=0.45)],
+    N("n04", [stat("Bridge director Luis Bazán", "~5,000", ["trucks a day, both directions", "new structure: 4 more lanes, 100% more capacity"], "teal")],
       credit=RGVBJ + ", Oct 8, 2026 and Dec 30, 2025"),
     N("n05", [lst("PHARR BRIDGE UPGRADES", ["FAST lanes for pre-cleared cargo: since March", "20-acre truck park, about 300 spaces: early 2027"], "teal", w=0.5),
               IMG("a_pharr_bridge", 0.5, zoom=(1.0, 1.12), place="Pharr International Bridge")], credit="Source: Texas Border Business (2026)"),
@@ -82,7 +81,7 @@ B = [
                                              "Not a wave of speculative building"], "blue", w=0.5), V(BARS, 9.5, 7.0, w=0.5)],
       credit="Sources: DATOZ via RGV Business Journal; Newmark; Solili"),
     N("n11", [stat("Reynosa · early 2026", "-2,500", ["maquila jobs", "a large logistics facility closed in March"], w=0.5),
-              V(DON, 10.0, 6.0, w=0.5)], credit=RGVBJ + ", Mar 4 and Mar 24, 2026"),
+              IMG("a_hidalgo", 0.5, zoom=(1.0, 1.12), place="Hidalgo, across the river from Reynosa")], credit=RGVBJ + ", Mar 4 and Mar 24, 2026"),
     N("n12", [stat("Leased in Reynosa and Matamoros, past year", "553,000+ SQ FT", ["up 59%", "led by electronics"], "teal", w=0.5),
               stat("Vertiv · power equipment for AI data centers", "$150M", ["expansion in Reynosa", "about 1,000 jobs"], "teal", w=0.5)],
       credit=RGVBJ + ", Jun 22 and Jul 5, 2026"),
@@ -126,7 +125,7 @@ B = [
                                      "The trade deal's next annual review"], "teal", w=0.5),
               IMG("a_donna_bridge", 0.5, zoom=(1.15, 1.0), place="Donna International Bridge")],
       credit="Sources: RGV Business Journal, Nov 23 and Jul 1, 2026; Texas Border Business"),
-    N("n26", [V(PHR, 0, 7.0, w=0.5), IMG("a_mcallen_n", 0.5, zoom=(1.15, 1.0), place="McAllen")]),
+    N("n26", [IMG("a_pharr_bridge", 0.5, zoom=(1.15, 1.0), pan=(0.6, 0.4, 0.5, 0.5), place="Pharr International Bridge"), IMG("a_mcallen_n", 0.5, zoom=(1.15, 1.0), place="McAllen")]),
     {"label": "end", "dur": 3, "visuals": [C({"type": "title", "title": "RGV NEWS",
                                               "sub": "Not financial advice · Sources in the description"})], "pad": [0.5, 0.8]},
 ]

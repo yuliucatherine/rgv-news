@@ -416,3 +416,11 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 - After any disk-full or crash, check frame folders for empty/truncated PNGs before resuming (geo_shot skips files that exist):
   python3 -c "from PIL import Image;import glob,os;[os.remove(f) for f in glob.glob('<frames>/f*.png') if os.path.getsize(f)<50000]"
   and confirm each smoothed flyover is the expected length (12 s render x2 = 24 s). Ep12's first build failed on a 2.7 s flyover (frames 33-36 damaged).
+
+## Don't reuse 3D animations across episodes (owner, Nov 30, 2026)
+- Viewers noticed the Falcon Reservoir "water draining" flyover about six times (Ep1, Ep2 x3, Ep5, Shorts s4/s23/s43).
+- Rule: each Blender flyover/animation belongs to ONE episode and that episode's own Shorts. A new episode gets its own new angle;
+  if a render doesn't work out, use still aerials (photos may be reused with a different crop) rather than an old animation.
+- Within an episode, use one animation at most 3 times (different segments).
+- The accuracy gate enforces it: FAIL "animation reused from another episode", WARN "animation used N times in this episode".
+- Ep8 (posting Dec 1) was fixed on Nov 30: the reused Pharr bridge orbit and Donna dusk flyovers were replaced with aerial photos.
