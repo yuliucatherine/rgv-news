@@ -2,15 +2,4 @@ ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-01  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n00: status-word ['is building']
-  n04: capacity ['up to']
-  n06: status-word ['planned']
-  n07: status-word ['on hold']
-  n09: forecast ['expects']
-  n11: status-word ['proposed']
-  n13: status-word ['under construction']
   n16: status-word ['pending']
-  n17: superlative ['first']
-  n18: superlative ['only']
-  h05: capacity ['up to']
-  h08: status-word ['on hold']
