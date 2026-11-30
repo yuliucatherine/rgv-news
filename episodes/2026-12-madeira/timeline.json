@@ -1,0 +1,592 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep14/episode14.mp4",
+ "audio_dir": "episodes/2026-12-madeira/audio",
+ "narration_json": "episodes/2026-12-madeira/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 0,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 2,
+    "offset": 70
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 4,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep14/v_nbrownsville_s.mp4",
+     "ss": 0,
+     "weight": 0.6,
+     "len": 12.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Madeira · master-planned community",
+      "big": "~1,300 ACRES",
+      "lines": [
+       "~3,000 home lots planned",
+       "240 acres commercial / mixed-use",
+       "between Brownsville and Harlingen"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.4
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: what's built, what's planned, who pays",
+   "credit": "Sources: City of Brownsville; MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHERE IT STANDS",
+      "items": [
+       "Selling now: phase 1 homes (builders)",
+       "Years out: most of the plan",
+       "Arena: turned down by voters 3 times"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: City of Brownsville; MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep14/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "WHAT'S THERE",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: What's there",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "TIMELINE",
+      "items": [
+       "Dec 2020: tax zone (TIRZ) created",
+       "Feb 2022: ceremonial groundbreaking",
+       "Apr 2025: city marks the opening",
+       "Phase 1: south end of the site"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Feb 28, 2022; Feb 28, 2025); City of Brownsville; VirtualBX",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Villa Homes at Madeira",
+      "big": "FROM $350s",
+      "lines": [
+       "lots 8,000-16,000 sq ft",
+       "Acacia Place plans from ~$435K (listing)",
+       "lots listed ~$87K-$92K (Aug 2026)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.6
+    },
+    {
+     "video": "demo/ep14/v_nbrownsville_s.mp4",
+     "ss": 12.0,
+     "weight": 0.4,
+     "len": 8.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Villa Homes; Trulia / Zillow listings; eXp Realty listings (Aug 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "PLANNED AMENITIES",
+      "items": [
+       "~13 miles of hike-and-bike trails",
+       "Parks, pools, clubhouses, tennis",
+       "Next to South Texas Academy for Medical Professions",
+       "Los Fresnos ISD elementary planned nearby"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: City of Brownsville; MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "WHO PAYS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Who pays",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "HOW A TIRZ WORKS",
+      "items": [
+       "Base value: taxes flow as before",
+       "New value: part of the tax growth goes to the zone",
+       "The zone pays for roads, water, sewer"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County; Virtual Builders Exchange; Texas Tax Code Ch. 311",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Madeira TIRZ No. 4",
+      "big": "~$90M",
+      "lines": [
+       "city infrastructure, repaid from 50% of future tax revenue (VirtualBX)",
+       "Cameron County: 60% of its operating tax on new value"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County; Virtual Builders Exchange; Texas Tax Code Ch. 311",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHAT IT DEPENDS ON",
+      "items": [
+       "More homes and businesses: more to reimburse",
+       "Slow growth: less to reimburse"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County; Virtual Builders Exchange; Texas Tax Code Ch. 311",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "THE ARENA",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The arena",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Proposed Cameron County arena",
+      "big": "$125M-$150M",
+      "lines": [
+       "county study cost estimate",
+       "funding: venue tax on hotel rooms and car rentals"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 3, 2021; May 7, 2022; Apr 17 and May 5, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "ARENA VOTES",
+      "items": [
+       "Nov 2021: no, by 75 votes",
+       "May 2022: no, by 209 votes",
+       "May 2025: no, about 61% to 39%"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 3, 2021; May 7, 2022; Apr 17 and May 5, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Developer's timeline",
+      "big": "~10 YEARS",
+      "lines": [
+       "to build out the site",
+       "commercial after enough homes"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Estrella Reinvestment Zone No. 6 (July 2026)",
+      "big": "~1,000 ACRES",
+      "lines": [
+       "north of the toll road",
+       "anticipated taxable value $2B+"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.3,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Estrella site not shown · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Brownsville City Commission (Jul 7, 2026) via Govly; Citizen Portal; KRGV",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Lots sold to builders phase by phase",
+       "Commercial comes after homes (developer)",
+       "Plan around the residential phases"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: City of Brownsville; MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUY",
+      "items": [
+       "Compare builders, lot sizes, price per sq ft",
+       "Ask which taxes and fees apply",
+       "A TIRZ redirects taxes; it isn't a new tax"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County; Virtual Builders Exchange; Texas Tax Code Ch. 311",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Payback depends on growth in the zone",
+       "Developer's timeline: ~10 years",
+       "Underwrite each phase on its own sales"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County; Virtual Builders Exchange; Texas Tax Code Ch. 311",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "How fast phase 1 fills in",
+       "When phases 2 and 3 start",
+       "Whether commercial building begins",
+       "Estrella's next steps"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: City of Brownsville; MyRGV / Brownsville Herald (Feb 28, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n17",
+   "visuals": [
+    {
+     "video": "demo/ep14/v_nbrownsville_s.mp4",
+     "ss": 2.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}
