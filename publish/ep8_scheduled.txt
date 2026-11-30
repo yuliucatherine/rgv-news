@@ -1,3 +1,4 @@
 ep8 episode 445590816 uuid 3997045231187674312 2026-12-01 17:00 CT
 ep8 episode 445961637 uuid 3997045231187674312 2026-12-01 17:00 CT (v2: n14 Reynosa visual, title fix, Nov 28)
 ep8 episode 447076597 uuid 3997045231187674312 2026-12-01 17:00 CT (v3: n21 re-recorded in past tense "In May and June, reports said Uber Freight was scouting..."; media episodes/2026-11-30/episode8_v3.mp4; Nov 30)
+ep8 episode 447784050 uuid 3997045231187674312 2026-12-01 17:00 CT (v4, Nov 30: reused 3D flyovers (Pharr bridge orbit, Donna dusk) replaced by aerial photos per owner's no-repeat rule; media episodes/2026-11-30/episode8_v4.mp4; VISUALS credit line updated. Shorts s55 s56 s59 s62 s73 s74 rebuilt and re-uploaded to shorts/2026-11-29; covers made distinct and re-uploaded)

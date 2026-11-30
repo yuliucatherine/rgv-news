@@ -52,7 +52,7 @@ def section(tag, title, chapter, accent="orange"):
 
 B = [
     # ---------------- cold open
-    N("n00", [IMG("a_pharr_bridge", 0.6, zoom=(1.0, 1.15), pan=(0.45, 0.5, 0.55, 0.5), place="Pharr International Bridge"),
+    N("n00", [IMG("a_pharr_bridge", 0.6, zoom=(1.05, 1.3), pan=(0.43, 0.62, 0.43, 0.62), place="Pharr International Bridge (imagery predates the new lanes)"),
               stat("Pharr International Bridge", "4 → 8 LANES", ["second structure open this fall", "about $50B in trade a year"], w=0.4)],
       chapter="Cold open: a bigger bridge, emptier factories", credit=RGVBJ + ", Oct 8, 2026; Texas Comptroller"),
     N("n01", [V(REY, 0, 12.0)], credit="Source: DATOZ via RGV Business Journal, Jun 22, 2026",
@@ -125,7 +125,7 @@ B = [
                                      "The trade deal's next annual review"], "teal", w=0.5),
               IMG("a_donna_bridge", 0.5, zoom=(1.15, 1.0), place="Donna International Bridge")],
       credit="Sources: RGV Business Journal, Nov 23 and Jul 1, 2026; Texas Border Business"),
-    N("n26", [IMG("a_pharr_bridge", 0.5, zoom=(1.15, 1.0), pan=(0.6, 0.4, 0.5, 0.5), place="Pharr International Bridge"), IMG("a_mcallen_n", 0.5, zoom=(1.15, 1.0), place="McAllen")]),
+    N("n26", [IMG("a_pharr_bridge", 0.5, zoom=(1.3, 1.05), pan=(0.43, 0.65, 0.43, 0.6), place="Pharr International Bridge (imagery predates the new lanes)"), IMG("a_mcallen_n", 0.5, zoom=(1.15, 1.0), place="McAllen")]),
     {"label": "end", "dur": 3, "visuals": [C({"type": "title", "title": "RGV NEWS",
                                               "sub": "Not financial advice · Sources in the description"})], "pad": [0.5, 0.8]},
 ]
