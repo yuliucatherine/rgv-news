@@ -398,3 +398,12 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
   source says so. A question mark doesn't fix a misleading headline.
 - Read hooks the way a stranger scrolling past would: if the top line alone could be repeated as a false claim
   ("SpaceX is leaving"), rewrite it.
+
+## Daily episodes (owner, Nov 30, 2026: "work on more episodes and post more stuff")
+- From Thu Dec 4: one episode every day at 5:00 PM Central (Ep9 Dec 3, Ep10 Dec 4, Ep11 Dec 5, Ep12 Dec 6 ...).
+- Shorts: 7 a day (10:20, 12:20, 14:20, 16:20, 18:20, 20:20, 22:20). Each episode brings ~12 fresh hooks recorded for
+  the Short (not cut from episode lines), so supply runs ahead of slots; keep the best, rotate episodes so the same
+  topic doesn't post back to back.
+- Per episode: a carousel (12:00 next day or 20:00 same day) and a Story at 17:10.
+- Plan topics a week ahead in publish/episode_plan.md; no topic repeated within 14 days; neutral; same accuracy gate,
+  headline check and frame-by-frame QC as before. Speed never overrides a failed check: hold the post instead.
