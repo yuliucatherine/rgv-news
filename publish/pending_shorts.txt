@@ -5,3 +5,6 @@ s72_41b_how_far | ep7 2026-12-valley-jobs | 2026-12-04 16:20 | same | re-check n
 # Ep10 READY (Nov 30): demo QC passed after fixes; on R2: episodes/2026-11-30/episode10.mp4, episode10_thumb.jpg, shorts/2026-11-30/s81..s92, covers/2026-11-30/s81..s92.
 #   To do Dec 1-3: re-check Ep10 claims (gate --post-date 2026-12-04), then schedule Ep10 at Dec 4 17:00 (YouTube + Facebook; description.md; title.txt),
 #   then its 12 Shorts via publish/make_ep10_shorts.py <url> <slots.json> (s82/s84/s91/s92 before Dec 9 18:00).
+# Ep11 READY (Nov 30): QC passed after fixes (kinetic overlap removed, 5 covers made distinct, thumbnail kicker fixed); on R2: episodes/2026-11-30/episode11.mp4,
+#   episode11_thumb.jpg, shorts/2026-11-30/s93..s104, covers/2026-11-30/s93..s104. To do Dec 2-4: re-check Ep11 claims (gate --post-date 2026-12-05),
+#   schedule Ep11 Dec 5 17:00, then its Shorts via publish/make_ep11_shorts.py.
