@@ -1,0 +1,3 @@
+{"frames_dir": "demo/ep11/port_east_golden", "labels_json": "demo/ep11/port_east_golden/labels.json", "out_mp4": "demo/ep11/v_port_east.mp4",
+ "fps_in": 24, "labels_from": 0.1,
+ "credit": "Imagery: USGS The National Map · Elevation: AWS Terrain Tiles · Saronic's leased site not shown (exact parcel not published)"}

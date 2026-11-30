@@ -1,0 +1,83 @@
+{
+ "terrain_dir": "data/terrain_portsh4",
+ "texture": "data/terrain_portsh4/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 1.5,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 28,
+ "imagery_glow": 0.0,
+ "imagery_tint": [
+  1.04,
+  0.98,
+  0.9
+ ],
+ "world_color": [
+  0.45,
+  0.5,
+  0.65
+ ],
+ "world_strength": 0.15,
+ "sun": {
+  "elevation": 16,
+  "energy": 2.4,
+  "color": [
+   1.0,
+   0.82,
+   0.6
+  ],
+  "angle": 3,
+  "azimuth": -70
+ },
+ "sky": {
+  "sun_elevation": 16,
+  "sun_rotation": 250,
+  "strength": 0.08
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -97.445,
+    25.964
+   ],
+   "height": 46,
+   "look_at": [
+    -97.405,
+    25.957
+   ]
+  },
+  "end": {
+   "over": [
+    -97.405,
+    25.97
+   ],
+   "height": 40,
+   "look_at": [
+    -97.372,
+    25.962
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "Port of Brownsville",
+   "lon": -97.402,
+   "lat": 25.953
+  },
+  {
+   "name": "Brownsville Ship Channel",
+   "lon": -97.33,
+   "lat": 25.972
+  }
+ ]
+}
