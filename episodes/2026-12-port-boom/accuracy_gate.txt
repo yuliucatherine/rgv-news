@@ -1,0 +1,6 @@
+ACCURACY GATE episodes/2026-12-port-boom  post date 2026-12-01  FAIL
+
+FAIL n29: status-word wording ['is building'] but no 'status-word' row in claims.md: "The port is building something real. The winners will be the projects sized for what stays after twenty twenty-seven. Th"
+FAIL n29: forecast wording ['will be'] but no 'forecast' row in claims.md: "The port is building something real. The winners will be the projects sized for what stays after twenty twenty-seven. Th"
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):

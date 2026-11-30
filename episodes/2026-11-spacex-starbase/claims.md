@@ -13,3 +13,5 @@
 | n27 | 'SpaceX now has options' = Grimes and Louisiana announced Aug 2026 | time-word | as n26, n27 | 2026-11-28 |
 | n28 | 'take the deal today' is SpaceX's quoted ultimatum, not our date | time-word | quote (Texas Tribune via KRGV, Aug 31, 2026) | 2026-11-15 |
 | n28 | NOT USED: 'we'll look at our other facilities' is not a confirmed quote (sources: SpaceX would look at property near its operations). Cut from s19 on Nov 28. | none | - | - |
+| n30 | Starship is a test program; booster lost and ship caught within two days (owner's own launch footage, Nov 2026); setbacks can bring investigations | fact | owner footage; launch coverage (Nov 2026) | 2026-11-29 |
+| n33 | Risks: one-company dependence (opinion); SH 4 widening done around 2030 = TxDOT bids before Aug 2027 (2027 UTP) + 2.5-3 years construction; water projects depend on SpaceX's scheduled MOU payments ($40M escrow + 6 quarterly $30M); SpaceX investing elsewhere (Grimes County chip plant, Louisiana launch site) | forecast | TxDOT 2027 UTP (Aug 2026); TxDOT SH 4 materials (2025); Texas Tribune Aug 31, 2026; Office of the Governor Aug 6, 2026 | 2026-11-29 |

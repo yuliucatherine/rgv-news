@@ -9,3 +9,7 @@
 | n06 | Channel project cost more than half a billion ($539M); NextDecade paid ~$400M (Phase 1); Phase 2 $139.5M federal + port | fact | RGV Business Journal, Jun 25, 2026; MyRGV (Brownsville Herald), Jun 25, 2026; Dredging Today, Dec 2024 | 2026-11-28 |
 | n07 | NextDecade leases ~984 acres from the port, 30-year term | fact | RGV Business Journal, Jun 26, 2026 | 2026-11-18 |
 | n20 | 'now orbits a few big employers' = current local economy (2026) | time-word | as n19 | 2026-11-18 |
+| n24 | (framing) | none | - | - |
+| n27 | (advice) opportunities: workforce housing near Highway 48, industrial/logistics along the deeper channel, services | opinion | - | - |
+| n28 | Watch list: federal decisions on more LNG trains (RG LNG Train 6 in FERC pre-filing); Saronic's hiring (15 openings Sept 2026); ERCOT grid upgrades for the Valley (ERCOT study: reliability issues near ~3,200 MW peak) | forecast | NextDecade Train 6 page; RGV Business Journal Sep 22, 2026; RGV Business Journal Aug 5, 2026 (ERCOT study) | 2026-11-29 |
+| n29 | (closing opinion) projects sized for what stays after the construction peak | opinion | - | - |
