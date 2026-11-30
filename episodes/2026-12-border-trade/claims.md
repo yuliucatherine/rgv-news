@@ -16,29 +16,29 @@ within 3 days of posting (pipeline/accuracy_gate.py).
 | n05 | 20-acre, ~300-space truck park expected early 2027 | forecast | Rio Grande Guardian, Bazán interview (operational Q1 2027) | 2026-11-28 |
 | n06 | Comptroller: ~$50B trade, ~92,000 jobs | fact | RGV Business Journal, Oct 8, 2026 | 2026-11-27 |
 | n06 | First Gateway Forum this fall; leaders named data centers, manufacturing, produce | time-word | RGV Business Journal, Oct 8, 2026; Texas Border Business | 2026-11-28 |
-| n07 | Trade corridor behind Pharr/Donna still waiting on funding | status-word | RGV Business Journal, Feb 26, 2026 (connector funding stuck); Oct 8, 2026 (roads concern) | 2026-11-27 |
+| n07 | Trade corridor behind Pharr/Donna still waiting on funding | status-word | RGV Business Journal, Feb 26, 2026 (connector funding stuck); Oct 8, 2026 (roads concern) (re-checked Nov 29: funding still on hold, no newer report) | 2026-11-29 |
 | n08 | (analysis) | opinion | - | - |
 | n09 | 'Now cross the river' is a transition, not a date | time-word | n/a (no date claim) | 2026-11-28 |
 | n09 | Q1 2026 Reynosa vacancy ~10.4%, highest DATOZ has recorded since 2016; ~4.2M sq ft empty | superlative | DATOZ via RGV Business Journal, Jun 22, 2026 | 2026-11-27 |
-| n10 | DATOZ: move-outs, adjustments, expansions on hold; other trackers ~8% | status-word | RGV Business Journal, Jun 22, 2026; Newmark and Solili 2026 reports | 2026-11-27 |
-| n11 | ~2,500 maquila jobs lost early this year; large logistics facility shut in March citing tariffs | time-word | RGV Business Journal, Mar 4 and Mar 24, 2026 | 2026-11-27 |
+| n10 | DATOZ: move-outs, adjustments, expansions on hold; other trackers ~8% | status-word | RGV Business Journal, Jun 22, 2026; Newmark and Solili 2026 reports (re-checked Nov 29: historical fact, no change) | 2026-11-29 |
+| n11 | ~2,500 maquila jobs lost early this year; large logistics facility shut in March citing tariffs | time-word | RGV Business Journal, Mar 4 and Mar 24, 2026 (re-checked Nov 29: historical fact, no change) | 2026-11-29 |
 | n12 | 550,000+ sq ft leased in Reynosa and Matamoros over the past year, up 59%, led by electronics | fact | RGV Business Journal, Jun 22, 2026 | 2026-11-27 |
 | n12 | Vertiv announced ~$150M Reynosa expansion, ~1,000 jobs (projected) | fact | Mexico Industry; Mexico News Daily; Clúster Industrial (Jul 9, 2026); RGV Business Journal, Jul 5, 2026 | 2026-11-28 |
 | n13 | Matamoros industrial vacancy ~3% | fact | DATOZ via RGV Business Journal, Jun 22, 2026 (3.19%) | 2026-11-27 |
 | n14 | (analysis) | opinion | - | - |
 | n15 | Jul 1: U.S. declined long-term renewal; deal stays in force; annual reviews | time-word | White & Case; Greenberg Traurig; DLA Piper; CRS (Jul-Sep 2026) | 2026-11-28 |
-| n16 | No immediate tariff/customs changes; Cuellar says investments frozen | status-word | RGV Business Journal, Jul 1, 2026; Rio Grande Guardian (Cuellar quote, attributed) | 2026-11-27 |
+| n16 | No immediate tariff/customs changes; Cuellar says investments frozen | status-word | RGV Business Journal, Jul 1, 2026; Rio Grande Guardian (Cuellar quote, attributed) (re-checked Nov 29: historical fact, no change) | 2026-11-29 |
 | n17 | Ebrard: ten-year deal with annual review | fact | Rio Times, Oct 2026, citing Marcelo Ebrard | 2026-11-27 |
-| n18 | Valley trucking bankruptcies; business bankruptcies doubled last year (62 to 127) | time-word | RGV Business Journal, Nov 23 and Mar 7, 2026 | 2026-11-27 |
-| n19 | Pharr moving to add 384 acres to its TIRZ; vote by end of December | status-word | RGV Business Journal, Nov 23, 2026 (/news/23/11/2026/pharr-leaders-to-approve-384-acre-expansion...) | 2026-11-27 |
+| n18 | Valley trucking bankruptcies; business bankruptcies doubled last year (62 to 127) | time-word | RGV Business Journal, Nov 23 and Mar 7, 2026 (re-checked Nov 29: historical fact, no change) | 2026-11-29 |
+| n19 | Pharr moving to add 384 acres to its TIRZ; vote by end of December | status-word | RGV Business Journal, Nov 23, 2026 (/news/23/11/2026/pharr-leaders-to-approve-384-acre-expansion...) (re-checked Nov 29: 1st reading Nov 2, Nov 16 meeting canceled, final readings slated by end of Dec) | 2026-11-29 |
 | n20 | Bettcher Mission: $3M, ~50 jobs; Port of Harlingen $12.5M infrastructure push | fact | RGV Business Journal, Apr 30 and Jun 28, 2026 | 2026-11-27 |
-| n21 | Uber Freight scouting the Valley for drivers | status-word | RGV Business Journal, May 26 and Jun 12, 2026 | 2026-11-27 |
+| n21 | Reports in May and June 2026 said Uber Freight was scouting the Valley for local truck drivers (re-recorded Nov 29 in past tense: no newer report found) | status-word | RGV Business Journal, May 26 and Jun 12, 2026 | 2026-11-29 |
 | n22 | (advice) | opinion | - | - |
 | n22 | Pharr bridge picture is right: advice is about Texas-side land near the bridge; 'across the river' refers to tenants | visual-ok | - | 2026-11-28 |
 | n23 | Electronics and data-center suppliers leasing; e-commerce and auto parts pulled back | fact | RGV Business Journal, Jun 22 and Mar 4, 2026 | 2026-11-27 |
 | n24 | (advice; annual review cycle per n15) | opinion | - | - |
 | n24 | 'now live on the yearly review cycle' = since Jul 1, 2026 | time-word | as n15 | 2026-11-28 |
-| n25 | Calendar: TIRZ vote by end of Dec; truck park early 2027; next annual review | forecast | as n19, n05, n15 | 2026-11-27 |
+| n25 | Calendar: TIRZ vote by end of Dec; truck park early 2027; next annual review | forecast | as n19, n05, n15 (re-checked Nov 29: TIRZ still pending; truck park source unchanged) | 2026-11-29 |
 | n26 | (closing) | opinion | - | - |
 | h01 | Pharr bridge just doubled to 8 lanes; Reynosa vacancy at 10-year high | time-word | as n00, n09 | 2026-11-27 |
 | h02 | ~$50B a year crosses one bridge; it just doubled | time-word | as n00, n06 | 2026-11-28 |
