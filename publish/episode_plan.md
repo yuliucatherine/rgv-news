@@ -2,8 +2,11 @@
 | Ep | Date | Topic | Status |
 |---|---|---|---|
 | 9 | Thu Dec 3 | Brownsville's energy bets (LNG x2, refinery) | scheduled (446874427) |
-| 10 | Fri Dec 4 | Starbase update: SpaceX data center site near the Port of Brownsville, construction status, Dec 9 city hearing | researching |
-| 11 | Sat Dec 5 | Saronic Port Alpha shipyard: groundbreaking Oct 2026, jobs timeline, land and housing nearby | planned |
-| 12 | Sun Dec 6 | Valley housing check-in: latest listings, prices, rates | planned |
-| 13 | Mon Dec 7 | Water heading into 2027: reservoirs, treaty deliveries, rules | planned |
-| 14 | Tue Dec 8 | South Padre Island and coastal real estate | planned |
+| 10 | Fri Dec 4 | Starbase: SpaceX data center near the Port of Brownsville, what's done/undecided, Dec 9 hearing | narration done; flyover rendering; build queued (demo/ep10/build.sh, build2.sh). Then QC, upload, schedule 17:00 Dec 4; Shorts after it's live (make_ep10_shorts.py + slots; s82/s84/s91/s92 before Dec 9 18:00) |
+| 11 | Sat Dec 5 | Saronic Port Alpha shipyard | narration done; flyover queued after Ep10's; build queued (demo/ep11/build.sh). Then QC, upload, schedule 17:00 Dec 5; Shorts via make_ep11_shorts.py |
+| 12 | Sun Dec 6 | South Padre Island and coastal real estate (tourism, short-term rentals, causeway, desal plans) | research next |
+| 13 | Mon Dec 7 | McAllen's health care and education jobs engine (what it means for housing and medical office) | planned |
+| 14 | Tue Dec 8 | Fluidstack's $4B AI campus near Rio Hondo (no local tax breaks; closed-loop water) | planned |
+| 15 | Wed Dec 9 / Thu Dec 10 | Starbase hearing outcome (after the Dec 9, 7 p.m. hearing) | planned |
+| later | late Dec | Valley housing check-in with November data (Texas A&M / Texas Realtors); Oct data: sales -7.5% YoY, McAllen 9.2 months (Q3), 30-yr 7.21% (Nov 25) | waiting for data |
+Water update dropped for now: Ep2 (Nov 18) already covered the treaty, Falcon ~23% and the 50 MGD desal plan; revisit when the treaty repayment or RGV-Desal permitting moves.
