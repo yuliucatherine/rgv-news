@@ -11,7 +11,7 @@
  "map_valley": [],
  "CALLOUT:chart_rates.json": [
   "5.98% / Feb 26, 2026",
-  "7.40% / Oct 2026 \u00b7 highest since 2023"
+  "7.40% / Oct 2026 · highest since 2023"
  ],
  "CALLOUT:chart_listings.json": [
   "796 / June 2021 low",
@@ -51,10 +51,10 @@
   "MEXICO"
  ],
  "CALLOUT:v_port.mp4": [
-  "Port of Brownsville / One of three heavyweight truck corridors \u00b7 none connect to each other"
+  "Port of Brownsville / One of three heavyweight truck corridors · none connect to each other"
  ],
  "CALLOUT:v_spi.mp4": [
-  "Proposed: 50 million gallons a day / Seawater desalination \u00b7 privately owned \u00b7 site and timeline not final"
+  "Proposed: 50 million gallons a day / Seawater desalination · privately owned · site and timeline not final"
  ],
  "spi_flyover": [
   "South Padre Island",
@@ -88,7 +88,7 @@
   "8% / Falcon, Oct 2023"
  ],
  "CALLOUT:v_channel.mp4": [
-  "42 ft \u2192 52 ft / Brownsville Ship Channel, deepened 2026 \u00b7 about 17 miles"
+  "42 ft → 52 ft / Brownsville Ship Channel, deepened 2026 · about 17 miles"
  ],
  "map_port": [],
  "channel_flyover": [
@@ -99,10 +99,10 @@
   "Gulf of Mexico"
  ],
  "CALLOUT:v_port_dc.mp4": [
-  "Port of Brownsville area / SpaceX's 444-acre data center site is nearby \u00b7 under construction"
+  "Port of Brownsville area / SpaceX's 444-acre data center site is nearby · under construction"
  ],
  "CALLOUT:v_spi_cw.mp4": [
-  "One road on or off the island / Queen Isabella Causeway \u00b7 Port Isabel to South Padre Island"
+  "One road on or off the island / Queen Isabella Causeway · Port Isabel to South Padre Island"
  ],
  "map_spi": [],
  "map_hidalgo": [],
@@ -128,5 +128,18 @@
   "Brownsville Ship Channel",
   "Port of Brownsville area",
   "Port Isabel"
+ ],
+ "site_area": [
+  "Area of SpaceX's data center project (approx.)",
+  "Port of Brownsville",
+  "Brownsville"
+ ],
+ "port_east": [
+  "Port of Brownsville",
+  "Brownsville Ship Channel"
+ ],
+ "spi_gulf": [
+  "South Padre Island",
+  "Laguna Madre"
  ]
 }

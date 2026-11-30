@@ -53,7 +53,7 @@ B = [
     N("n01", [lst("WHERE IT STANDS", ["Done: land deal, water money, air permit",
                                       "Not yet: tax breaks, state's next move, start of operations",
                                       "Dec 9: Starbase public hearing on a tax break"], accent="teal")],
-      kinetic=K(["DEC 9", "STARBASE", "HEARING"], at=10.0, step=0.4, size=120), credit=SITE),
+      credit=SITE),
     N("n02", [IMG("a_port_wide", zoom=(1.0, 1.12), place="Port of Brownsville")]),
     {"label": "on the record", "dur": 6.0, "visuals": [V(HL, 0, 6.0)], "pad": [0, 0]},
     # ---------------- part 1: the land
