@@ -4,7 +4,7 @@
 | 9 | Thu Dec 3 | Brownsville's energy bets (LNG x2, refinery) | scheduled (446874427) |
 | 10 | Fri Dec 4 | Starbase: SpaceX data center near the Port of Brownsville, what's done/undecided, Dec 9 hearing | narration done; flyover rendering; build queued (demo/ep10/build.sh, build2.sh). Then QC, upload, schedule 17:00 Dec 4; Shorts after it's live (make_ep10_shorts.py + slots; s82/s84/s91/s92 before Dec 9 18:00) |
 | 11 | Sat Dec 5 | Saronic Port Alpha shipyard | narration done; flyover queued after Ep10's; build queued (demo/ep11/build.sh). Then QC, upload, schedule 17:00 Dec 5; Shorts via make_ep11_shorts.py |
-| 12 | Sun Dec 6 | South Padre Island and coastal real estate: lodging receipts (+22% Jan-Sep), STR ordinance, new mayor Patel, convention center, SH 104 causeway, RGV Desal, north-end rezoning, TWIA (episodes/2026-12-spi-coast) | script + audio done Nov 30; flyover/build queued (demo/ep12/render.sh, build.sh); re-check facts Dec 3-5 |
+| 12 | Sun Dec 6 | South Padre Island and coastal real estate: lodging receipts (+22% Jan-Sep), STR ordinance, new mayor Patel, convention center, SH 104 causeway, RGV Desal, north-end rezoning, TWIA (episodes/2026-12-spi-coast) | built, QC passed and on R2 Nov 30; re-check facts Dec 3-5, then schedule |
 | 13 | Mon Dec 7 | McAllen's health care and education jobs engine (what it means for housing and medical office) | planned |
 | 14 | Tue Dec 8 | Fluidstack's $4B AI campus near Rio Hondo (no local tax breaks; closed-loop water) | planned |
 | 15 | Wed Dec 9 / Thu Dec 10 | Starbase hearing outcome (after the Dec 9, 7 p.m. hearing) | planned |

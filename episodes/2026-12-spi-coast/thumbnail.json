@@ -1,4 +1,1 @@
-{"photo": "demo/ep12/spi_gulf_morning/f0001.png", "crop": [0, 0, 1280, 720], "chip": "INVESTOR BRIEF",
- "kicker": "SOUTH PADRE ISLAND", "number": "+22%",
- "headline": ["GROWING VS.", "ON PAPER"], "sub": "Room receipts, rental rules, a new mayor and the big projects still undecided",
- "pad_color": [20, 52, 64]}
+{"photo": "demo/ep12/spi_gulf_morning/f0001.png", "crop": [0, 0, 1280, 720], "chip": "INVESTOR BRIEF", "kicker": "SOUTH PADRE ISLAND", "number": "$191M", "headline": ["GROWING VS.", "ON PAPER"], "sub": "Room receipts up nearly 22% (Jan-Sep); the big projects still undecided", "pad_color": [20, 52, 64]}
