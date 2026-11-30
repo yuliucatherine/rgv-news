@@ -88,18 +88,6 @@
     0.15,
     0.3
    ],
-   "kinetic": {
-    "words": [
-     "WHAT'S",
-     "REAL",
-     "SO FAR"
-    ],
-    "at": 8.0,
-    "step": 0.4,
-    "hold": 2.8,
-    "size": 120,
-    "box": "0x091020@0.55"
-   },
    "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
    "credit_y": 1000
   },

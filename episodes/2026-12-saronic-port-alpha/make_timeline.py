@@ -57,7 +57,7 @@ B = [
       chapter="Cold open: what's real so far", credit=SAR),
     N("n01", [lst("WHAT TO KNOW", ["Jobs come in phases", "Hiring has just begun",
                                    "Part of the incentives depends on local hiring"], accent="teal")],
-      kinetic=K(["WHAT'S", "REAL", "SO FAR"], at=8.0, step=0.4, size=120), credit=HIRE),
+      credit=HIRE),
     {"label": "on the record", "dur": 6.0, "visuals": [V(HL, 0, 6.0)], "pad": [0, 0]},
     section("PART 1", "WHAT'S BEING BUILT", "Part 1: What's being built"),
     N("n02", [IMG("a_port_wide", 0.5, zoom=(1.0, 1.12), place=PORT),

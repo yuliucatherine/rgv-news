@@ -98,6 +98,10 @@ def main():
     labels = json.load(open(os.path.join(ROOT, "audit", "flyover_labels.json")))
     claims = load_claims(os.path.join(ep, "claims.md"))
     fails, warns, notes = [], [], []
+    # Layout rule (Nov 30, 2026): big kinetic words may only sit over a photo or video, never over a text card
+    for k, b in enumerate(tl.get("blocks", [])):
+        if isinstance(b, dict) and b.get("kinetic") and any("card" in v for v in b.get("visuals", [])):
+            fails.append(f"block {k} {b.get('narr')}: kinetic text {b['kinetic'].get('words')} over a text card (it overlaps the card); drop it or use a photo/video")
     if claims is None:
         fails.append(f"no claims sheet: {ep}/claims.md")
         claims = {}
