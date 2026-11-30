@@ -1,0 +1,83 @@
+{
+ "terrain_dir": "data/terrain_bridges_wide",
+ "texture": "data/terrain_bridges_wide/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 1.5,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 30,
+ "imagery_glow": 0.0,
+ "imagery_tint": [
+  1.0,
+  1.0,
+  0.98
+ ],
+ "world_color": [
+  0.5,
+  0.62,
+  0.85
+ ],
+ "world_strength": 0.12,
+ "sun": {
+  "elevation": 22,
+  "energy": 1.6,
+  "color": [
+   1.0,
+   0.88,
+   0.74
+  ],
+  "angle": 2,
+  "azimuth": -70
+ },
+ "sky": {
+  "sun_elevation": 22,
+  "sun_rotation": -70,
+  "strength": 0.06
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -98.197,
+    26.122
+   ],
+   "height": 28,
+   "look_at": [
+    -98.201,
+    26.098
+   ]
+  },
+  "end": {
+   "over": [
+    -98.2,
+    26.104
+   ],
+   "height": 22,
+   "look_at": [
+    -98.2025,
+    26.083
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "Pharr International Bridge",
+   "lon": -98.2028,
+   "lat": 26.08
+  },
+  {
+   "name": "Pharr",
+   "lon": -98.185,
+   "lat": 26.19
+  }
+ ]
+}

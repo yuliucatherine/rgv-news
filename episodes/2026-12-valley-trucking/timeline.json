@@ -1,0 +1,614 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep13/episode13.mp4",
+ "audio_dir": "episodes/2026-12-valley-trucking/audio",
+ "narration_json": "episodes/2026-12-valley-trucking/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 0,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 2,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 4,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep13/v_pharr_north_s.mp4",
+     "ss": 0,
+     "weight": 0.6,
+     "len": 12.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Trucking bankruptcy filings, recent months",
+      "big": "2 + 3",
+      "lines": [
+       "two Valley carriers (Chapter 11)",
+       "three more in Laredo",
+       "16+ nationwide, late Aug to Sep 21 (FreightWaves)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.4
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: what's squeezing Valley carriers",
+   "credit": "Sources: RGV Business Journal (Nov 23, 2026); Trucking Dive (Sep 2026); FreightWaves (Sep 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHAT'S SQUEEZING CARRIERS",
+      "items": [
+       "Record diesel prices",
+       "Immigration policy changes affecting the workforce",
+       "Slower economy, lower revenue",
+       "Heavy debt on truck fleets"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep6/aerial/a_pharr_bridge.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr International Bridge · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep13/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE FILINGS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: The filings",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Xoco Transport (Hidalgo) · Chapter 11, Sep 16",
+      "big": "$15.4M → $11.3M",
+      "lines": [
+       "revenue, 2024 to 2025",
+       "assets ~$2.2M, liabilities ~$3.3M"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep13/aerial/a_hidalgo.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Hidalgo · company location not shown · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Trucking Dive (Sep 2026), Chapter 11 petition",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CHAPTER 11 VS. CHAPTER 7",
+      "items": [
+       "Chapter 11: reorganize, keep operating",
+       "Xoco: still operating; 40+ tractors, 65 drivers",
+       "American Petroleum Carriers (McAllen): Chapter 11",
+       "Laredo: 2 of 3 filings were Chapter 7 liquidations"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Nov 23, 2026); Trucking Dive (Sep 2026); FreightWaves (Sep 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Valley business bankruptcies",
+      "big": "62 → 127",
+      "lines": [
+       "2024 to 2025: more than doubled"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Mar 7, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "FUEL AND DRIVERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Fuel and drivers",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas diesel, September 2026",
+      "big": "RECORD ~$6",
+      "lines": [
+       "Sep 28: statewide disaster proclamation",
+       "dyed diesel allowed on roads for 30 days",
+       "national average ~$6.13 on Nov 10 (EIA)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Fox 4; Texas Tribune; KERA (Sep 2026); EIA (Nov 10, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "DRIVER RULES",
+      "items": [
+       "English proficiency: drivers can be placed out of service",
+       "Border-zone exception narrowed in April 2026",
+       "Texas CDL knowledge tests English-only since Jun 1"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.6
+    },
+    {
+     "image": "assets/photos/ep13/aerial/a_pharr_industrial.jpg",
+     "weight": 0.4,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr, north of the international bridge · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Truck News (Feb 2026); Overdrive (2026); Texas DPS / Texas Tribune (Jun 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CABOTAGE ENFORCEMENT",
+      "items": [
+       "B-1 visas cover international loads only",
+       "Visas revoked for domestic hauls",
+       "Reported counts: hundreds to thousands",
+       "Uber Freight (June): drivers left the market"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Transport Topics; Overdrive; FreightWaves (2026); RGV Business Journal (Jun 12, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "video": "demo/ep13/v_pharr_north_s.mp4",
+     "ss": 12.0,
+     "weight": 1.0,
+     "len": 10.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "WHAT'S STILL GROWING",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: What's still growing",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "image": "assets/photos/ep6/aerial/a_pharr_bridge.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.55,
+      0.45,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr International Bridge · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Pharr International Bridge",
+      "big": "4 → 8 LANES",
+      "lines": [
+       "doubled this fall",
+       "20-acre truck park expected early 2027"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Oct 8 and Jun 12, 2026); Rio Grande Guardian; RGV Business Journal (Feb 26, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "ALSO MOVING",
+      "items": [
+       "Uber Freight: warehouses McAllen-Brownsville; may lease more",
+       "Harlingen port director: 3 heavyweight corridors don't connect"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.6
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_harlingen.jpg",
+     "weight": 0.4,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Harlingen · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Oct 8 and Jun 12, 2026); Rio Grande Guardian; RGV Business Journal (Feb 26, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Done: bridge expansion",
+       "Expected early 2027: truck park",
+       "Watch who's adding trucks and yards"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_pharr_n.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Pharr · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Oct 8 and Jun 12, 2026); Rio Grande Guardian; RGV Business Journal (Feb 26, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU OWN YARDS OR WAREHOUSES",
+      "items": [
+       "Tenant fleet size and debt matter more",
+       "Chapter 11 tenants can keep operating",
+       "...and can reject leases (11 U.S.C. 365)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Bankruptcy Code, 11 U.S.C. section 365",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Diesel exposure",
+       "Driver turnover",
+       "Share of the fleet that's financed"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Nov 23, 2026); Trucking Dive (Sep 2026); FreightWaves (Sep 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Federal English proficiency rule: final or not",
+       "Diesel through the winter",
+       "Any new Valley filings",
+       "Pharr truck park"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Truck News (Feb 2026); Overdrive (2026); Texas DPS / Texas Tribune (Jun 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "video": "demo/ep13/v_pharr_north_s.mp4",
+     "ss": 2.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}
