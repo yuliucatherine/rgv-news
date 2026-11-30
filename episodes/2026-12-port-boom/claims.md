@@ -13,3 +13,5 @@
 | n27 | (advice) opportunities: workforce housing near Highway 48, industrial/logistics along the deeper channel, services | opinion | - | - |
 | n28 | Watch list: federal decisions on more LNG trains (RG LNG Train 6 in FERC pre-filing); Saronic's hiring (15 openings Sept 2026); ERCOT grid upgrades for the Valley (ERCOT study: reliability issues near ~3,200 MW peak) | forecast | NextDecade Train 6 page; RGV Business Journal Sep 22, 2026; RGV Business Journal Aug 5, 2026 (ERCOT study) | 2026-11-29 |
 | n29 | (closing opinion) projects sized for what stays after the construction peak | opinion | - | - |
+| n29 | 'The port is building' = Port of Brownsville projects under construction (RG LNG Trains 1-5, channel deepening, Saronic Port Alpha groundbreaking Sep 30, 2026) | status-word | NextDecade Q3 2026; JE Dunn / Alberici (Oct 6, 2026) | 2026-11-29 |
+| n29 | 'winners will be projects sized for what stays after 2027' = advice tied to RG LNG construction peak passing as Train 1 starts (first LNG expected Q2 2027) | forecast | NextDecade Q3 2026 update | 2026-11-29 |
