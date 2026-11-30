@@ -11,3 +11,6 @@ s72_41b_how_far | ep7 2026-12-valley-jobs | 2026-12-04 16:20 | same | re-check n
 # Ep12 READY (Nov 30): QC passed (5.7 min); thumbnail number $191M (was +22%); covers made distinct. On R2: episodes/2026-11-30/episode12.mp4,
 #   episode12_thumb.jpg, shorts/2026-11-30/s105..s116, covers/2026-11-30/s105..s116. To do Dec 3-5: re-check Ep12 claims (gate --post-date 2026-12-06;
 #   esp. RGV Desal permit filing, causeway hearing date, convention center), schedule Ep12 Dec 6 17:00, then Shorts via publish/make_ep12_shorts.py <url> <slots.json> 2026-11-30.
+# Ep13 READY (Nov 30): QC passed (4.6 min; Pharr flyover new to this episode); 5 covers made distinct (cover_fractions.json). On R2: episodes/2026-11-30/episode13.mp4,
+#   episode13_thumb.jpg, shorts/2026-11-30/s117..s128, covers/2026-11-30/s117..s128. To do Dec 4-6: re-check Ep13 claims (gate --post-date 2026-12-07;
+#   esp. both Chapter 11 dockets, Texas diesel price vs record, English-proficiency/CDL rule status), schedule Ep13 Dec 7 17:00, then Shorts via publish/make_ep13_shorts.py.
