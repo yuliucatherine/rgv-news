@@ -2,18 +2,4 @@ ACCURACY GATE episodes/2026-12-saronic-port-alpha  post date 2026-12-02  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n00: status-word ['planned']
-  n00: capacity ['up to']
-  n01: status-word ['planned']
-  n01: superlative ['only']
-  n03: capacity ['up to']
-  n04: status-word ['is building']
-  n04: forecast ['expects']
-  n04: superlative ['first']
-  n05: capacity ['up to']
-  n08: status-word ['approved']
-  n13: superlative ['first']
-  n14: superlative ['only']
-  h02: capacity ['Up to']
   h07: status-word ['approved']
-  h10: capacity ['up to']

@@ -1,1 +1,589 @@
-{"stub": true, "blocks": [{"narr": "n00", "visuals": []}, {"narr": "n01", "visuals": []}, {"narr": "n02", "visuals": []}, {"narr": "n03", "visuals": []}, {"narr": "n04", "visuals": []}, {"narr": "n05", "visuals": []}, {"narr": "n06", "visuals": []}, {"narr": "n07", "visuals": []}, {"narr": "n08", "visuals": []}, {"narr": "n09", "visuals": []}, {"narr": "n10", "visuals": []}, {"narr": "n11", "visuals": []}, {"narr": "n12", "visuals": []}, {"narr": "n13", "visuals": []}, {"narr": "n14", "visuals": []}]}
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep11/episode11.mp4",
+ "audio_dir": "episodes/2026-12-saronic-port-alpha/audio",
+ "narration_json": "episodes/2026-12-saronic-port-alpha/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 0,
+    "offset": 15
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 1,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 2,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 3,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 4,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep11/v_port_east_s.mp4",
+     "ss": 0,
+     "weight": 0.65,
+     "len": 14.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Saronic · Port Alpha",
+      "big": "UP TO 10,000",
+      "lines": [
+       "direct jobs over the next decade (company estimate)",
+       "$3B+ planned investment",
+       "Port of Brownsville"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.35
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: what's real so far",
+   "credit": "Sources: USNI News (Jul 16, 2026); Office of the Governor; Defense News (Jul 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHAT TO KNOW",
+      "items": [
+       "Jobs come in phases",
+       "Hiring has just begun",
+       "Part of the incentives depends on local hiring"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "WHAT'S",
+     "REAL",
+     "SO FAR"
+    ],
+    "at": 8.0,
+    "step": 0.4,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   },
+   "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep11/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "WHAT'S BEING BUILT",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: What's being built",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Announced Jul 16, 2026",
+      "big": "835 ACRES",
+      "lines": [
+       "at the Port of Brownsville",
+       "room to grow to nearly 4,400 acres"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USNI News (Jul 16, 2026); Office of the Governor; Defense News (Jul 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Governor's office",
+      "big": "$3.25B",
+      "lines": [
+       "capital investment",
+       "vessels up to 850 feet"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_docks.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville docks · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USNI News (Jul 16, 2026); Office of the Governor; Defense News (Jul 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "video": "demo/ep11/v_port_east_s.mp4",
+     "ss": 14.0,
+     "weight": 0.5,
+     "len": 10.0
+    },
+    {
+     "card": {
+      "type": "list",
+      "title": "TIMELINE",
+      "items": [
+       "Sep 30, 2026: ceremonial groundbreaking",
+       "JE Dunn-Alberici JV: first phases",
+       "Operations: as soon as 2028 (company)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: JE Dunn / Alberici (Oct 6, 2026); Port of Brownsville; BTX Today",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "THE JOBS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The jobs",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Company estimate · a ceiling",
+      "big": "UP TO 10,000",
+      "lines": [
+       "direct jobs over about a decade",
+       "welding, machining, fabrication",
+       "robotics, software, naval architecture"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USNI News (Jul 16, 2026); Office of the Governor; Defense News (Jul 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Hiring so far (Sept 2026)",
+      "big": "15 OPENINGS",
+      "lines": [
+       "in Brownsville, mostly engineering",
+       "mayor: initial hiring ~250 positions"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Greater Brownsville EDC",
+      "big": "$10M",
+      "lines": [
+       "workforce training for the shipyard jobs"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "THE INCENTIVES",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The incentives",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "INCENTIVES",
+      "items": [
+       "State: $80M Texas Enterprise Fund grant (performance-based)",
+       "Cameron County, June 2026: 95% abatement",
+       "~$211M, phases starting 2029",
+       "County vote delayed more than once"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Office of the Governor (Jul 16, 2026); ValleyCentral; RGV Business Journal; Texas Tribune via Defense News",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas Tribune (via Defense News)",
+      "big": "35% LOCAL",
+      "lines": [
+       "of the yard's jobs for local residents",
+       "tax break shrinks if targets are missed"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Office of the Governor (Jul 16, 2026); ValleyCentral; RGV Business Journal; Texas Tribune via Defense News",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Plan in phases",
+       "Operations: as soon as 2028",
+       "Jobs estimate runs over a decade",
+       "Housing demand tracks actual hiring"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.5,
+      0.4,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU INVEST",
+      "items": [
+       "Shipyard land is leased from the port",
+       "Opportunity is around it: housing, retail, services",
+       "City: preparing for more demand"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Baker Botts; Cameron County; KRGV (Sep 30, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Done: site, incentives, groundbreaking",
+       "Ahead: hiring ramp, start of operations"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: JE Dunn / Alberici (Oct 6, 2026); Port of Brownsville; BTX Today",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Saronic hiring in Brownsville",
+       "First operations: as soon as 2028",
+       "Local hiring targets"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Sep 22, 2026); BTX Today; City of Brownsville",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "video": "demo/ep11/v_port_east_s.mp4",
+     "ss": 6.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}

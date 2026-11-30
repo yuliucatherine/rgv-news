@@ -37,3 +37,4 @@ June 2027 construction deadline; $228M Point Isabel ISD figure; "1.2 million sq 
 | h10 | vessels up to 850 ft | fact | as n03 | 2026-11-30 |
 | h11 | hiring so far (15 openings Sept; ~250 initial per mayor) | time-word | as n06 | 2026-11-30 |
 | h12 | done vs ahead | status-word | as n12 | 2026-11-30 |
+| hook:s99_95_percent_abatement | ValleyCentral: "Cameron County commissioners approve Saronic Tech tax break" (Jun 2026) -> 'approved' is the source's word | headline-ok | ValleyCentral (Jun 2026); Texas Tribune / KSAT (Jun 18, 2026) | 2026-11-30 |
