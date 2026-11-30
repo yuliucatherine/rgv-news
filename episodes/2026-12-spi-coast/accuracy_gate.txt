@@ -7,13 +7,13 @@ FAIL n05: ''In February'' last checked 2026-11-30, needs re-check within 3 days 
 FAIL n06: ''elected' (not 'took office': swearing-in date not confirmed)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n07: 'County owns land (1992 lease); Commissioners Court denied expansion request Jun 17, 2025 (bird habitat); revised design builds a second story, up to ~$98M if all elements (KRGV); Apr 2026 consultant found demand; council voted 4-2 to keep exploring options incl. partnership on alternative land' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n07: ''still undecided' (no later vote found)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
-FAIL n08: 'TxDOT studying SH 104 route, lands ~1 mi north of County Beach Access 5; ~$750M in proposed 2027 UTP (Jul 2026); public hearing on Supplemental Draft EIS listed late 2026 (fact sheet) / 2027 (exhibits); construction not expected before 2029' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
+FAIL n08: 'TxDOT studying SH 104 route, lands ~1 mi north of County Beach Access 5; ~$750M in TxDOT's draft 2027 UTP (Jul 2026); earlier TxDOT estimates $700M-$1B (Feb 2024) / up to $1B (Nov 2025); public hearing on Supplemental Draft EIS listed late 2026 (fact sheet) / 2027 (exhibits); construction not expected before 2029' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n08: ''is studying' / 'late 2026 or 2027'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n09: 'RGV-Desal = US Desalination + IDE Technologies JV; ~$1B privately funded; 50 MGD expandable to 100; land secured on north SPI; company would own and sell water to utilities; summer 2026: still preparing TCEQ permit applications; can't sign customer contracts until permitted' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n09: ''In this summer's reports' (no later filing found)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n15: ''for now' = TWIA rates flat for 2026 policies; 0% filing directed for 2027' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL n16: 'Watch list: mayor's budget moves; TxDOT hearing; RGV Desal permit filings; convention center next step' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
-FAIL h05: '~$750M; construction not expected before 2029' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
+FAIL h05: '~$750M in TxDOT's draft plan; construction not expected before 2029' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL h06: '~$1B, privately funded, not permitted yet' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 FAIL h07: 'convention center still undecided; county land' last checked 2026-11-30, needs re-check within 3 days of 2026-12-06
 

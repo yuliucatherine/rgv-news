@@ -12,7 +12,7 @@ SOURCES
 - KRGV (Feb 2026): South Padre Island rental owners face license suspension for guest violations under new ordinance; Avalara MyLodgeTax (Feb 2026); Port Isabel-South Padre Press (Feb 12 and 19, 2026)
 - MyRGV (Nov 5, 2026): Patel returns as SPI mayor; Los Fresnos heads toward runoff; Port Isabel-South Padre Press (Nov 5, 2026)
 - MyRGV (Jun 20, 2025): Cameron County votes down current SPI Convention Center expansion proposal; KRGV (revised design); Port Isabel-South Padre Press (Apr 23, 2026): SPI Council weighs growth vs. costs
-- TxDOT Pharr District: South Padre Island Second Access Project fact sheet and exhibits (Nov 5, 2025); Port Isabel-South Padre Press (Jul 9, 2026): Public input sought on SPI access; MyRGV: Second causeway construction for South Padre Island won't start for years
+- TxDOT Pharr District: South Padre Island Second Access Project fact sheet and exhibits (Nov 5, 2025); Port Isabel-South Padre Press (Jul 9, 2026): Public input sought on SPI access (TxDOT draft 2027 UTP, ~$750M); TxDOT update via City of Brownsville (Feb 2024) and KRGV (Nov 2025): earlier estimates up to $1B; MyRGV: Second causeway construction for South Padre Island won't start for years
 - RGV Business Journal (Jun 24, 2026): Seawater desalination project moves toward permitting on South Padre Island; MyRGV (Jun 25 and Aug 11, 2026); Smart Water Magazine
 - RGV Business Journal (Aug 11, 2026): South Padre Island developer mulls new hotel or multifamily project, secures zoning for both; Cameron County Commissioners Court via Citizen Portal
 - Texas Windstorm Insurance Association (2026): TWIA Board Directs Filing for No Rate Increase in 2027

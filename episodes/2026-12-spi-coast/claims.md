@@ -19,7 +19,7 @@ desal 100 MGD rendering, RGV Reef. Status rows must be re-checked within 3 days 
 | n06 | 'elected' (not 'took office': swearing-in date not confirmed) | status-word | as above | 2026-11-30 |
 | n07 | County owns land (1992 lease); Commissioners Court denied expansion request Jun 17, 2025 (bird habitat); revised design builds a second story, up to ~$98M if all elements (KRGV); Apr 2026 consultant found demand; council voted 4-2 to keep exploring options incl. partnership on alternative land | status-word | MyRGV, Jun 20, 2025; KRGV (revised design); Port Isabel-South Padre Press, Apr 23, 2026 | 2026-11-30 |
 | n07 | 'still undecided' (no later vote found) | status-word | as above | 2026-11-30 |
-| n08 | TxDOT studying SH 104 route, lands ~1 mi north of County Beach Access 5; ~$750M in proposed 2027 UTP (Jul 2026); public hearing on Supplemental Draft EIS listed late 2026 (fact sheet) / 2027 (exhibits); construction not expected before 2029 | forecast | TxDOT fact sheet and exhibits, Nov 5, 2025; Port Isabel-South Padre Press, Jul 9, 2026; MyRGV | 2026-11-30 |
+| n08 | TxDOT studying SH 104 route, lands ~1 mi north of County Beach Access 5; ~$750M in TxDOT's draft 2027 UTP (Jul 2026); earlier TxDOT estimates $700M-$1B (Feb 2024) / up to $1B (Nov 2025); public hearing on Supplemental Draft EIS listed late 2026 (fact sheet) / 2027 (exhibits); construction not expected before 2029 | forecast | TxDOT fact sheet and exhibits, Nov 5, 2025; Port Isabel-South Padre Press, Jul 9, 2026; MyRGV; City of Brownsville / TxDOT update (Feb 2024); KRGV (Nov 2025) | 2026-11-30 |
 | n08 | 'is studying' / 'late 2026 or 2027' | status-word | as above | 2026-11-30 |
 | n09 | RGV-Desal = US Desalination + IDE Technologies JV; ~$1B privately funded; 50 MGD expandable to 100; land secured on north SPI; company would own and sell water to utilities; summer 2026: still preparing TCEQ permit applications; can't sign customer contracts until permitted | status-word | RGV Business Journal, Jun 24, 2026; MyRGV, Jun 25 and Aug 11, 2026; Smart Water Magazine; sanantoniorealestatelawyer.com (Jul 2026) | 2026-11-30 |
 | n09 | 'In this summer's reports' (no later filing found) | time-word | as above | 2026-11-30 |
@@ -36,7 +36,7 @@ desal 100 MGD rendering, RGV Reef. Status rows must be re-checked within 3 days 
 | h02 | three convictions in a year could suspend the license (Feb ordinance) | fact | as n05 | 2026-11-30 |
 | h03 | 17% total HOT | fact | as n04 | 2026-11-30 |
 | h04 | Patel elected Nov 3 | fact | as n06 | 2026-11-30 |
-| h05 | ~$750M; construction not expected before 2029 | forecast | as n08 | 2026-11-30 |
+| h05 | ~$750M in TxDOT's draft plan; construction not expected before 2029 | forecast | as n08 | 2026-11-30 |
 | h06 | ~$1B, privately funded, not permitted yet | status-word | as n09 | 2026-11-30 |
 | h07 | convention center still undecided; county land | status-word | as n07 | 2026-11-30 |
 | h08 | ~78 acres rezoned to resort use; hotel or townhomes | fact | as n10 | 2026-11-30 |
