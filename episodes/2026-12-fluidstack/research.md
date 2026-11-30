@@ -16,3 +16,7 @@
 - Harlingen WaterWorks (Sep 2025): agreement to potentially supply up to 4.6M gal/day of sewer (reclaimed) water for up to $1.2M/yr: CHECK.
 - Outcome after Oct 21: NOT FOUND. Need re-search before scripting.
 ## TODO before script: latest (Nov 2026) on Harlingen vote / county interlocal; acreage; state data-center rules (Hinojosa moratorium pledge applies to new approvals?).
+## Update (Nov 30 search): Harlingen tabled Fluidstack's stormwater request Sep 2 (unanimous), conditioned on a public town hall after 6 p.m.;
+company rep said town hall before end of November (no confirmed date/record found). Oct 21: one outlet says Harlingen rejected the county deal,
+another says tabled -> unclear; do not state an outcome until confirmed. Second proposed data center near Harlingen drew pushback (ValleyCentral).
+=> Schedule this episode after the town hall is reported (suggest Dec 8 or later), and re-search first.
