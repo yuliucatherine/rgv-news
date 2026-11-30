@@ -1,0 +1,83 @@
+{
+ "terrain_dir": "data/terrain_spi_n",
+ "texture": "data/terrain_spi_n/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 2.0,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 30,
+ "imagery_glow": 0.0,
+ "imagery_tint": [
+  1.0,
+  1.0,
+  0.98
+ ],
+ "world_color": [
+  0.5,
+  0.62,
+  0.85
+ ],
+ "world_strength": 0.12,
+ "sun": {
+  "elevation": 28,
+  "energy": 1.4,
+  "color": [
+   1.0,
+   0.9,
+   0.78
+  ],
+  "angle": 2,
+  "azimuth": -90
+ },
+ "sky": {
+  "sun_elevation": 28,
+  "sun_rotation": -90,
+  "strength": 0.06
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -97.128,
+    26.08
+   ],
+   "height": 55,
+   "look_at": [
+    -97.158,
+    26.1
+   ]
+  },
+  "end": {
+   "over": [
+    -97.141,
+    26.124
+   ],
+   "height": 46,
+   "look_at": [
+    -97.168,
+    26.142
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "South Padre Island",
+   "lon": -97.166,
+   "lat": 26.112
+  },
+  {
+   "name": "Laguna Madre",
+   "lon": -97.205,
+   "lat": 26.15
+  }
+ ]
+}

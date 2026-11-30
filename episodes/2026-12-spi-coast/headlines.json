@@ -1,0 +1,11 @@
+{
+ "fps": 60, "seconds": 6.0, "step": 0.5,
+ "title": "ON THE RECORD", "subtitle": "What the reporting shows",
+ "footer": "Full sources linked in the description",
+ "items": [
+  {"outlet": "RGV Business Journal", "date": "Aug 17, 2026", "headline": "Travelers spent $272M on RGV lodging in first half of 2026. See where they stayed"},
+  {"outlet": "Port Isabel-South Padre Press", "date": "Feb 19, 2026", "headline": "SPI rental owners face license crackdown"},
+  {"outlet": "MyRGV", "date": "Aug 11, 2026", "headline": "Water produced at South Padre Island RGV Desal plant to be privately owned"},
+  {"outlet": "MyRGV", "date": "Nov 5, 2026", "headline": "Patel returns as SPI mayor; Los Fresnos heads toward runoff"}
+ ]
+}

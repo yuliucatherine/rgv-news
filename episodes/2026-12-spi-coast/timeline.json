@@ -1,0 +1,723 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep12/episode12.mp4",
+ "audio_dir": "episodes/2026-12-spi-coast/audio",
+ "narration_json": "episodes/2026-12-spi-coast/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 0,
+    "offset": 10
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 2,
+    "offset": 70
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 4,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep12/v_spi_gulf_s.mp4",
+     "ss": 0,
+     "weight": 0.65,
+     "len": 13.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "South Padre Island lodging receipts, Jan-Sep 2026",
+      "big": "$191M",
+      "lines": [
+       "up nearly 22% from a year earlier",
+       "Texas Comptroller data"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.35
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: what's growing, what's on paper",
+   "credit": "Sources: RGV Business Journal (Nov 6, 2026), Texas Comptroller data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHERE IT STANDS",
+      "items": [
+       "Growing: room receipts",
+       "Tighter: short-term rental rules",
+       "New mayor elected Nov 3",
+       "Still on paper: causeway, desal plant, convention center expansion"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Nov 6, 2026), Texas Comptroller data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_town.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep12/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE MONEY",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: The money",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Valley lodging receipts, Jan-Sep",
+      "big": "$347M",
+      "lines": [
+       "up from about $307M a year earlier",
+       "South Padre Island: about $191M, more than half"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_town.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.4,
+      0.45,
+      0.6
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Nov 6, 2026), Texas Comptroller data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Hotel tax on stays under 30 days",
+      "big": "17%",
+      "lines": [
+       "city 8.5% + city venue 2%",
+       "county venue 0.5% + state 6%",
+       "rentals often chosen over hotels (RGVBJ)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_mid.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: City of South Padre Island, Hotel Occupancy Tax",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "RENTAL RULES (FEB 2026)",
+      "items": [
+       "3 convictions in a year: license could be suspended (KRGV)",
+       "City council has the final say",
+       "Critics: owners held responsible for guests"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; Port Isabel-South Padre Press (Feb 2026); City of South Padre Island",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "THE NEW MAYOR",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The new mayor",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Elected Nov 3, 2026 (unofficial)",
+      "big": "~2/3",
+      "lines": [
+       "Barry Patel, mayor 2013-2016",
+       "over incumbent Patrick McNulty",
+       "priorities: spending, oversight, infrastructure"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_town.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.4,
+      0.6,
+      0.5,
+      0.5
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV; Port Isabel-South Padre Press (Nov 5, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "STILL ON PAPER",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: Still on paper",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CONVENTION CENTER",
+      "items": [
+       "County owns the land (1992 lease)",
+       "June 2025: county denied the request (bird habitat)",
+       "Revised design builds up: up to ~$98M",
+       "April 2026: council voted 4-2 to keep exploring"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_mid.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Jun 20, 2025); KRGV; Port Isabel-South Padre Press (Apr 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "image": "assets/photos/ep6/aerial/a_causeway.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Queen Isabella Causeway, Port Isabel to South Padre Island · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Second causeway (future SH 104)",
+      "big": "~$750M",
+      "lines": [
+       "TxDOT environmental study under way",
+       "public hearing: late 2026 or 2027",
+       "construction not expected before 2029"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT (Nov 2025); Port Isabel-South Padre Press (Jul 9, 2026); MyRGV",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "RGV Desal (proposed)",
+      "big": "50 MGD",
+      "lines": [
+       "about $1B, privately funded",
+       "expandable to 100 MGD",
+       "summer 2026: still preparing state permits"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep12/v_spi_gulf_s.mp4",
+     "ss": 13.0,
+     "weight": 0.5,
+     "len": 11.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Jun 24, 2026); MyRGV (Aug 11, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_north_end.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "North end of South Padre Island · rezoned tract not shown · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Rezoned by Cameron County",
+      "big": "~78 ACRES",
+      "lines": [
+       "single-family to resort use",
+       "north of Beach Access No. 6",
+       "owner weighing hotel or townhomes"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Aug 11, 2026); Cameron County Commissioners Court",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "INSURANCE AND THE BEACH",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Insurance and the beach",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "TWIA windstorm rates",
+      "big": "0%",
+      "lines": [
+       "no increase for 2026 policies",
+       "board directed a 0% filing for 2027",
+       "renewals from Sep 1: dwelling coverage up ~3%"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Windstorm Insurance Association (2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_town.jpg",
+     "weight": 0.55,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.75,
+      0.5,
+      0.75,
+      0.3
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "GLO beach nourishment, FY2026",
+      "big": "~9,000 FT",
+      "lines": [
+       "of island shoreline",
+       "erosion and dune scarping"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas General Land Office (FY2026 project listing)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Near-term: rentals, hotels, repairs",
+       "Causeway: environmental study",
+       "Desal plant: permits not yet filed (summer reports)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep12/aerial/a_spi_mid.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.5,
+      0.7,
+      0.5,
+      0.4
+     ],
+     "credit": "South Padre Island · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT (Nov 2025); Port Isabel-South Padre Press (Jul 9, 2026); MyRGV",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU INVEST",
+      "items": [
+       "Room receipts up nearly 22% (Jan-Sep)",
+       "Repeat convictions: possible license suspension",
+       "17% hotel tax on stays under 30 days",
+       "Check a street's zoning before you buy"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; Port Isabel-South Padre Press (Feb 2026); City of South Padre Island",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "TWIA rates flat; coverage amounts up on renewals",
+       "Look at the full insurance cost",
+       "Causeway and desal: possibilities, not certainties"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Windstorm Insurance Association (2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "The new mayor's first budget moves",
+       "TxDOT's causeway hearing",
+       "RGV Desal's permit filings",
+       "The convention center's next step"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV; Port Isabel-South Padre Press (Nov 5, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n17",
+   "visuals": [
+    {
+     "video": "demo/ep12/v_spi_gulf_s.mp4",
+     "ss": 3.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}
