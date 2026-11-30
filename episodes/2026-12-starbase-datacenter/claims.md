@@ -1,0 +1,47 @@
+# Episode 10 claims sheet (SpaceX's Starbase data center). Post date: Fri Dec 4, 2026, 5:00 PM CT
+Researched Nov 30. Status/forecast/time-word rows must be re-checked within 3 days of posting (gate). Neutral rule:
+report what was decided, built, spent or voted; company figures are attributed. Unverified items left out:
+"built in 83 days", "$250M of Megapacks" (DCD calls it an unconfirmed estimate), environmental complaint details.
+
+| id | claim | status | source (with date) | checked |
+|---|---|---|---|---|
+| n00 | $24B computing complex + gas plant on ~444 acres between Boca Chica Blvd and the Port of Brownsville, inside Starbase city limits; not at the launch site | fact | Texas Tribune, Nov 10, 2026; MyRGV, Nov 11, 2026; Starbase public notice via Yahoo/MyRGV | 2026-11-30 |
+| n00 | 'is building' = SpaceX says construction activity has generated 3,000+ jobs; facilities not running (see n08) | status-word | as n08 | 2026-11-30 |
+| n01 | Land, water money (MOU) and air permit done; tax breaks, state action, start of operations undecided; Starbase public hearing Dec 9 | status-word | as n03-n13 | 2026-11-30 |
+| n02 | (framing) | none | - | - |
+| n03 | Brownsville commission voted late Aug 2026 to disannex ~444.45 acres near the port (city limits + ETJ); Starbase annexed the tract in Sept 2026 (reports give Sep 21 or 22) | fact | Texas Tribune, Aug 31, 2026; KRGV; Water Tech Online; MyRGV Nov 11, 2026 | 2026-11-30 |
+| n03 | 'In late August' / 'In September' | time-word | as above | 2026-11-30 |
+| n04 | SpaceX MOU: up to $220M; $40M escrow then six quarterly $30M payments | fact | Water Tech Online; KRGV; Texas Tribune, Aug 31, 2026 | 2026-11-30 |
+| n05 | Projects: wastewater reclamation ~8 MGD; Southmost Regional Water Authority plant expansion ~10 MGD; SpaceX rep (McCorkle) said payments don't buy water usage | fact | Water Tech Online; KRGV (Aug 2026) | 2026-11-30 |
+| n06 | Application: super-compute facility + gas-fired power plant, ~$24B; taxable value ~$13.8B | fact | Cameron County application via MyRGV / Yahoo (Nov 2026) | 2026-11-30 |
+| n06 | 'what's planned' / 'proposes to construct' per notice | status-word | Starbase public notice | 2026-11-30 |
+| n07 | Off-grid; 35 gas turbines, ~750 MW; TCEQ air permit (standard permit for electric generating units) issued Nov 16 (some outlets say Nov 18); after TCEQ resumed data center permitting following ERCOT review (Abbott hold Sep 21) | fact | MyRGV, Nov 18, 2026; Politico via TECSHX / VoltGrid (Nov 2026); KSAT / Reuters (Abbott hold) | 2026-11-30 |
+| n07 | 'had been on hold' / 'resumed' | status-word | as above | 2026-11-30 |
+| n08 | SpaceX says construction activity has already generated 3,000+ jobs (company, attributed); no report of the compute facility or plant operating (grading detail dropped: not confirmed by a local outlet) | status-word | KRGV, "SpaceX to build $24 billion data center in South Texas" (Nov 2026); Yahoo Finance (Nov 2026); Fox 4 (Nov 2026) | 2026-11-30 |
+| n09 | Application: peak ~5,500 construction jobs; SpaceX expects 500+ permanent once operating (company statement, attributed) | estimate | MyRGV / Yahoo (application); Fox 4 / Texas Tribune (company statement, Nov 2026) | 2026-11-30 |
+| n09 | '500+ permanent once it's running' | forecast | company statement | 2026-11-30 |
+| n10 | County request: 10-year, 100% abatement; Nov 17, 2026 commissioners voted 3-2 against moving it to a public hearing; ends county application at notice stage; doesn't cancel the development | status-word | MyRGV, Nov 17, 2026; Texas Construction Hub; Wccftech | 2026-11-30 |
+| n11 | Starbase City Commission: public hearing Dec 9, 2026 (7 p.m.) on a Ch. 312 abatement and Ch. 380 economic development agreement; notice doesn't disclose size or length | status-word | Newsweek (Nov 2026); VoltGrid News; Yahoo / MyRGV (notice) | 2026-11-30 |
+| n11 | 'December ninth' (future date) | time-word | as above | 2026-11-30 |
+| n12 | Newsweek reports two of the three Starbase commissioners are SpaceX executives (attributed) | fact | Newsweek, "SpaceX seeks tax break from Texas city, led by SpaceX executives" (Nov 2026) | 2026-11-30 |
+| n13 | Governor-elect Gina Hinojosa (takes office January 2027) pledged a moratorium on new data center approvals until the Legislature passes protections; one report: not for projects operating or under construction; analysts dispute governor's authority | status-word | ABC13 Houston; KSAT / Texas Tribune, Nov 4, 2026; U.S. News (Nov 4, 2026) | 2026-11-30 |
+| n13 | 'takes office in January' | time-word | as above | 2026-11-30 |
+| n14 | (advice) peak ~5,500 per application; no construction schedule published | opinion | as n09 | - |
+| n15 | (advice) each taxing unit decides its own Ch. 312 abatement; a city abatement covers city taxes, not county taxes | fact | Texas Tax Code Ch. 312 (each taxing unit's own agreement) | 2026-11-30 |
+| n16 | (advice) done vs pending, as n03-n13 | status-word | as n03-n13 | 2026-11-30 |
+| n17 | Watch list: Dec 9 hearing; state action after the new governor takes office; operations start | forecast | as n11, n13, n08 | 2026-11-30 |
+| n18 | (closing) 'after the December ninth hearing' | time-word | as n11 | 2026-11-30 |
+| h01 | $24B, ~444 acres near the Port of Brownsville, not the launch site | fact | as n00 | 2026-11-30 |
+| h02 | Starbase public hearing Dec 9 on a tax break | time-word | as n11 | 2026-11-30 |
+| h02 | 'on the table' = abatement + Ch. 380 agreement (terms not disclosed) | status-word | as n11 | 2026-11-30 |
+| h03 | ~750 MW, 35 turbines, off-grid ('will make' = designed) | forecast | as n07 | 2026-11-30 |
+| h04 | County declined to move the request to a hearing (Nov 17); Starbase hearing Dec 9 | status-word | as n10, n11 | 2026-11-30 |
+| h05 | Up to $220M; payments don't buy water (SpaceX rep) | fact | as n04, n05 | 2026-11-30 |
+| h06 | ~5,500 peak (application); 500+ permanent ('the company says') | estimate | as n09 | 2026-11-30 |
+| h06 | permanent jobs once running | forecast | as n09 | 2026-11-30 |
+| h07 | Brownsville disannexed ~444 acres; got up to $220M for water projects | fact | as n03, n04 | 2026-11-30 |
+| h08 | Permits on hold (Sep 21), resumed; air permit Nov 16 | status-word | as n07 | 2026-11-30 |
+| h09 | ~$13.8B taxable value; each taxing unit decides | fact | as n06, n15 | 2026-11-30 |
+| h10 | Hinojosa pledged pause on new approvals; authority disputed | status-word | as n13 | 2026-11-30 |
+| h11 | (framing) timeline to watch | forecast | as n17 | 2026-11-30 |
+| h12 | done vs undecided | status-word | as n16 | 2026-11-30 |
