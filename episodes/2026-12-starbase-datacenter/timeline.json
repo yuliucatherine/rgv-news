@@ -1,1 +1,703 @@
-{"stub": true, "blocks": [{"narr": "n00", "visuals": []}, {"narr": "n01", "visuals": []}, {"narr": "n02", "visuals": []}, {"narr": "n03", "visuals": []}, {"narr": "n04", "visuals": []}, {"narr": "n05", "visuals": []}, {"narr": "n06", "visuals": []}, {"narr": "n07", "visuals": []}, {"narr": "n08", "visuals": []}, {"narr": "n09", "visuals": []}, {"narr": "n10", "visuals": []}, {"narr": "n11", "visuals": []}, {"narr": "n12", "visuals": []}, {"narr": "n13", "visuals": []}, {"narr": "n14", "visuals": []}, {"narr": "n15", "visuals": []}, {"narr": "n16", "visuals": []}, {"narr": "n17", "visuals": []}, {"narr": "n18", "visuals": []}]}
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep10/episode10.mp4",
+ "audio_dir": "episodes/2026-12-starbase-datacenter/audio",
+ "narration_json": "episodes/2026-12-starbase-datacenter/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 0,
+    "offset": 10
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 2,
+    "offset": 70
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 4,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep10/v_site_area_s.mp4",
+     "ss": 0,
+     "weight": 0.65,
+     "len": 14.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "SpaceX · Starbase city limits",
+      "big": "$24B",
+      "lines": [
+       "computing complex + gas-fired power plant",
+       "~444 acres near the Port of Brownsville",
+       "not at the launch site"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.35
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: what's done, what's undecided",
+   "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHERE IT STANDS",
+      "items": [
+       "Done: land deal, water money, air permit",
+       "Not yet: tax breaks, state's next move, start of operations",
+       "Dec 9: Starbase public hearing on a tax break"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "DEC 9",
+     "STARBASE",
+     "HEARING"
+    ],
+    "at": 10.0,
+    "step": 0.4,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   },
+   "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep10/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE LAND",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: The land",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "image": "assets/photos/ep4/aerial/a_brownsville_n.jpg",
+     "weight": 0.5,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Brownsville · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Disannexed by Brownsville, late Aug 2026",
+      "big": "444 ACRES",
+      "lines": [
+       "removed from city limits and ETJ",
+       "annexed by Starbase in September"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Aug 31, 2026); KRGV; Water Tech Online",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "SpaceX water funding (MOU)",
+      "big": "UP TO $220M",
+      "lines": [
+       "$40M into escrow",
+       "then 6 quarterly payments of $30M"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Aug 31, 2026); KRGV; Water Tech Online",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Two Brownsville water projects",
+      "big": "8 + 10 MGD",
+      "lines": [
+       "wastewater reclamation: ~8 million gallons/day",
+       "Southmost Regional Water Authority plant: ~10 MGD",
+       "SpaceX rep: payments don't buy water"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep6/aerial/a_sh4_west.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "West end of SH 4 (Boca Chica Blvd), toward Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Aug 31, 2026); KRGV; Water Tech Online",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "WHAT'S PLANNED",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: What's planned",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "image": "assets/photos/ep10/aerial/a_dc_area.jpg",
+     "weight": 0.55,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Area between Boca Chica Blvd and the Port of Brownsville (approx.) · imagery predates construction · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Tax application",
+      "big": "$24B",
+      "lines": [
+       "super-compute facility + gas-fired power plant",
+       "taxable value ~$13.8B"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Power plant (designed off-grid)",
+      "big": "~750 MW",
+      "lines": [
+       "35 gas turbines",
+       "TCEQ air permit issued Nov 16, 2026",
+       "after the state's grid-review hold"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep10/v_site_area_s.mp4",
+     "ss": 14.0,
+     "weight": 0.5,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 18, 2026); TCEQ via Politico / VoltGrid News (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Construction (SpaceX says)",
+      "big": "3,000+",
+      "lines": [
+       "construction jobs supported so far",
+       "not running yet: computing halls, power plant"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County application via MyRGV / Yahoo; KRGV; Fox 4 (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Jobs ahead",
+      "big": "~5,500",
+      "lines": [
+       "peak construction workers (application)",
+       "500+ permanent jobs expected (SpaceX)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep10/aerial/a_dc_area.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.15,
+      1.0
+     ],
+     "pan": [
+      0.35,
+      0.4,
+      0.6,
+      0.55
+     ],
+     "credit": "Area between Boca Chica Blvd and the Port of Brownsville (approx.) · imagery predates construction · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County application via MyRGV / Yahoo; KRGV; Fox 4 (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "THE TAXES",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The tax decisions",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CAMERON COUNTY",
+      "items": [
+       "Request: 10-year, 100% property tax abatement",
+       "Nov 17: 3-2 vote not to schedule a public hearing",
+       "Ends the county application at this stage",
+       "Doesn't stop the project"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 17, 2026); Newsweek; VoltGrid News (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CITY OF STARBASE",
+      "items": [
+       "A separate taxing unit",
+       "Dec 9 public hearing: abatement + economic development agreement",
+       "Notice doesn't give the size or length"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 17, 2026); Newsweek; VoltGrid News (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Starbase city commission",
+      "big": "3 MEMBERS",
+      "lines": [
+       "Newsweek: two are SpaceX executives"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Newsweek (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "STATE LEVEL",
+      "items": [
+       "Gov.-elect Gina Hinojosa takes office in January",
+       "Pledged a moratorium on new data center approvals",
+       "One report: not for projects under construction",
+       "Analysts question a governor's authority alone"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: ABC13; KSAT / Texas Tribune; U.S. News (Nov 4, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Peak: ~5,500 construction workers (application)",
+       "Site just east of Brownsville",
+       "No construction schedule published",
+       "Plan around confirmed phases"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep6/aerial/a_sh4_west.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.5,
+      0.4,
+      0.5
+     ],
+     "credit": "West end of SH 4 (Boca Chica Blvd), toward Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Cameron County application via MyRGV / Yahoo; KRGV; Fox 4 (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU INVEST",
+      "items": [
+       "Each taxing unit decides its own abatement",
+       "A Starbase abatement covers Starbase city taxes",
+       "Not the county's (the county declined)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep9/aerial/a_port_wide.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Port of Brownsville · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: MyRGV (Nov 17, 2026); Newsweek; VoltGrid News (Nov 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Done: land deal, water money, air permit",
+       "Pending: city tax break, state action, start of operations"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n17",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Dec 9: Starbase hearing",
+       "January: new governor, state action on data centers",
+       "First sign the plant or computing halls are running"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n18",
+   "visuals": [
+    {
+     "video": "demo/ep10/v_site_area_s.mp4",
+     "ss": 4.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}

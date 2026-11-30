@@ -45,3 +45,4 @@ report what was decided, built, spent or voted; company figures are attributed. 
 | h10 | Hinojosa pledged pause on new approvals; authority disputed | status-word | as n13 | 2026-11-30 |
 | h11 | (framing) timeline to watch | forecast | as n17 | 2026-11-30 |
 | h12 | done vs undecided | status-word | as n16 | 2026-11-30 |
+| n00 | Card text says 'not at the launch site' (the point of the line); no launch-site imagery or labels on screen; flyover labels only the approximate area near the Port of Brownsville | visual-ok | - | 2026-11-30 |
