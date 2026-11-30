@@ -407,3 +407,9 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 - Per episode: a carousel (12:00 next day or 20:00 same day) and a Story at 17:10.
 - Plan topics a week ahead in publish/episode_plan.md; no topic repeated within 14 days; neutral; same accuracy gate,
   headline check and frame-by-frame QC as before. Speed never overrides a failed check: hold the post instead.
+
+## Disk and build chains (Nov 30, 2026)
+- smooth.py needs ~4 GB of temporary PNGs per flyover (the _x2 and .mp4.frames folders; it deletes them on success).
+  Two smooths at once ran the disk out on Nov 30. Run renders and builds in ONE sequential chain (demo/chain.sh pattern),
+  launched with setsid nohup, and check `df -h /` first (keep 8 GB+ free).
+- After an episode posts, delete its frame folders and episode*_build folder (the final mp4s stay); old frame folders are reproducible.
