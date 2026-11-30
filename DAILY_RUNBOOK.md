@@ -413,3 +413,6 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
   Two smooths at once ran the disk out on Nov 30. Run renders and builds in ONE sequential chain (demo/chain.sh pattern),
   launched with setsid nohup, and check `df -h /` first (keep 8 GB+ free).
 - After an episode posts, delete its frame folders and episode*_build folder (the final mp4s stay); old frame folders are reproducible.
+- After any disk-full or crash, check frame folders for empty/truncated PNGs before resuming (geo_shot skips files that exist):
+  python3 -c "from PIL import Image;import glob,os;[os.remove(f) for f in glob.glob('<frames>/f*.png') if os.path.getsize(f)<50000]"
+  and confirm each smoothed flyover is the expected length (12 s render x2 = 24 s). Ep12's first build failed on a 2.7 s flyover (frames 33-36 damaged).
