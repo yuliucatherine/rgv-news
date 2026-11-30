@@ -1,4 +1,4 @@
 # Built, uploaded and caption-ready Shorts waiting for a fresh fact re-check (3-day rule) before scheduling.
 # The daily check: re-verify, run the gate at the post date, build payloads, schedule one call at a time, then delete the line.
 s71_sales_tax_up | ep7 2026-12-valley-jobs | 2026-12-03 12:20 | python3 publish/make_extra_shorts.py https://www.youtube.com/watch?v=6_M4iVhp2XQ - - --only ep7 | re-check n08 (Dallas Fed Q1-Q3), h09/n22 (sales tax +6.2%)
-s72_41b_how_far | ep7 2026-12-valley-jobs | 2026-12-04 16:20 | same | re-check n05 (RG LNG status/first LNG Q2 2027), n06 (Texas LNG FID still pending; Saronic broke ground Oct 2026, add to caption)
+s72_41b_how_far | ep7 2026-12-valley-jobs | 2026-12-04 16:20 | same | re-check n05 (RG LNG status/first LNG Q2 2027), n06 (Texas LNG FID still pending; Saronic ceremonial groundbreaking Sep 30, 2026 (reported Oct 2026), add to caption)
