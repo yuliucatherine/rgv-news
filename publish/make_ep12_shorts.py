@@ -24,7 +24,7 @@ S = [
   "On Nov 3, South Padre Island voters elected Barry Patel, mayor from 2013 to 2016, with about two-thirds of the vote over incumbent Patrick McNulty, according to unofficial results. Patel has named city spending, oversight and island infrastructure as early priorities, and says he wants to balance tourism growth with the needs of year-round residents.",
   "Sources: MyRGV (Nov 5, 2026); Port Isabel-South Padre Press (Nov 5, 2026).", "Rising Tide",
   ["South Padre Island", "mayor", "Barry Patel", "election", "Cameron County", "Texas"], "#SouthPadreIsland #Election #CameronCounty #RioGrandeValley #Texas"),
- ("s109_causeway", "South Padre Island's second causeway: ~$750M in TxDOT's draft plan, construction not expected before 2029",
+ ("s109_causeway", "SPI's second causeway: ~$750M in TxDOT's draft plan; construction not expected before 2029",
   "TxDOT is studying a second causeway along future State Highway 104, landing on the island about a mile north of County Beach Access 5. TxDOT's draft ten-year plan lists it at about $750 million (earlier TxDOT estimates ran up to $1 billion); its timeline lists a public hearing on its updated environmental study for late 2026 or 2027, and MyRGV reported construction isn't expected to start before 2029.",
   "Sources: TxDOT fact sheet and exhibits (Nov 2025); Port Isabel-South Padre Press (Jul 9, 2026); MyRGV; KRGV.", "Industrial Cinematic",
   ["South Padre Island", "second causeway", "TxDOT", "SH 104", "Port Isabel", "Texas"], "#SouthPadreIsland #TxDOT #Causeway #Infrastructure #Texas"),
