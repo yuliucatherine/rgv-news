@@ -107,9 +107,16 @@ def main():
             vis = b.get("visuals", []) if isinstance(b, dict) else ((tl_blocks or [])[b].get("visuals", []) if isinstance(b, int) and tl_blocks and b < len(tl_blocks) else [])
             out += [v["video"] for v in vis if v.get("video") and not v["video"].endswith("headlines.mp4")]
         return out
-    mine = _vids(tl.get("blocks", []))
-    for sc in _g.glob(os.path.join(ep, "shorts", "s*.json")):
-        mine += _vids(json.load(open(sc)).get("blocks", []), tl.get("blocks", []))
+    _one = sys.argv[sys.argv.index("--short") + 1] if "--short" in sys.argv else None
+    if _one:   # --short: only what this Short actually shows (its own blocks + the episode blocks it reuses)
+        _sc = json.load(open(os.path.join(ep, "shorts", _one + ".json")))
+        mine = _vids(_sc.get("blocks", []), tl.get("blocks", []))
+        _kin_keep = {b for b in _sc.get("blocks", []) if isinstance(b, int)}
+    else:
+        mine = _vids(tl.get("blocks", []))
+        for sc in _g.glob(os.path.join(ep, "shorts", "s*.json")):
+            mine += _vids(json.load(open(sc)).get("blocks", []), tl.get("blocks", []))
+        _kin_keep = None
     others = {}
     for otl in _g.glob(os.path.join(ROOT, "episodes", "*", "timeline.json")):
         oep = os.path.dirname(otl)
@@ -129,6 +136,7 @@ def main():
         if n > 3: warns.append(f"animation used {n} times in this episode: {v} (max 3; vary the visuals)")
     # Layout rule (Nov 30, 2026): big kinetic words may only sit over a photo or video, never over a text card
     for k, b in enumerate(tl.get("blocks", [])):
+        if _kin_keep is not None and k not in _kin_keep: continue
         if isinstance(b, dict) and b.get("kinetic") and any("card" in v for v in b.get("visuals", [])):
             fails.append(f"block {k} {b.get('narr')}: kinetic text {b['kinetic'].get('words')} over a text card (it overlaps the card); drop it or use a photo/video")
     if claims is None:

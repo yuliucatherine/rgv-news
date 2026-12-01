@@ -9,9 +9,9 @@ Checked = date last confirmed against a source (pipeline/accuracy_gate.py enforc
 | n02 | 'right now' = Q3 data, latest available | time-word | Dallas Fed Q3 2026 | 2026-11-28 |
 | n03 | (framing) | none | - | - |
 | n04 | County's four biggest projects; Rio Grande LNG ~$32B (county figure) | estimate | RGV Business Journal, Oct 3, 2026 | 2026-11-27 |
-| n05 | RG LNG under construction; Trains 1-2 79.7% complete end of Sept; first LNG expected Q2 2027 | status-word | NextDecade Q3 2026 update (Oct 29) via Downstream Calendar, ad-hoc-news, SEC 10-Q | 2026-11-28 |
-| n05 | First LNG Q2 2027 | forecast | as above | 2026-11-28 |
-| n06 | Texas LNG FID delayed two years running; Saronic 95% county abatement (June 16); phases from 2029 | status-word | RGV Business Journal, Oct 3, 2026; Texas Tribune / KSAT, Jun 18, 2026; USNI News, Jul 16, 2026 | 2026-11-27 |
+| n05 | RG LNG under construction; Trains 1-2 79.7% complete end of Sept; first LNG expected Q2 2027 | status-word | NextDecade Q3 2026 update (Oct 29) via Downstream Calendar, ad-hoc-news, SEC 10-Q | 2026-12-01 |
+| n05 | First LNG Q2 2027 | forecast | as above | 2026-12-01 |
+| n06 | Texas LNG FID delayed two years running; Saronic 95% county abatement (June 16); phases from 2029 | status-word | RGV Business Journal, Oct 3, 2026; Texas Tribune / KSAT, Jun 18, 2026; USNI News, Jul 16, 2026 | 2026-12-01 |
 | n07 | $110B regional tally = underway, approved or announced projects | status-word | Strategic Partnerships Inc.; San Antonio Express-News (Nov 2026) | 2026-11-27 |
 | n08 | Q1 +1.4%, Q2 +1.3% annualized, Q3 decline | time-word | Dallas Fed RGV indicators, Q1-Q3 2026 (re-checked Nov 29, see re-check row) | 2026-11-29 |
 | n09 | Year through October: McAllen metro +4,500 jobs (health care, education); Brownsville metro -300 | fact | RGV Business Journal, Nov 20, 2026 (TWC data) | 2026-11-27 |
@@ -29,8 +29,8 @@ Checked = date last confirmed against a source (pipeline/accuracy_gate.py enforc
 | n20 | This month: screwworm confirmed in cattle in Hidalgo Nov 18, Cameron Nov 24; movement restrictions in parts of the Valley | time-word | KRGV (USDA/TAHC), Nov 18 and Nov 24, 2026; RGV Business Journal, Nov 24, 2026 | 2026-11-28 |
 | n21 | (risk framing; quarantine in place) | opinion | - | - |
 | n22 | Valley city sales tax +6.2% over year through October; lags ~2 months | fact | RGV Business Journal, Nov 25, 2026 (Texas Comptroller) | 2026-11-27 |
-| n23 | (advice) first LNG Q2 2027; Saronic phases from 2029 | forecast | as n05, n06 | 2026-11-27 |
-| n23 | McAllen demand follows health care/education jobs now (year through Oct) | time-word | as n09 | 2026-11-27 |
+| n23 | (advice) first LNG Q2 2027; Saronic phases from 2029 | forecast | as n05, n06 | 2026-12-01 |
+| n23 | McAllen demand follows health care/education jobs now (year through Oct) | time-word | as n09 | 2026-12-01 |
 | n24 | (advice) crews shrink once LNG plant runs | forecast | as n17 (re-checked Nov 29, see re-check row) | 2026-11-29 |
 | n25 | Dallas Fed monthly forecast; first gas at RG LNG expected before year end; Pharr 384-acre TIRZ addition by end of Dec | forecast | Dallas Fed; NextDecade Q3 2026 (first gas before YE 2026); RGV Business Journal, Nov 23, 2026 | 2026-11-27 |
 | n25 | Pharr 'is moving to add' (vote pending) | status-word | RGV Business Journal, Nov 23, 2026 | 2026-11-27 |
