@@ -6,9 +6,9 @@
 | 11 | Sat Dec 5 | Saronic Port Alpha shipyard | narration done; flyover queued after Ep10's; build queued (demo/ep11/build.sh). Then QC, upload, schedule 17:00 Dec 5; Shorts via make_ep11_shorts.py |
 | 12 | Sun Dec 6 | South Padre Island and coastal real estate: lodging receipts (+22% Jan-Sep), STR ordinance, new mayor Patel, convention center, SH 104 causeway, RGV Desal, north-end rezoning, TWIA (episodes/2026-12-spi-coast) | built, QC passed and on R2 Nov 30; re-check facts Dec 3-5, then schedule |
 | 13 | Mon Dec 7 | Valley trucking under pressure: 2 carriers in Ch 11, record diesel, English-proficiency/cabotage rules, Pharr bridge + truck park (episodes/2026-12-valley-trucking) | built, QC passed and on R2 Nov 30; re-check facts Dec 4-6, then schedule |
-| 13b | later | McAllen's health care and education jobs engine (moved: trucking took Dec 7 after the 14.2K trucking Short) | planned |
 | 14 | Tue Dec 8 | Madeira master-planned community, Brownsville: ~1,300 acres, ~3,000 lots, TIRZ No. 4 (~$90M city infrastructure), arena rejected 3x, Estrella zone (episodes/2026-12-madeira) | built, QC passed and on R2 Nov 30; re-check facts Dec 5-7, then schedule |
-| 15 | Wed Dec 9 | Fluidstack's $4B AI campus near Rio Hondo (wait for the Harlingen town hall news; research in episodes/2026-12-fluidstack) | research |
+| 15 | Wed Dec 9 | McAllen's health care and education jobs engine: 98,600 jobs (~1 in 3), A&M $50M health building, UH+DHR center, Palmview ER, proposed 300-bed Texas General (no license as of Apr), Medicaid risk (episodes/2026-12-mcallen-health) | script + audio done Dec 1; flyover rendering, build queued (demo/ep15); re-check Dec 6-8 |
+| 15b | later | Fluidstack's $4B AI campus near Rio Hondo (moved from Dec 9: Harlingen town hall/vote still unreported as of Dec 1; research in episodes/2026-12-fluidstack) | waiting for news |
 | 16 | Thu Dec 10 | Starbase hearing outcome (after the Dec 9, 7 p.m. hearing) | planned |
 | later | late Dec | Valley housing check-in with November data (Texas A&M / Texas Realtors); Oct data: sales -7.5% YoY, McAllen 9.2 months (Q3), 30-yr 7.21% (Nov 25) | waiting for data |
 Water update dropped for now: Ep2 (Nov 18) already covered the treaty, Falcon ~23% and the 50 MGD desal plan; revisit when the treaty repayment or RGV-Desal permitting moves.

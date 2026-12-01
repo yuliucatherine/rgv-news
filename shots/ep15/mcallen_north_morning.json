@@ -1,0 +1,88 @@
+{
+ "terrain_dir": "data/terrain_mcallen",
+ "texture": "data/terrain_mcallen/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 1.5,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 28,
+ "imagery_glow": 0.0,
+ "imagery_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "world_color": [
+  0.55,
+  0.7,
+  0.95
+ ],
+ "world_strength": 0.1,
+ "sun": {
+  "elevation": 24,
+  "energy": 2.0,
+  "color": [
+   1.0,
+   0.9,
+   0.78
+  ],
+  "angle": 2,
+  "azimuth": 115
+ },
+ "sky": {
+  "sun_elevation": 24,
+  "sun_rotation": 115,
+  "strength": 0.04
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -98.228,
+    26.188
+   ],
+   "height": 42,
+   "look_at": [
+    -98.235,
+    26.217
+   ]
+  },
+  "end": {
+   "over": [
+    -98.234,
+    26.218
+   ],
+   "height": 38,
+   "look_at": [
+    -98.24,
+    26.246
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "McAllen",
+   "lon": -98.23,
+   "lat": 26.205
+  },
+  {
+   "name": "Edinburg",
+   "lon": -98.163,
+   "lat": 26.302
+  },
+  {
+   "name": "Mission",
+   "lon": -98.325,
+   "lat": 26.215
+  }
+ ]
+}

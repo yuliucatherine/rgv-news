@@ -1,1 +1,671 @@
-{"blocks": [{"narr": "n00", "visuals": []}, {"narr": "n01", "visuals": []}, {"narr": "n02", "visuals": []}, {"narr": "n03", "visuals": []}, {"narr": "n04", "visuals": []}, {"narr": "n05", "visuals": []}, {"narr": "n06", "visuals": []}, {"narr": "n07", "visuals": []}, {"narr": "n08", "visuals": []}, {"narr": "n09", "visuals": []}, {"narr": "n10", "visuals": []}, {"narr": "n11", "visuals": []}, {"narr": "n12", "visuals": []}, {"narr": "n13", "visuals": []}, {"narr": "n14", "visuals": []}, {"narr": "n15", "visuals": []}, {"narr": "n16", "visuals": []}, {"narr": "n17", "visuals": []}, {"narr": "n18", "visuals": []}, {"narr": "n19", "visuals": []}]}
+{
+ "fps": 60,
+ "trim_narration": true,
+ "out": "demo/ep15/episode15.mp4",
+ "audio_dir": "episodes/2026-12-mcallen-health/audio",
+ "narration_json": "episodes/2026-12-mcallen-health/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 0,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/I_Can_Feel_it_Coming.mp3",
+    "chapter": 1,
+    "offset": 50
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 2,
+    "offset": 30
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 4,
+    "offset": 80
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep15/v_mcallen_north_s.mp4",
+     "ss": 0,
+     "weight": 0.6,
+     "len": 12.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "McAllen metro · October 2026",
+      "big": "98,600",
+      "lines": [
+       "private education & health services jobs",
+       "of 311,800 nonfarm jobs: nearly 1 in 3",
+       "added the most jobs over the year"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.4
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: McAllen's health care and education jobs",
+   "credit": "Source: RGV Business Journal (Nov 20, 2026), Texas Workforce Commission data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IN THE WORKS",
+      "items": [
+       "Texas A&M: $50M health building (construction set for Dec)",
+       "UH + DHR Health: research center (broke ground in April)",
+       "Texas General: 300-bed hospital (proposed)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Rio Grande Guardian; Texas Tribune; Texas A&M University System",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep15/aerial/a_mcallen_central.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "McAllen · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "REAL",
+     "OR ON PAPER?"
+    ],
+    "at": 0.6,
+    "step": 0.5,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   },
+   "credit_y": 1000
+  },
+  {
+   "label": "on the record",
+   "dur": 6.0,
+   "visuals": [
+    {
+     "video": "demo/ep15/headlines.mp4",
+     "ss": 0,
+     "weight": 1.0,
+     "len": 6.0
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE JOBS ENGINE",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: The jobs engine",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "McAllen-Edinburg-Mission · year through October",
+      "big": "+4,500 JOBS",
+      "lines": [
+       "+1.46%, to 311,800",
+       "education & health: +1.86%, to 98,600"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 20, 2026), Texas Workforce Commission data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHAT THE SECTOR COUNTS",
+      "items": [
+       "Hospitals, clinics, home health care",
+       "Private schools, including charter school staff",
+       "Brownsville-Harlingen: ~46,800 jobs, under 1% growth"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Nov 20 and Jul 7, 2026); BLS industry definitions",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Licensed nurses, 4 Valley counties (2025)",
+      "big": "12,485 RNs",
+      "lines": [
+       "7,163 licensed vocational nurses",
+       "STC: among regions most affected by the",
+       "nursing shortage through 2036"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Jul 7, 2026): state records; South Texas College",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "WHAT'S BEING BUILT",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: What's being built",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas A&M · McAllen campus",
+      "big": "$50M",
+      "lines": [
+       "health education & research building (approved Nov 12)",
+       "pharmacy labs, clinical skills training",
+       "construction set for Dec 2026; ~2 years"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep15/aerial/a_mcallen_north.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.45
+     ],
+     "credit": "North McAllen · building site not shown · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas A&M University System (Nov 12, 2026); KRGV (Nov 13, 2026); RGV Business Journal (Oct 22, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas A&M McAllen campus",
+      "big": "650+ STUDENTS",
+      "lines": [
+       "up ~30% in the last year",
+       "per the campus executive director"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Nov 13, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "UH + DHR HEALTH CENTER",
+      "items": [
+       "Broke ground Apr 23, 2026, on DHR's McAllen campus",
+       "Backed by $15M in state funding",
+       "Research, medical training, patient clinics",
+       "Size and opening date: not announced"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Rio Grande Guardian (Apr 24, 2026); KRGV (Oct 27, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Mission Regional + Prime Healthcare",
+      "big": "$10.5M",
+      "lines": [
+       "24-hour emergency department, Palmview",
+       "~13,800 sq ft",
+       "construction to finish by summer 2027"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    },
+    {
+     "image": "assets/photos/ep15/aerial/a_palmview.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "Palmview · site not shown · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (May 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "video": "demo/ep15/v_mcallen_north_s.mp4",
+     "ss": 12.0,
+     "weight": 0.45,
+     "len": 12.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas General Medical Center (proposed)",
+      "big": "300 BEDS",
+      "lines": [
+       "52-acre lot in Tres Lagos, north McAllen",
+       "~4,000 employees needed",
+       "~$1B, target opening 2028 (RGVBJ)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 24, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHERE IT STANDS",
+      "items": [
+       "Apr 2026: no active state license found",
+       "Developers quiet for months",
+       "No construction start found since"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 24, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "WHAT COULD SLOW IT",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: What could slow it",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Hidalgo County Medicaid (Jan 2026)",
+      "big": "~212,000",
+      "lines": [
+       "enrolled; ~152,000 of them children",
+       "uninsured: ~28% (Texas: ~19%)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Sep 1, 2026): state records",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas hospital Medicaid payments (late Aug 2026)",
+      "big": "~$9.8B",
+      "lines": [
+       "approval held up by federal regulators",
+       "hospitals said: ~$27M a day lost",
+       "reports since differ on approvals"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune (Aug 31, 2026); RGV Business Journal (Sep 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "McAllen ISD",
+      "big": "~19,400",
+      "lines": [
+       "students, down ~20% since 2016",
+       "the jobs count includes private & charter schools"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Tribune Schools Explorer; RGV Business Journal (Nov 20, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Plan around funded projects with start dates",
+       "A&M building; Palmview ER (summer 2027)",
+       "Hospital proposal: wait for license, financing, groundbreaking"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Rio Grande Guardian; Texas Tribune; Texas A&M University System",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUY",
+      "items": [
+       "Health & education: most new jobs over the year",
+       "Many health jobs depend on Medicaid",
+       "Watch the hospital funding dispute"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 20, 2026), Texas Workforce Commission data",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n17",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Check the tenant's payer mix",
+       "Medicaid-heavy clinic: different risk",
+       "Don't count announced projects"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Sep 1, 2026): state records",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n18",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "A&M construction start",
+       "UH + DHR timeline",
+       "Texas General: license or groundbreaking",
+       "Hospital Medicaid payments",
+       "Next jobs report"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Rio Grande Guardian; Texas Tribune; Texas A&M University System",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n19",
+   "visuals": [
+    {
+     "video": "demo/ep15/v_mcallen_north_s.mp4",
+     "ss": 6.0,
+     "weight": 1.0,
+     "len": 10.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}
