@@ -1,13 +1,13 @@
 SpaceX's $24B Starbase Data Center: What's Done, What's Undecided, and the Dec. 9 Hearing
 
-SpaceX is building a $24 billion computing complex and gas-fired power plant on about 444 acres between Boca Chica Boulevard and the Port of Brownsville, inside the city of Starbase. It isn't at the launch site. The land deal, the water money and the state air permit are done; the tax breaks, the state's next move on data centers and the start of operations are not. Cameron County voted 3-2 on Nov 17 not to schedule a hearing on SpaceX's 10-year, 100% abatement request, and the city of Starbase holds its own public hearing on Dec 9. We lay out what's settled, what's pending, and what it means if you build, buy or lend near the port.
+SpaceX is building a $24 billion computing complex and gas-fired power plant on about 444 acres between Boca Chica Boulevard and the Port of Brownsville, inside the city of Starbase. It isn't at the launch site. The land deal, the water money and the air permit for 35 gas turbines (~750 MW) are done; a second application for about 4.3 GW of fuel cells (filed Nov 13, reported by Bloomberg on Nov 30), the tax breaks, the state's next move on data centers and the start of operations are not. Cameron County voted 3-2 on Nov 17 not to schedule a hearing on SpaceX's 10-year, 100% abatement request, and the city of Starbase holds its own public hearing on Dec 9. We lay out what's settled, what's pending, and what it means if you build, buy or lend near the port.
 
 CHAPTERS
 0:00 Cold open: what's done, what's undecided
-0:48 Part 1: The land
-1:35 Part 2: What's planned
-2:29 Part 3: The tax decisions
-3:27 Part 4: What it means for builders, buyers and lenders
+0:53 Part 1: The land
+1:40 Part 2: What's planned
+2:50 Part 3: The tax decisions
+3:48 Part 4: What it means for builders, buyers and lenders
 
 SOURCES
 - Texas Tribune (Aug 31, 2026): SpaceX to fund Brownsville water projects in exchange for land; KRGV; Water Tech Online (MOU terms, $40M escrow + 6 x $30M; 8 MGD reclamation, ~10 MGD Southmost Regional Water Authority expansion)
@@ -16,6 +16,7 @@ SOURCES
 - Cameron County tax abatement application via MyRGV / Yahoo (Nov 2026): $24B cost, ~$13.8B taxable value, ~5,500 peak construction jobs
 - MyRGV (Nov 17, 2026): county commissioners' 3-2 vote; Texas Construction Hub
 - MyRGV (Nov 18, 2026): SpaceX received data center permit a day before tax break rejection; TCEQ air permit via Politico / VoltGrid News / TECSHX (35 turbines, ~750 MW, off-grid)
+- Bloomberg (Nov 30, 2026), as reported by Data Center Dynamics, IBTimes and Energy Connects: SpaceX TCEQ air permit application (filed Nov 13) listing ~4.3 GW of Bloom Energy fuel cells at Starbase; pending
 - KRGV; Fox 4; Yahoo Finance (Nov 2026): SpaceX statements on construction jobs (3,000+) and permanent jobs (500+)
 - Newsweek (Nov 2026): SpaceX seeks tax break from Texas city, led by SpaceX executives
 - ABC13 Houston; KSAT / Texas Tribune; U.S. News (Nov 4, 2026): Governor-elect Gina Hinojosa's data center pledge
