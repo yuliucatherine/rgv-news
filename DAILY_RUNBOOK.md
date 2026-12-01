@@ -245,6 +245,12 @@ YouTube Shorts were the reverse: Starship footage led (1,401 and 1,109), local t
 - TikTok rewards local infrastructure (ports, roads, jobs, water); YouTube rewards SpaceX/Starship. Lead each episode's Shorts
   set with one of each.
 - TikTok account is personal (Metricool has no per-video TikTok data); ask the owner for a profile screenshot to check views.
+- **TikTok mix (decided Dec 1, 2026; owner had no preference, so the default below applies).** Investor-checklist Shorts
+  (the "if you build / if you invest / if you lend / what to check" style, e.g. s91 Boca Chica timeline, s126 yard lease,
+  s127 lending check, s137-s139) go to YouTube, Facebook and Instagram only: leave `tiktok` out of the social providers.
+  News Shorts (a place + a number + what happened or what's next) go to all four. TikTok captions stay plain and local:
+  lead with the place and the fact, no "investors/lenders" framing. Review around Dec 15 with a TikTok profile screenshot
+  from the owner: if news Shorts hold up there, consider testing one checklist Short.
 - **Openings decide it (Nov 21 analysis).** Top TikToks open on a line that stands alone with a place and a number ("This
   summer, the Brownsville Ship Channel was deepened from 42 to 52 feet"; "Everything at Starbase depends on one road").
   The weakest open mid-thought because they were cut from the middle of an episode ("So if cities are protected...",
