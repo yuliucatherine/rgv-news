@@ -12,7 +12,7 @@ USGS = "Imagery: USGS The National Map"
 AREA = "Area between Boca Chica Blvd and the Port of Brownsville (approx.) · imagery predates construction · " + USGS
 SITE = "Sources: Texas Tribune (Nov 10, 2026); MyRGV (Nov 11, 2026); Starbase public notice"
 LAND = "Sources: Texas Tribune (Aug 31, 2026); KRGV; Water Tech Online"
-PWR = "Sources: MyRGV (Nov 18, 2026); TCEQ via Politico / VoltGrid News (Nov 2026)"
+PWR = "Sources: MyRGV (Nov 18, 2026); TCEQ via Politico / VoltGrid News (Nov 2026); Bloomberg (Nov 30, 2026)"
 JOBS = "Sources: Cameron County application via MyRGV / Yahoo; KRGV; Fox 4 (Nov 2026)"
 TAX = "Sources: MyRGV (Nov 17, 2026); Newsweek; VoltGrid News (Nov 2026)"
 GOV = "Sources: ABC13; KSAT / Texas Tribune; U.S. News (Nov 4, 2026)"
@@ -50,8 +50,8 @@ B = [
                                                               "~444 acres near the Port of Brownsville",
                                                               "not at the launch site"], w=0.35)],
       chapter="Cold open: what's done, what's undecided", credit=SITE),
-    N("n01", [lst("WHERE IT STANDS", ["Done: land deal, water money, air permit",
-                                      "Not yet: tax breaks, state's next move, start of operations",
+    N("n01", [lst("WHERE IT STANDS", ["Done: land deal, water money, turbine air permit",
+                                      "Not yet: fuel-cell permit, tax breaks, state's next move, operations",
                                       "Dec 9: Starbase public hearing on a tax break"], accent="teal")],
       credit=SITE),
     N("n02", [IMG("a_port_wide", zoom=(1.0, 1.12), place="Port of Brownsville")]),
@@ -74,10 +74,14 @@ B = [
     N("n06", [IMG("a_dc_area", 0.55, zoom=(1.0, 1.15), credit=AREA),
               stat("Tax application", "$24B", ["super-compute facility + gas-fired power plant",
                                                "taxable value ~$13.8B"], w=0.45)], credit=SITE),
-    N("n07", [stat("Power plant (designed off-grid)", "~750 MW", ["35 gas turbines",
-                                                                    "TCEQ air permit issued Nov 16, 2026",
-                                                                    "after the state's grid-review hold"], accent="teal", w=0.5),
-              V(FLY, 14.0, 10.0, w=0.5)], credit=PWR),
+    N("n07", [stat("Gas turbines (designed off-grid)", "~750 MW", ["35 gas turbines",
+                                                                     "TCEQ air permit issued Nov 16, 2026",
+                                                                     "after the state's grid-review hold"], accent="teal", w=0.4),
+              V(FLY, 14.0, 10.0, w=0.25),
+              stat("Second application: pending", "~4.3 GW", ["Bloom Energy fuel cells (TCEQ filing, Nov 13)",
+                                                               "reported by Bloomberg, Nov 30",
+                                                               "no comment from SpaceX or Bloom at the time"], accent="blue", w=0.35)],
+      credit=PWR),
     N("n08", [stat("Construction (SpaceX says)", "3,000+", ["construction jobs supported so far",
                                                             "not running yet: computing halls, power plant"])], credit=JOBS),
     N("n09", [stat("Jobs ahead", "~5,500", ["peak construction workers (application)",
@@ -110,10 +114,11 @@ B = [
                                     "A Starbase abatement covers Starbase city taxes",
                                     "Not the county's (the county declined)"], accent="teal", w=0.55),
               IMG("a_port_wide", 0.45, zoom=(1.12, 1.0), place="Port of Brownsville")], credit=TAX),
-    N("n16", [lst("IF YOU LEND", ["Done: land deal, water money, air permit",
-                                  "Pending: city tax break, state action, start of operations"], accent="blue")],
+    N("n16", [lst("IF YOU LEND", ["Done: land deal, water money, turbine air permit",
+                                  "Pending: fuel-cell permit, city tax break, state action, operations"], accent="blue")],
       credit=SITE),
     N("n17", [lst("OUR WATCH LIST", ["Dec 9: Starbase hearing",
+                                     "State decision on the fuel-cell air permit",
                                      "January: new governor, state action on data centers",
                                      "First sign the plant or computing halls are running"])], credit=SITE),
     N("n18", [V(FLY, 4.0, 10.0)], pad=[0.3, 1.5]),

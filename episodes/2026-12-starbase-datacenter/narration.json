@@ -7,7 +7,7 @@
  {
   "id": "n01",
   "script_id": "N01",
-  "text": "Some of it is settled: the land, the water money and the air permit. Some of it isn't: the tax breaks, the state's next move on data centers, and when it actually starts running. On December ninth, Starbase's city commission holds a public hearing on a tax break for the project."
+  "text": "Some of it is settled: the land, the water money and an air permit for gas turbines. Some of it isn't: a much larger power plan now before state regulators, the tax breaks, the state's next move on data centers, and when it actually starts running. On December ninth, Starbase's city commission holds a public hearing on a tax break for the project."
  },
  {
   "id": "n02",
@@ -37,7 +37,7 @@
  {
   "id": "n07",
   "script_id": "N07",
-  "text": "The power plant is designed to run off the state grid: thirty-five gas turbines and roughly seven hundred fifty megawatts. State regulators issued its air permit on November sixteenth, after Texas resumed data center permitting that had been on hold during a grid review."
+  "text": "The power plant is designed to run off the state grid: thirty-five gas turbines and roughly seven hundred fifty megawatts. State regulators issued its air permit on November sixteenth, after Texas resumed data center permitting that had been on hold during a grid review. A second application is still pending. According to a filing reported by Bloomberg on November thirtieth, SpaceX applied on November thirteenth for about four point three gigawatts of Bloom Energy fuel cells at Starbase. SpaceX and Bloom hadn't commented when it was reported."
  },
  {
   "id": "n08",
@@ -82,12 +82,12 @@
  {
   "id": "n16",
   "script_id": "N16",
-  "text": "If you lend, separate what's done from what's pending. The land deal, the water money and the air permit are done. The city tax break, the state's next move and the start of operations are not."
+  "text": "If you lend, separate what's done from what's pending. The land deal, the water money and the turbine air permit are done. The fuel-cell permit, the city tax break, the state's next move and the start of operations are not."
  },
  {
   "id": "n17",
   "script_id": "N17",
-  "text": "Our watch list: the Starbase hearing on December ninth, any state action on data centers after the new governor takes office, and the first sign that the power plant or the computing halls are running."
+  "text": "Our watch list: the Starbase hearing on December ninth, the state's decision on the fuel-cell permit, any state action on data centers after the new governor takes office, and the first sign that the power plant or the computing halls are running."
  },
  {
   "id": "n18",
@@ -107,7 +107,7 @@
  {
   "id": "h03",
   "script_id": "H03",
-  "text": "SpaceX's data center will make its own power: about seven hundred fifty megawatts from thirty-five gas turbines, off the state grid."
+  "text": "SpaceX has an air permit for about seven hundred fifty megawatts of gas turbines at its Starbase data center site. And according to a filing reported by Bloomberg, it has applied for about four point three gigawatts of fuel cells."
  },
  {
   "id": "h04",

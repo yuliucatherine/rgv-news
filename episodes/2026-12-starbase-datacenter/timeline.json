@@ -75,8 +75,8 @@
       "type": "list",
       "title": "WHERE IT STANDS",
       "items": [
-       "Done: land deal, water money, air permit",
-       "Not yet: tax breaks, state's next move, start of operations",
+       "Done: land deal, water money, turbine air permit",
+       "Not yet: fuel-cell permit, tax breaks, state's next move, operations",
        "Dec 9: Starbase public hearing on a tax break"
       ],
       "accent": "teal"
@@ -320,7 +320,7 @@
     {
      "card": {
       "type": "stat",
-      "label": "Power plant (designed off-grid)",
+      "label": "Gas turbines (designed off-grid)",
       "big": "~750 MW",
       "lines": [
        "35 gas turbines",
@@ -329,20 +329,34 @@
       ],
       "accent": "teal"
      },
-     "weight": 0.5
+     "weight": 0.4
     },
     {
      "video": "demo/ep10/v_site_area_s.mp4",
      "ss": 14.0,
-     "weight": 0.5,
+     "weight": 0.25,
      "len": 10.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Second application: pending",
+      "big": "~4.3 GW",
+      "lines": [
+       "Bloom Energy fuel cells (TCEQ filing, Nov 13)",
+       "reported by Bloomberg, Nov 30",
+       "no comment from SpaceX or Bloom at the time"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.35
     }
    ],
    "pad": [
     0.15,
     0.3
    ],
-   "credit": "Sources: MyRGV (Nov 18, 2026); TCEQ via Politico / VoltGrid News (Nov 2026)",
+   "credit": "Sources: MyRGV (Nov 18, 2026); TCEQ via Politico / VoltGrid News (Nov 2026); Bloomberg (Nov 30, 2026)",
    "credit_y": 1000
   },
   {
@@ -632,8 +646,8 @@
       "type": "list",
       "title": "IF YOU LEND",
       "items": [
-       "Done: land deal, water money, air permit",
-       "Pending: city tax break, state action, start of operations"
+       "Done: land deal, water money, turbine air permit",
+       "Pending: fuel-cell permit, city tax break, state action, operations"
       ],
       "accent": "blue"
      },
@@ -656,6 +670,7 @@
       "title": "OUR WATCH LIST",
       "items": [
        "Dec 9: Starbase hearing",
+       "State decision on the fuel-cell air permit",
        "January: new governor, state action on data centers",
        "First sign the plant or computing halls are running"
       ],
