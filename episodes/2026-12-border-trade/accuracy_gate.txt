@@ -1,27 +1,13 @@
-ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-01  PASS
+ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-02  FAIL
 
-WARN block 15 n11: line is about ['Mexico'], this picture is ['Hidalgo']: v_donna_dusk_s.mp4
-WARN block 29 n22: line is about ['Mexico'], this picture is ['Hidalgo']: a_pharr_bridge.jpg
+FAIL h01: 'Pharr bridge just doubled to 8 lanes; Reynosa vacancy at 10-year high' last checked 2026-11-27, needs re-check within 3 days of 2026-12-02
+FAIL n00: 'Pharr bridge doubled capacity, 4 to 8 lanes, this fall' last checked 2026-11-28, needs re-check within 3 days of 2026-12-02
+FAIL n09: ''Now cross the river' is a transition, not a date' last checked 2026-11-28, needs re-check within 3 days of 2026-12-02
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  h01: time-word ['just doubled']
   n00: capacity ['capacity']
   n00: time-word ['This fall']
-  n01: time-word ['now', 'this year']
-  n01: superlative ['highest']
-  n02: time-word ['just got', 'now']
-  n04: capacity ['capacity']
-  n05: forecast ['expected']
-  n06: time-word ['this fall']
-  n06: superlative ['first']
-  n08: superlative ['only']
   n09: time-word ['Now']
   n09: superlative ['first', 'highest']
   n10: status-word ['on hold']
-  n11: time-word ['this year']
-  n11: superlative ['largest']
-  n15: time-word ['now']
-  n15: superlative ['first']
-  n16: status-word ['frozen']
-  n22: capacity ['capacity']
-  n24: time-word ['now']
-  n26: superlative ['only']

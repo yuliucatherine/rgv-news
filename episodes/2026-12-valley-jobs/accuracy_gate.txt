@@ -1,7 +1,10 @@
-ACCURACY GATE episodes/2026-12-valley-jobs  post date 2026-11-30  PASS
+ACCURACY GATE episodes/2026-12-valley-jobs  post date 2026-12-02  FAIL
 
-WARN n22 repeats much of the hook h09 (11 shared phrases, e.g. 'about six percent more'): cut unless it adds new facts
+FAIL animation reused from another episode (2026-12-valley-roads): demo/flyovers/v2/v_donna_dusk_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-valley-roads): demo/flyovers/v2/v_pharr_bridge_top_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-data-centers): demo/flyovers/v2/v_starbase_orbit_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-data-centers): demo/flyovers/v_sh4_dusk_west_s.mp4; render a new angle instead
+FAIL block 1 n01: kinetic text ['ABOUT 700', 'JOBS LOST'] over a text card (it overlaps the card); drop it or use a photo/video
+FAIL block 20 n15: kinetic text ['LOW HIRE', 'LOW FIRE'] over a text card (it overlaps the card); drop it or use a photo/video
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n08: time-word ['Now', 'this year']
-  n08: superlative ['first']

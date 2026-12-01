@@ -1,4 +1,13 @@
-ACCURACY GATE episodes/2026-11-spacex-starbase  post date 2026-12-01  PASS
+ACCURACY GATE episodes/2026-11-spacex-starbase  post date 2026-12-01  FAIL
 
+FAIL animation reused from another episode (2026-12-port-boom): demo/ep1/map_rgv_clean_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-data-centers): demo/ep1/v_falcon_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-valley-water): demo/ep1/v_port_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-data-centers): demo/ep1/v_starbase_s.mp4; render a new angle instead
+WARN animation used 6 times in this episode: data/footage/videos/IMG_8758.MOV (max 3; vary the visuals)
+WARN animation used 4 times in this episode: data/footage/assets/8769_stab16.mp4 (max 3; vary the visuals)
+WARN animation used 5 times in this episode: data/footage/videos/IMG_9179.MOV (max 3; vary the visuals)
+WARN animation used 5 times in this episode: demo/ep1/v_starbase_s.mp4 (max 3; vary the visuals)
+WARN animation used 4 times in this episode: demo/ep1/v_port_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):

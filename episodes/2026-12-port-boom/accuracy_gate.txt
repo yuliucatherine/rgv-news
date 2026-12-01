@@ -1,5 +1,13 @@
-ACCURACY GATE episodes/2026-12-port-boom  post date 2026-12-01  PASS
+ACCURACY GATE episodes/2026-12-port-boom  post date 2026-12-01  FAIL
 
+FAIL animation reused from another episode (2026-11-spacex-starbase): demo/ep1/map_rgv_clean_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-valley-water): demo/ep1/v_port_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-data-centers): demo/ep1/v_starbase_s.mp4; render a new angle instead
+FAIL animation reused from another episode (2026-12-rgv-housing): demo/ep3/v_channel_s.mp4; render a new angle instead
+FAIL block 16 n11: kinetic text ['7,500', 'WORKERS', 'AT PEAK'] over a text card (it overlaps the card); drop it or use a photo/video
+WARN animation used 7 times in this episode: demo/ep1/v_port_s.mp4 (max 3; vary the visuals)
+WARN animation used 12 times in this episode: demo/ep3/map_port.mp4 (max 3; vary the visuals)
+WARN animation used 5 times in this episode: demo/ep3/v_channel_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
   n29: status-word ['is building']
