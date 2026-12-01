@@ -1,10 +1,8 @@
 # Built, uploaded and caption-ready Shorts waiting for a fresh fact re-check (3-day rule) before scheduling.
 # The daily check: re-verify, run the gate at the post date, build payloads, schedule one call at a time, then delete the line.
-s72_41b_how_far | ep7 2026-12-valley-jobs | 2026-12-04 16:20 | same | re-check n05 (RG LNG status/first LNG Q2 2027), n06 (Texas LNG FID still pending; Saronic ceremonial groundbreaking Sep 30, 2026 (reported Oct 2026), add to caption)
 # Dec 3 12:20 slot is open (s71 moved to Nov 30 22:20 after s19 was pulled to draft)
-# Ep10 READY (Nov 30): demo QC passed after fixes; on R2: episodes/2026-11-30/episode10.mp4, episode10_thumb.jpg, shorts/2026-11-30/s81..s92, covers/2026-11-30/s81..s92.
-#   To do Dec 1-3: re-check Ep10 claims (gate --post-date 2026-12-04), then schedule Ep10 at Dec 4 17:00 (YouTube + Facebook; description.md; title.txt),
-#   then its 12 Shorts via publish/make_ep10_shorts.py <url> <slots.json> (s82/s84/s91/s92 before Dec 9 18:00).
+# Ep10 SCHEDULED (Dec 1): re-checked; v2 adds the pending ~4.3 GW fuel-cell air permit filing (Bloomberg Nov 30); episode Dec 4 17:00 (id 449923700).
+#   Shorts: scheduled task trig_01XXB2GmSFKP4Wsxss7ougrc fires Dec 4 17:30 CT (s82/s84/s91/s92 before Dec 9 18:00).
 # Ep11 READY (Nov 30): QC passed after fixes (kinetic overlap removed, 5 covers made distinct, thumbnail kicker fixed); on R2: episodes/2026-11-30/episode11.mp4,
 #   episode11_thumb.jpg, shorts/2026-11-30/s93..s104, covers/2026-11-30/s93..s104. To do Dec 2-4: re-check Ep11 claims (gate --post-date 2026-12-05),
 #   schedule Ep11 Dec 5 17:00, then its Shorts via publish/make_ep11_shorts.py.

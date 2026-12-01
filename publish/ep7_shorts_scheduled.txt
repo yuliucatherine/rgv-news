@@ -19,3 +19,5 @@ s48 social 446973015 (Dec 2 10:20)
 s48 yt 446973197 (Dec 2 10:20)
 s71 social 447069549 (Nov 30 22:20, replaces drafted s19)
 s71 yt 447069658 (Nov 30 22:20, replaces drafted s19)
+s72_41b_how_far youtube 449919557 2026-12-04T16:20 (scheduled Dec 1, caption + Saronic groundbreaking)
+s72_41b_how_far social(fb/ig/tt) 449920159 2026-12-04T16:20
