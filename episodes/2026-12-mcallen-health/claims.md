@@ -63,3 +63,6 @@ Researched Dec 1 (see research.md). Neutral: proposals attributed; status said p
 | n13 | 'approved' = how much of the withheld payments CMS has approved (reports differ) | status-word | Texas Tribune, Aug 31, 2026; later reports | 2026-12-01 |
 | n10 | 'biggest' = largest of the projects named here (~$1B vs $50M, $10.5M) | fact | as n06, n09, n10 | 2026-12-01 |
 | hook:s143_am_building | "Regents Approve $50 Million Health Education and Research Building in McAllen" (TAMUS headline) -> caption 'approved' repeats the regents' own word for their Nov 12 vote; construction only 'scheduled' | headline-ok | Texas A&M University System, Nov 12, 2026; KRGV, Nov 13, 2026 | 2026-12-01 |
+| h03 | 'this month' = December 2026 construction start | time-word | as n06 (KRGV, Nov 13, 2026) | 2026-12-01 |
+| h06 | 'broke ground' = groundbreaking held Apr 23, 2026 | status-word | as n08 (Rio Grande Guardian, Apr 24, 2026) | 2026-12-01 |
+| h10 | 'expected' = South Texas College projection (nursing shortage through 2036) | forecast | as n05 (RGV Business Journal, Jul 7, 2026) | 2026-12-01 |
