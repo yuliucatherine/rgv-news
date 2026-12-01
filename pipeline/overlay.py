@@ -59,6 +59,7 @@ def tracked_labels(d, pts, a=1.0, avoid_left=0, values=None):
                        stroke_width=4, stroke_fill=NAVY + (int(200 * la),))
             continue
         la *= min(1.0, max(0.0, (min(x, 1 - x) - 0.02) / 0.06))   # fade out as the pin nears the frame edge
+        la *= min(1.0, max(0.0, (y - 0.20) / 0.08))                # and in the bottom fifth (captions and credits live there)
         if la <= 0: continue
         txt = NAMES.get(lab, lab); tw = d.textlength(txt, font=F("Bold", 32))
         tx = min(max(px, 40 + tw / 2), W - 40 - tw / 2)              # keep the whole name inside the frame
