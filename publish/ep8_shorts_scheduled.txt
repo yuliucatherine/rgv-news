@@ -1,0 +1,14 @@
+s55_bridge_vs_vacancy social 450246419 2026-12-02T18:20
+s55_bridge_vs_vacancy youtube 450247135 2026-12-02T18:20
+s73_pharr_fast_lanes social 450247595 2026-12-03T16:20
+s73_pharr_fast_lanes youtube 450248001 2026-12-03T16:20
+s56_50b_bridge social 450248380 2026-12-04T10:20
+s56_50b_bridge youtube 450249041 2026-12-04T10:20
+s74_reynosa_2500_jobs social 450249473 2026-12-04T12:20
+s74_reynosa_2500_jobs youtube 450249811 2026-12-04T12:20
+s57_reynosa_empty social 450250843 2026-12-04T14:20 (title 'About 4 million', Q3 Solili line added)
+s57_reynosa_empty youtube 450251194 2026-12-04T14:20
+s58_usmca_one_year social 450251585 2026-12-04T18:20
+s58_usmca_one_year youtube 450252108 2026-12-04T18:20
+s59_vertiv_1000_jobs social 450252696 2026-12-04T22:20
+s59_vertiv_1000_jobs youtube 450253029 2026-12-04T22:20

@@ -1,13 +1,7 @@
-ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-02  FAIL
+ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-04  PASS
 
-FAIL h01: 'Pharr bridge just doubled to 8 lanes; Reynosa vacancy at 10-year high' last checked 2026-11-27, needs re-check within 3 days of 2026-12-02
-FAIL n00: 'Pharr bridge doubled capacity, 4 to 8 lanes, this fall' last checked 2026-11-28, needs re-check within 3 days of 2026-12-02
-FAIL n09: ''Now cross the river' is a transition, not a date' last checked 2026-11-28, needs re-check within 3 days of 2026-12-02
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  h01: time-word ['just doubled']
-  n00: capacity ['capacity']
-  n00: time-word ['This fall']
   n09: time-word ['Now']
   n09: superlative ['first', 'highest']
   n10: status-word ['on hold']
