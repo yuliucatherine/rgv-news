@@ -20,3 +20,11 @@
 company rep said town hall before end of November (no confirmed date/record found). Oct 21: one outlet says Harlingen rejected the county deal,
 another says tabled -> unclear; do not state an outcome until confirmed. Second proposed data center near Harlingen drew pushback (ValleyCentral).
 => Schedule this episode after the town hall is reported (suggest Dec 8 or later), and re-search first.
+## Update (Dec 1 search): still no report of the town hall being held, nor of an Oct 21 or November Harlingen vote.
+- The RGVBJ "Cameron County is negotiating a $20M Fluidstack donation..." article is Sep 11, 2026 (URL 11/09 = DD/MM), not Nov 9.
+  Treviño: county "actively negotiating" a community benefits agreement, "no agreement" yet; site permit handled administratively; TxDOT allowed drainage into state system;
+  Harlingen and Brownsville have passed data center moratoriums (check scope).
+- citizenportal.ai: Sep 2 tabling notes ~600-acre figure (vs >1,000/1,100 elsewhere: acreage conflict) and says no town hall => item doesn't return.
+- One early-Nov piece (rgv.me thread) says the city deal collapsed, could revive with a CBA + interlocal: single source, unverified.
+- RGVBJ sidebar lists an RGVBJ article dated 04/11/2026 (= Nov 4) on a proposed public-private partnership for the drainage deal: not found yet.
+=> Still waiting. Ep15 slot (Dec 9) given to McAllen health/education jobs; Fluidstack moves later.
