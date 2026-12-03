@@ -12,3 +12,9 @@ s52 social 445939635 (v2 hook fix, Nov 28)
 s52 yt 445939663 (v2)
 s50 social 446441759 (moved to Nov 30 10:20)
 s50 yt 446441810
+s51 social -> DRAFT 451889613 (Dec 2: outdated causeway figures; TxDOT draft 2027 UTP ~$750M, see Ep12 claims n08)
+s51 yt -> DRAFT 451889940
+s52 social 451893139 (v3 Dec 2: Ep7 flyover replaced with Donna aerial; media shorts/2026-12-02)
+s52 yt 451893438 (v3)
+s53 social 451893762 (v2 Dec 2: Ep7 flyover replaced with Harlingen aerial; media shorts/2026-12-02)
+s53 yt 451894087 (v2)

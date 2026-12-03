@@ -1,5 +1,6 @@
-ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-11-30  PASS
+ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-03  PASS
 
+WARN animation used 5 times in this episode: demo/ep9/v_channel_dusk_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
   n00: status-word ['proposed']
@@ -23,8 +24,3 @@ Risky wording to read aloud once more (status, capacity, time words, superlative
   n16: superlative ['first']
   n21: superlative ['first']
   n22: superlative ['only']
-  h01: superlative ['Only']
-  h02: forecast ['expects']
-  h02: time-word ['this year']
-  h02: superlative ['first', 'only']
-  h04: superlative ['first']
