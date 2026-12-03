@@ -1,0 +1,16 @@
+s63_one_of_three social 453378480 2026-12-05T22:20
+s63_one_of_three youtube 453379049 2026-12-05T22:20
+s64_rglng_first_gas social 453379453 2026-12-06T10:20
+s64_rglng_first_gas youtube 453379919 2026-12-06T10:20
+s77_trains_4_5_paid social 453380575 2026-12-06T12:20 ('is expected to start producing')
+s77_trains_4_5_paid youtube 453381179 2026-12-06T12:20
+s65_texas_lng_waiting social 453381552 2026-12-06T14:20
+s65_texas_lng_waiting youtube 453381949 2026-12-06T14:20
+s78_point_isabel_isd social 453382355 2026-12-06T16:20
+s78_point_isabel_isd youtube 453383220 2026-12-06T16:20
+s66_refinery_raising_money social 453383690 2026-12-06T18:20
+s66_refinery_raising_money youtube 453384030 2026-12-06T18:20
+s67_refinery_permit_clock social 453384582 2026-12-06T22:20 (caption names AFR)
+s67_refinery_permit_clock youtube 453385005 2026-12-06T22:20
+s79_coastal_opposition social 453388825 2026-12-07T12:20
+s79_coastal_opposition youtube 453390199 2026-12-07T12:20

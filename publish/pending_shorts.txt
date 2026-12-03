@@ -26,3 +26,7 @@
 s75_pharr_384_acres | ep8 2026-12-border-trade | 2026-12-05 12:20 | same | re-check h11 (Pharr TIRZ second/third reading held yet? caption says first reading Nov 2, final by end of Dec)
 s76_ten_year_or_one | ep8 2026-12-border-trade | 2026-12-05 16:20 | same | re-check n15 (USMCA annual review status)
 s62_lenders_one_year | ep8 2026-12-border-trade | 2026-12-05 18:20 | same | re-check h08, n24, n18; investor-checklist: NO TikTok (runbook Dec 1)
+# Ep9 Dec 7 Shorts (held Dec 3: Ep9 facts last re-checked Dec 3, gate needs within 3 days of Dec 7). Ep9 URL https://www.youtube.com/watch?v=RQ_RwS6DENQ
+#   Payloads: python3 publish/make_ep9_shorts.py <url> (s68) and python3 publish/make_extra_shorts.py - - <url> --only ep9 (s80); schedule only these two.
+s68_crews_leave | ep9 2026-12-energy-bets | 2026-12-07 10:20 | same | re-check n16, n21, h06 (RG LNG first gas/first LNG timing)
+s80_refinery_same_owners | ep9 2026-12-energy-bets | 2026-12-07 16:20 | same | re-check n14s, n15 (AFR financing/groundbreaking, permit deadline)

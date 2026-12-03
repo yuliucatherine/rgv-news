@@ -32,7 +32,7 @@ S = [
   "On July 1, the U.S. declined to renew the USMCA for the long term, so the deal now gets a review every year. Mexico's economy secretary has described it as a ten-year deal with an annual review. For anyone signing a long lease or loan on the border, that gap is the risk.",
   "Sources: Rio Times (Oct 2026); RGV Business Journal (Jul 1, 2026); White & Case.","Deliberate Thought",["USMCA","trade deal","Mexico","border","Rio Grande Valley","Texas"],"#USMCA #Trade #Mexico #RioGrandeValley #Texas"),
  ("ep9","s77_trains_4_5_paid","2026-12-06T12:20:00","Rio Grande LNG: two more trains already paid for",
-  "Rio Grande LNG's Trains 4 and 5 reached final investment decisions on Sep 9 and Oct 16, 2025, about $6.7 billion each, with completion expected in 2030 and 2031. That keeps construction crews at the site for years after the first train starts producing in 2027.",
+  "Rio Grande LNG's Trains 4 and 5 reached final investment decisions on Sep 9 and Oct 16, 2025, about $6.7 billion each, with completion expected in 2030 and 2031. That keeps construction crews at the site for years after the first train is expected to start producing in 2027.",
   "Sources: NextDecade (SEC filing); Rigzone (Oct 17, 2025).","Industrial Cinematic",["Rio Grande LNG","NextDecade","LNG","Brownsville","construction","Texas"],"#RioGrandeLNG #LNG #Brownsville #Construction #Texas"),
  ("ep9","s78_point_isabel_isd","2026-12-06T16:20:00","The Point Isabel school district said no to tax breaks for both LNG projects",
   "Point Isabel ISD turned down a school tax deal for Rio Grande LNG in 2016 and rejected a $160 million tax break for Texas LNG in March 2026. Cameron County approved its own abatements for both projects.",

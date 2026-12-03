@@ -1,26 +1,9 @@
-ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-03  PASS
+ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-07  FAIL
 
+FAIL n14s: 'Same ownership as Element Fuels (AFR took over Dec 2025); groundbreaking announced for April 2026, not confirmed; mid-Oct Morgan Stanley still raising; TCEQ extended start-of-construction deadline to Oct 19, 2027' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
+FAIL n14s: ''now requires' = permit deadline as extended Feb 2026' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
+FAIL n15: 'Company says civil site work has started (attributed); treat as proposal until financing closes' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
 WARN animation used 5 times in this episode: demo/ep9/v_channel_dusk_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n00: status-word ['proposed']
-  n00: forecast ['expects']
-  n00: time-word ['this year']
-  n00: superlative ['first']
-  n01: time-word ['now']
-  n01: superlative ['only']
-  n03: status-word ['approved']
-  n04: forecast ['expects']
-  n04: time-word ['this year']
-  n04: superlative ['first']
-  n05: forecast ['expected']
-  n06: forecast ['expects']
-  n07: status-word ['approved']
-  n08: status-word ['planned']
-  n10: time-word ['this year']
-  n11: status-word ['approved']
-  n12: superlative ['First', 'biggest', 'first']
-  n14: time-word ['now']
-  n16: superlative ['first']
-  n21: superlative ['first']
-  n22: superlative ['only']
+  n14s: time-word ['now']

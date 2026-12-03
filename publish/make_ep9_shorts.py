@@ -23,7 +23,7 @@ S = [
   "Sources: KBTX (Mar 11, 2026); Reuters via Energy Connects (Oct 2026); BIC Magazine (Nov 2026).", "Unanswered Questions",
   ["America First Refining", "refinery", "Port of Brownsville", "Brownsville", "oil", "Texas"], "#Refinery #Brownsville #PortOfBrownsville #Oil #Texas"),
  ("s67_refinery_permit_clock", "2026-12-06T22:20:00", "A Brownsville refinery promises 500 jobs. Construction must start by Oct 2027",
-  "The company's plan: about 160,000 barrels a day of Permian Basin shale oil on 240 acres leased from the Port of Brownsville, about $4 billion and about 500 permanent jobs. Its state air permit requires construction to begin by Oct 19, 2027.",
+  "America First Refining's plan: about 160,000 barrels a day of Permian Basin shale oil on 240 acres leased from the Port of Brownsville, about $4 billion and about 500 permanent jobs. Its state air permit requires construction to begin by Oct 19, 2027.",
   "Sources: Port of Brownsville; Reuters via Energy Connects (Oct 2026); TCEQ via news reports (Feb 2026).", "Rising Tide",
   ["America First Refining", "refinery", "permit", "Port of Brownsville", "jobs", "Texas"], "#Refinery #Brownsville #Jobs #PortOfBrownsville #Texas"),
  ("s68_crews_leave", "2026-12-07T10:20:00", "Renting to LNG crews near the port? Here's when construction phases end",
