@@ -27,7 +27,7 @@ S = [
   "Sources: RGV Business Journal (Jul 5 and Jun 22, 2026); Mexico News Daily.", "Inspired",
   ["Vertiv", "Reynosa", "AI data centers", "manufacturing", "jobs", "Mexico"], "#Vertiv #Reynosa #AI #Manufacturing #RioGrandeValley"),
  ("s60_matamoros_vs_reynosa", "2026-12-05T10:20:00", "Matamoros about 3% vacant. Reynosa at a 10-year high",
-  "Across from Brownsville, Matamoros industrial vacancy is around 3%. Upriver in Reynosa, it reached about 10.4% in the first quarter, a 10-year high by DATOZ's count.",
+  "In the first quarter, Matamoros industrial vacancy, across from Brownsville, was around 3%. Upriver in Reynosa, it reached about 10.4%, a 10-year high by DATOZ's count.",
   "Source: DATOZ via RGV Business Journal (Jun 22, 2026).", "Rising Tide",
   ["Matamoros", "Reynosa", "industrial vacancy", "Brownsville", "Rio Grande Valley", "Mexico"], "#Matamoros #Reynosa #Brownsville #RioGrandeValley #Mexico"),
  ("s61_investment_freezing", "2026-12-05T14:20:00", "A Texas congressman says border investment is 'freezing'",

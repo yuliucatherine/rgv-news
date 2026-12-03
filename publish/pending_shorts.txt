@@ -23,8 +23,6 @@
 #   Medicaid payment dispute/CMS approvals, any new TWC release), schedule Ep15 Dec 9 17:00, then Shorts via publish/make_ep15_shorts.py <url> <slots.json> 2026-12-01.
 # Ep8 Dec 5 Shorts (held Dec 1: gate needs a re-check within 3 days of Dec 5; facts re-verified Dec 1, see claims.md note). Ep8 URL https://www.youtube.com/watch?v=VWGYfGRTAVQ
 #   Payloads: python3 publish/make_ep8_shorts.py <url> and python3 publish/make_extra_shorts.py - <url> - --only ep8; schedule only these five.
-s60_matamoros_vs_reynosa | ep8 2026-12-border-trade | 2026-12-05 10:20 | same | re-check n10 (vacancy level; Solili Q3 negative absorption)
 s75_pharr_384_acres | ep8 2026-12-border-trade | 2026-12-05 12:20 | same | re-check h11 (Pharr TIRZ second/third reading held yet? caption says first reading Nov 2, final by end of Dec)
-s61_investment_freezing | ep8 2026-12-border-trade | 2026-12-05 14:20 | same | re-check n16 (any USMCA/tariff change), n18
 s76_ten_year_or_one | ep8 2026-12-border-trade | 2026-12-05 16:20 | same | re-check n15 (USMCA annual review status)
 s62_lenders_one_year | ep8 2026-12-border-trade | 2026-12-05 18:20 | same | re-check h08, n24, n18; investor-checklist: NO TikTok (runbook Dec 1)

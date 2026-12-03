@@ -1,7 +1,6 @@
-ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-04  PASS
+ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-03  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n09: time-word ['Now']
-  n09: superlative ['first', 'highest']
-  n10: status-word ['on hold']
+  h07: status-word ['frozen']
+  n16: status-word ['frozen']
