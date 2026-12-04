@@ -1,6 +1,8 @@
-ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-03  PASS
+ACCURACY GATE episodes/2026-12-border-trade  post date 2026-12-05  PASS
 
+WARN block 29 n22: line is about ['Mexico'], this picture is ['Hidalgo']: a_pharr_bridge.jpg
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  h07: status-word ['frozen']
-  n16: status-word ['frozen']
+  h08: time-word ['now']
+  n24: time-word ['now']
+  n22: capacity ['capacity']

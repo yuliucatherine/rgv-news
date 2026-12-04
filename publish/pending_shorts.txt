@@ -3,9 +3,7 @@
 # Dec 3 12:20 slot is open (s71 moved to Nov 30 22:20 after s19 was pulled to draft)
 # Ep10 SCHEDULED (Dec 1): re-checked; v2 adds the pending ~4.3 GW fuel-cell air permit filing (Bloomberg Nov 30); episode Dec 4 17:00 (id 449923700).
 #   Shorts: scheduled task trig_01XXB2GmSFKP4Wsxss7ougrc fires Dec 4 17:30 CT (s82/s84/s91/s92 before Dec 9 18:00).
-# Ep11 READY (Nov 30): QC passed after fixes (kinetic overlap removed, 5 covers made distinct, thumbnail kicker fixed); on R2: episodes/2026-11-30/episode11.mp4,
-#   episode11_thumb.jpg, shorts/2026-11-30/s93..s104, covers/2026-11-30/s93..s104. To do Dec 2-4: re-check Ep11 claims (gate --post-date 2026-12-05),
-#   schedule Ep11 Dec 5 17:00, then its Shorts via publish/make_ep11_shorts.py.
+# Ep11 SCHEDULED (Dec 3): re-checked; episode Dec 5 17:00 (453470636), story st05 17:10 (453471138); Shorts task trig_01QpL3a7d1NLvNRUS5j6hVew fires Dec 5 17:30.
 # Ep12 READY (Nov 30): QC passed (5.7 min); thumbnail number $191M (was +22%); covers made distinct. On R2: episodes/2026-11-30/episode12.mp4,
 #   episode12_thumb.jpg, shorts/2026-11-30/s105..s116, covers/2026-11-30/s105..s116. To do Dec 3-5: re-check Ep12 claims (gate --post-date 2026-12-06;
 #   esp. RGV Desal permit filing, causeway hearing date, convention center), schedule Ep12 Dec 6 17:00, then Shorts via publish/make_ep12_shorts.py <url> <slots.json> 2026-11-30.
@@ -21,11 +19,6 @@
 #   shorts/2026-12-01/s141..s152, covers/2026-12-01/s141..s152. Gate passes except 3-day freshness. To do Dec 6-8: re-check Ep15 claims
 #   (gate --post-date 2026-12-09; esp. Texas General Medical Center license/construction status, Texas A&M building construction start, Palmview ER,
 #   Medicaid payment dispute/CMS approvals, any new TWC release), schedule Ep15 Dec 9 17:00, then Shorts via publish/make_ep15_shorts.py <url> <slots.json> 2026-12-01.
-# Ep8 Dec 5 Shorts (held Dec 1: gate needs a re-check within 3 days of Dec 5; facts re-verified Dec 1, see claims.md note). Ep8 URL https://www.youtube.com/watch?v=VWGYfGRTAVQ
-#   Payloads: python3 publish/make_ep8_shorts.py <url> and python3 publish/make_extra_shorts.py - <url> - --only ep8; schedule only these five.
-s75_pharr_384_acres | ep8 2026-12-border-trade | 2026-12-05 12:20 | same | re-check h11 (Pharr TIRZ second/third reading held yet? caption says first reading Nov 2, final by end of Dec)
-s76_ten_year_or_one | ep8 2026-12-border-trade | 2026-12-05 16:20 | same | re-check n15 (USMCA annual review status)
-s62_lenders_one_year | ep8 2026-12-border-trade | 2026-12-05 18:20 | same | re-check h08, n24, n18; investor-checklist: NO TikTok (runbook Dec 1)
 # Ep9 Dec 7 Shorts (held Dec 3: Ep9 facts last re-checked Dec 3, gate needs within 3 days of Dec 7). Ep9 URL https://www.youtube.com/watch?v=RQ_RwS6DENQ
 #   Payloads: python3 publish/make_ep9_shorts.py <url> (s68) and python3 publish/make_extra_shorts.py - - <url> --only ep9 (s80); schedule only these two.
 s68_crews_leave | ep9 2026-12-energy-bets | 2026-12-07 10:20 | same | re-check n16, n21, h06 (RG LNG first gas/first LNG timing)

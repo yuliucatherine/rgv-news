@@ -14,3 +14,10 @@
 - c04 carousel scheduled Dec 3 20:00 (451892351; cover text "four numbers"). st04 Ep10 story scheduled Dec 4 17:10 (451896465).
 - Filled Dec 3 10:20 and 12:20 with s60, s61 (re-checked Dec 1; s60 caption now dates the Matamoros figure). Remaining Ep8 queue: s75, s76, s62 for Dec 5.
 - Ep16 (Dec 10, Starbase hearing outcome) can't be built before the Dec 9 hearing.
+
+## 2026-12-03 19:43 CT daily check
+- Last 24h: all Dec 3 posts PUBLISHED (s51 remains in draft by design). No ERRORs.
+- Ep11 (Saronic, Dec 5 17:00) re-checked (no changes: groundbreaking Sep 30, ops as soon as 2028, up to 10,000 jobs over ~a decade, job postings through Oct 30) -> gate PASS, scheduled 453470636; story st05 Dec 5 17:10 (453471138); Shorts task trig_01QpL3a7d1NLvNRUS5j6hVew (Dec 5 17:30).
+- Ep8 Dec 5 Shorts re-checked and scheduled: s75 12:20 (caption: second reading back on agenda, final adoption by end of Dec), s76 16:20 (FB/IG/YT only: lease/loan framing), s62 18:20 (FB/IG/YT only, checklist).
+- Dec 4 items (Ep10, st04, s56/s74/s57/s72/s58/s59) checked Dec 1 = within 3 days. Ep10 Shorts task fires Dec 4 17:30.
+- Next: Ep12 (SPI, Dec 6) re-check + schedule on Dec 4; Ep9 s68/s80 (Dec 7) re-check on Dec 4.
