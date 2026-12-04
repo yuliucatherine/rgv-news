@@ -23,3 +23,13 @@
 #   Payloads: python3 publish/make_ep9_shorts.py <url> (s68) and python3 publish/make_extra_shorts.py - - <url> --only ep9 (s80); schedule only these two.
 s68_crews_leave | ep9 2026-12-energy-bets | 2026-12-07 10:20 | same | re-check n16, n21, h06 (RG LNG first gas/first LNG timing)
 s80_refinery_same_owners | ep9 2026-12-energy-bets | 2026-12-07 16:20 | same | re-check n14s, n15 (AFR financing/groundbreaking, permit deadline)
+# Ep10 remaining Shorts (held Dec 4: Ep10 claims re-checked Dec 4, so Dec 8+ posts need a fresh re-check). Ep10 URL https://www.youtube.com/watch?v=-xBLty5M-1Q
+#   Payloads: python3 publish/make_ep10_shorts.py <url> <slots.json> 2026-11-30. After the Dec 9 hearing, re-check any caption that mentions it (s89 city tax decision).
+#   s82, s84, s92 (Dec 5/7), s83, s91 (Dec 7) already scheduled. Use empty Dec 8-12 slots (6/day), no back-to-back same picture.
+s81_not_launch_site | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n00, n03
+s85_water_220m | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n04, n05
+s86_jobs_numbers | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n08, n09
+s87_brownsville_444 | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n03, n04
+s88_permit_hold | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n07, n07b (fuel-cell permit status)
+s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-check n11 after the Dec 9 hearing outcome
+s90_governor_pause | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n13 (Hinojosa pledge)

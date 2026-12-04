@@ -1,0 +1,10 @@
+s82_dec9_hearing social 454871652 2026-12-05T10:20
+s82_dec9_hearing youtube 454871997 2026-12-05T10:20
+s84_county_declined social 454872371 2026-12-05T14:20
+s84_county_declined youtube 454872642 2026-12-05T14:20
+s92_done_undecided social 454872961 2026-12-07T14:20
+s92_done_undecided youtube 454873256 2026-12-07T14:20
+s83_own_power social 454873612 2026-12-07T18:20 (caption: two-phase turbine permit)
+s83_own_power youtube 454873948 2026-12-07T18:20
+s91_boca_chica_timeline social(fb/ig) 454874348 2026-12-07T22:20
+s91_boca_chica_timeline youtube 454874738 2026-12-07T22:20
