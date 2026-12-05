@@ -21,3 +21,10 @@
 - Ep8 Dec 5 Shorts re-checked and scheduled: s75 12:20 (caption: second reading back on agenda, final adoption by end of Dec), s76 16:20 (FB/IG/YT only: lease/loan framing), s62 18:20 (FB/IG/YT only, checklist).
 - Dec 4 items (Ep10, st04, s56/s74/s57/s72/s58/s59) checked Dec 1 = within 3 days. Ep10 Shorts task fires Dec 4 17:30.
 - Next: Ep12 (SPI, Dec 6) re-check + schedule on Dec 4; Ep9 s68/s80 (Dec 7) re-check on Dec 4.
+
+## 2026-12-04 19:43 CT daily check
+- Last 24h: all Dec 4 posts PUBLISHED incl. Ep10 (-xBLty5M-1Q) and st04. No ERRORs.
+- Ep12 (SPI, Dec 6 17:00) re-checked (Patel elected Nov 3; no new convention center vote; RGV Desal TCEQ filing not reported; SH 104 hearing late 2026/2027, construction not before 2029; TWIA 0% filing for 2027) -> PASS, scheduled 454958822; story st06 Dec 6 17:10 (454959331); Shorts task trig_01RAPtEZWetsRSUQSM4y9EHY (Dec 6 17:30).
+- Ep9 s68 (Dec 7 10:20, FB/IG/YT only: rental framing) and s80 (Dec 7 16:20) re-checked (RG LNG first gas Q4 2026, first LNG Q2 2027; no AFR news) and scheduled.
+- Ep10 Shorts: s82/s84 Dec 5, s92/s83/s91 Dec 7 scheduled earlier today (Ep10 Shorts task); 7 queued for Dec 8+.
+- Next: Ep13 (trucking, Dec 7) re-check + schedule on Dec 5.

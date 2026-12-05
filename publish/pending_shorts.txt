@@ -4,9 +4,7 @@
 # Ep10 SCHEDULED (Dec 1): re-checked; v2 adds the pending ~4.3 GW fuel-cell air permit filing (Bloomberg Nov 30); episode Dec 4 17:00 (id 449923700).
 #   Shorts: scheduled task trig_01XXB2GmSFKP4Wsxss7ougrc fires Dec 4 17:30 CT (s82/s84/s91/s92 before Dec 9 18:00).
 # Ep11 SCHEDULED (Dec 3): re-checked; episode Dec 5 17:00 (453470636), story st05 17:10 (453471138); Shorts task trig_01QpL3a7d1NLvNRUS5j6hVew fires Dec 5 17:30.
-# Ep12 READY (Nov 30): QC passed (5.7 min); thumbnail number $191M (was +22%); covers made distinct. On R2: episodes/2026-11-30/episode12.mp4,
-#   episode12_thumb.jpg, shorts/2026-11-30/s105..s116, covers/2026-11-30/s105..s116. To do Dec 3-5: re-check Ep12 claims (gate --post-date 2026-12-06;
-#   esp. RGV Desal permit filing, causeway hearing date, convention center), schedule Ep12 Dec 6 17:00, then Shorts via publish/make_ep12_shorts.py <url> <slots.json> 2026-11-30.
+# Ep12 SCHEDULED (Dec 4): re-checked; episode Dec 6 17:00 (454958822), story st06 17:10 (454959331); Shorts task trig_01RAPtEZWetsRSUQSM4y9EHY fires Dec 6 17:30.
 # Ep13 READY (Nov 30): QC passed (4.6 min; Pharr flyover new to this episode); 5 covers made distinct (cover_fractions.json). On R2: episodes/2026-11-30/episode13.mp4,
 #   episode13_thumb.jpg, shorts/2026-11-30/s117..s128, covers/2026-11-30/s117..s128. To do Dec 4-6: re-check Ep13 claims (gate --post-date 2026-12-07;
 #   esp. both Chapter 11 dockets, Texas diesel price vs record, English-proficiency/CDL rule status), schedule Ep13 Dec 7 17:00, then Shorts via publish/make_ep13_shorts.py.
@@ -19,10 +17,6 @@
 #   shorts/2026-12-01/s141..s152, covers/2026-12-01/s141..s152. Gate passes except 3-day freshness. To do Dec 6-8: re-check Ep15 claims
 #   (gate --post-date 2026-12-09; esp. Texas General Medical Center license/construction status, Texas A&M building construction start, Palmview ER,
 #   Medicaid payment dispute/CMS approvals, any new TWC release), schedule Ep15 Dec 9 17:00, then Shorts via publish/make_ep15_shorts.py <url> <slots.json> 2026-12-01.
-# Ep9 Dec 7 Shorts (held Dec 3: Ep9 facts last re-checked Dec 3, gate needs within 3 days of Dec 7). Ep9 URL https://www.youtube.com/watch?v=RQ_RwS6DENQ
-#   Payloads: python3 publish/make_ep9_shorts.py <url> (s68) and python3 publish/make_extra_shorts.py - - <url> --only ep9 (s80); schedule only these two.
-s68_crews_leave | ep9 2026-12-energy-bets | 2026-12-07 10:20 | same | re-check n16, n21, h06 (RG LNG first gas/first LNG timing)
-s80_refinery_same_owners | ep9 2026-12-energy-bets | 2026-12-07 16:20 | same | re-check n14s, n15 (AFR financing/groundbreaking, permit deadline)
 # Ep10 remaining Shorts (held Dec 4: Ep10 claims re-checked Dec 4, so Dec 8+ posts need a fresh re-check). Ep10 URL https://www.youtube.com/watch?v=-xBLty5M-1Q
 #   Payloads: python3 publish/make_ep10_shorts.py <url> <slots.json> 2026-11-30. After the Dec 9 hearing, re-check any caption that mentions it (s89 city tax decision).
 #   s82, s84, s92 (Dec 5/7), s83, s91 (Dec 7) already scheduled. Use empty Dec 8-12 slots (6/day), no back-to-back same picture.

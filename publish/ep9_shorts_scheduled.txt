@@ -14,3 +14,7 @@ s67_refinery_permit_clock social 453384582 2026-12-06T22:20 (caption names AFR)
 s67_refinery_permit_clock youtube 453385005 2026-12-06T22:20
 s79_coastal_opposition social 453388825 2026-12-07T12:20
 s79_coastal_opposition youtube 453390199 2026-12-07T12:20
+s68_crews_leave social(fb/ig) 454960125 2026-12-07T10:20
+s68_crews_leave youtube 454960482 2026-12-07T10:20
+s80_refinery_same_owners social 454960871 2026-12-07T16:20
+s80_refinery_same_owners youtube 454961193 2026-12-07T16:20

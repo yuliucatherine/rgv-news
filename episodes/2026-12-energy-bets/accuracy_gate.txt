@@ -1,8 +1,5 @@
-ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-07  FAIL
+ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-07  PASS
 
-FAIL n14s: 'Same ownership as Element Fuels (AFR took over Dec 2025); groundbreaking announced for April 2026, not confirmed; mid-Oct Morgan Stanley still raising; TCEQ extended start-of-construction deadline to Oct 19, 2027' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
-FAIL n14s: ''now requires' = permit deadline as extended Feb 2026' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
-FAIL n15: 'Company says civil site work has started (attributed); treat as proposal until financing closes' last checked 2026-12-03, needs re-check within 3 days of 2026-12-07
 WARN animation used 5 times in this episode: demo/ep9/v_channel_dusk_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
