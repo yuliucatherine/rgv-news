@@ -27,3 +27,11 @@ s87_brownsville_444 | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | 
 s88_permit_hold | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n07, n07b (fuel-cell permit status)
 s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-check n11 after the Dec 9 hearing outcome
 s90_governor_pause | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n13 (Hinojosa pledge)
+# Ep11 remaining Shorts (Dec 5: only 3 Dec 8 slots used; Dec 6-7 were full). Ep11 URL https://www.youtube.com/watch?v=2YoSrUBYVK4
+#   Payloads: python3 publish/make_ep11_shorts.py <url> <slots.json>. Claims re-checked Dec 5 (valid through Dec 8). Supply now exceeds 6 slots/day:
+#   pick the most resident-relevant (local jobs, training, ship size) and drop the rest rather than stacking. Checklist ones (s103) off TikTok.
+s100_10m_training | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot | strong local angle
+s95_15_openings | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot | re-check hiring
+s101_ops_2028 | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |
+s93_port_alpha_started | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |
+s96_835_acres, s97_80m_grant, s99_95_percent_abatement, s103_renting_near_port, s104_done_ahead | ep11 | low priority | only if slots are empty |
