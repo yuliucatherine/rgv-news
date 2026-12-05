@@ -51,6 +51,8 @@ def main(cfg):
     for i in cfg["blocks"]:
         b = copy.deepcopy(tl["blocks"][i] if isinstance(i, int) else i)   # int: episode block; dict: inline block (e.g. hook line)
         for key in ("headline", "kinetic", "texts", "credit", "chapter"): b.pop(key, None)
+        if cfg.get("layout") == "full":   # corner image credits would be cut by the 9:16 crop; the Short's credit line covers sources
+            for v in b.get("visuals", []): v.pop("credit", None)
         b["no_captions"] = True; blocks.append(b)
     blocks[-1]["pad"] = [blocks[-1].get("pad", [0.5, 0.8])[0], 2.6]      # room for the closing line
     sub["blocks"] = blocks
@@ -76,6 +78,8 @@ def main(cfg):
                 d = nd * (len(c) + 3) / tot; caps.append((t, t + d, c)); t += d
         t0 += D
     total = longform.probe_dur(sub["out"])
+    if cfg.get("layout") == "full":
+        return compose_full(cfg, tl, blocks, sub, caps, total, tmp, out, base)
     # 3) vertical composition
     dts = []
     chip = "RGV NEWS"
@@ -108,6 +112,57 @@ def main(cfg):
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
     json.dump({"duration": total, "captions": caps}, open(base + "_meta.json", "w"), indent=1)
     print("short ok", out, f"{total:.1f}s")
+
+
+FIT_Y = 560        # full layout: 16:9 card sections sit at y 560..1168 on navy
+FCAP_Y = 1240      # full layout: captions centered here
+
+
+def compose_full(cfg, tl, blocks, sub, caps, total, tmp, out, base):
+    """Full-screen vertical layout (TikTok test, Dec 5 2026): footage/aerial sections fill the whole 9:16 frame
+    (center crop, no blur band); sections with a text card show the card full-width on navy so nothing is cut;
+    one big hook for the first 3.5 s, then a small topic line; larger captions in the lower middle."""
+    wins, t0 = [], 0.0
+    for k, b in enumerate(blocks):
+        D = longform.probe_dur(os.path.join(sub["tmp"], f"blk_{k:03d}.mp4"))
+        if any("card" in v for v in b.get("visuals", [])): wins.append((t0, t0 + D))
+        t0 += D
+    E = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in wins)
+    hook = [l.strip("*") for l in cfg["hook"]]
+    dts = [f"drawbox=x={SAFE_L}:y={SAFE_TOP + 8}:w=196:h=52:color=0xF97316@1:t=fill",
+           dt(tmp, "RGV NEWS", SAFE_L + 20, SAFE_TOP + 20, 30, "Black", "0x091020")]
+    HOOK_T = 3.5
+    y = SAFE_TOP + 96
+    for line in hook:   # big hook, first seconds only
+        size = fit_size(line, "Black", 112, SAFE_R - SAFE_L)
+        dts.append(dt(tmp, line, "(w-tw)/2", y, size, "Black", "0xFFFFFF", 0.0, HOOK_T, border=8, box="0x091020@0.6", fade=0.2))
+        y += int(size * 1.18)
+    small = " ".join(hook)
+    ss = fit_size(small, "Black", 46, SAFE_R - SAFE_L)
+    dts.append(dt(tmp, small, "(w-tw)/2", SAFE_TOP + 96, ss, "Black", "0xF97316", HOOK_T, total, border=5, box="0x091020@0.55"))
+    for a, b, c in caps:
+        if a < HOOK_T * 0.6: continue          # the big hook already shows the first line's words
+        size = fit_size(c, "Black", 70, SAFE_R - SAFE_L)
+        dts.append(dt(tmp, c, "(w-tw)/2", FCAP_Y - size // 2, size, "Black", "0xFFFFFF", a, b, border=7, fade=0.05,
+                      box="0x091020@0.6"))
+    if cfg.get("credit"):
+        cs = fit_size(cfg["credit"], "Medium", 24, SAFE_R - SAFE_L)
+        dts.append(dt(tmp, cfg["credit"], "(w-tw)/2", FCAP_Y + 76, cs, "Medium", "0xE2E8F0", 0, total, border=3))
+    end = cfg.get("end_text", "Watch the full video on YouTube")
+    es = fit_size(end, "Black", 52, SAFE_R - SAFE_L - 40)
+    dts.append(dt(tmp, end, "(w-tw)/2", FCAP_Y - es // 2, es, "Black", "0xFFFFFF", total - 2.4, total, box="0x091020@0.85", fade=0.3))
+    if E:
+        fl = (f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H}[fill];[b]scale={W}:608[fit];"
+              f"[fill]drawbox=x=0:y=0:w={W}:h={H}:color=0x091020@1:t=fill:enable='{E}'[base];"
+              f"[base][fit]overlay=0:{FIT_Y}:enable='{E}',")
+    else:
+        fl = f"[0:v]scale=-2:{H},crop={W}:{H},"
+    fl += ",".join(dts) + ",format=yuv420p[v]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sub["out"], "-filter_complex", fl, "-map", "[v]",
+                    "-map", "0:a", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+    json.dump({"duration": total, "captions": caps, "layout": "full", "card_windows": wins}, open(base + "_meta.json", "w"), indent=1)
+    print("short ok (full)", out, f"{total:.1f}s")
 
 
 if __name__ == "__main__":
