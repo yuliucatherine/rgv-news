@@ -18,3 +18,9 @@ s68_crews_leave social(fb/ig) 454960125 2026-12-07T10:20
 s68_crews_leave youtube 454960482 2026-12-07T10:20
 s80_refinery_same_owners social 454960871 2026-12-07T16:20
 s80_refinery_same_owners youtube 454961193 2026-12-07T16:20
+s64_rglng_first_gas social TikTok removed (evening-only rule) -> 455897986
+s77_trains_4_5_paid social TikTok removed -> 455898171
+s65_texas_lng_waiting social TikTok removed -> 455898371
+s78_point_isabel_isd social TikTok removed -> 455898749
+s79_coastal_opposition social TikTok removed -> 455898970
+s80_refinery_same_owners social TikTok removed -> 455899613

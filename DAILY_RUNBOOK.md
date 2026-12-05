@@ -245,6 +245,12 @@ YouTube Shorts were the reverse: Starship footage led (1,401 and 1,109), local t
 - TikTok rewards local infrastructure (ports, roads, jobs, water); YouTube rewards SpaceX/Starship. Lead each episode's Shorts
   set with one of each.
 - TikTok account is personal (Metricool has no per-video TikTok data); ask the owner for a profile screenshot to check views.
+- **TikTok: 2 a day, evenings only (owner approved Dec 5, 2026).** Only the 6:20 PM and 10:20 PM CT Shorts carry
+  TikTok; every daytime Short (10:20, 12:20, 2:20, 4:20) goes to YouTube, Facebook and Instagram only. Evidence (last 10
+  TikToks, Dec 3-5): evening posts 250-948 views, daytime 34-55 with zero likes. Put the most resident-relevant Short of the
+  day (roads, traffic, bridges, local jobs, water, storms, SpaceX's local impact) in the evening slots; keep factory vacancy,
+  tax zones and abatements off TikTok. Format test (Dec 5): full-screen vertical Shorts with a one-line hook (layout "full")
+  on the TikTok evening slots; compare 24-hour views against the old layout before switching everything.
 - **TikTok mix (decided Dec 1, 2026; owner had no preference, so the default below applies).** Investor-checklist Shorts
   (the "if you build / if you invest / if you lend / what to check" style, e.g. s91 Boca Chica timeline, s126 yard lease,
   s127 lending check, s137-s139) go to YouTube, Facebook and Instagram only: leave `tiktok` out of the social providers.
