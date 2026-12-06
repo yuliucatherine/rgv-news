@@ -34,3 +34,11 @@
 - s83 full: hook visual swapped from the labelled flyover (text cut by the 9:16 crop) to the clean USGS aerial; credit line now wraps to two lines and names the aerial source.
 - Covers are the in-video hook frame (the stock cover said "INVESTOR BRIEF"). Gate PASS (gate now takes a config path for --short).
 - Compare 24 h TikTok views vs the earlier letterbox evening posts (948 / 819 / 489) on Dec 8.
+
+## 2026-12-05 19:43 CT daily check
+- Last 24h: all Dec 5 posts PUBLISHED incl. Ep11 (2YoSrUBYVK4) and st05. No ERRORs.
+- Gate PASS for every Dec 6-7 item (Ep12, 12 Shorts). Dec 6-7 slots full; Dec 8 12:20/16:20/22:20 still open (fill tomorrow from the Ep10 queue).
+- ACCURACY FIX (Ep13, Dec 7 17:00, not yet posted): diesel line updated. EIA national average fell to $5.474 for the week of Nov 30 (5th straight weekly drop, >$1 below the Sep 22 peak), so "in mid-November ... still about $6.13" was stale. n06 rewritten ("By the end of November, the national average had fallen to about $5.47"), re-recorded (James, eleven_v4, 1 take, session wkFNMCQ1YO7pqNbJbrrm), card/credit/description/s120 caption updated; episode rebuilt (273.7 s) and s120 Short re-rendered (it reuses the n06 block); both on R2 and verified.
+- Ep13 other rows re-checked: no new Valley filings; Xoco Subchapter V case active; FMCSA ELP rule still proposed; Texas English-only CDL tests in effect; Pharr second span open, truck park Q1 2027. Gate PASS.
+- st07 Ep13 story scheduled Dec 7 17:10 (455973000).
+- Dec 7 has one TikTok (18:20 s83 full); the 22:20 Short s91 is landlord-framed ("Building or renting near Boca Chica Blvd?"), so it stays off TikTok per rule.

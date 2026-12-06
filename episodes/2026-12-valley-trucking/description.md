@@ -6,8 +6,8 @@ CHAPTERS
 0:00 Cold open: what's squeezing Valley carriers
 0:47 Part 1: The filings
 1:41 Part 2: Fuel and drivers
-3:00 Part 3: What's still growing
-3:30 Part 4: What it means for builders, buyers and lenders
+3:01 Part 3: What's still growing
+3:31 Part 4: What it means for builders, buyers and lenders
 
 SOURCES
 - RGV Business Journal (Nov 23, 2026): Two Rio Grande Valley trucking companies file for bankruptcy protection, plus three more in Laredo
