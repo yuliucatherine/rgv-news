@@ -460,7 +460,7 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 - What happened: each episode's Shorts were dropped into the next free slots as a batch, so Dec 6 had four LNG Shorts in
   a row plus two refinery Shorts (all six from Ep9), and two more LNG Shorts were set for the next morning. LNG had
   also been in Ep7, Ep9 and 4 earlier Shorts. Several Ep9 Shorts reused the same ship-channel flyover.
-- Fixed Dec 6: 9 posts parked as drafts or moved (publish/variety_moves_dec6.txt); open slots refilled from other
+- Fixed Dec 6: 5 Shorts (11 posts) parked as drafts or moved (publish/variety_moves_dec6.txt); open slots refilled from other
   episodes by the Shorts tasks.
 - Every scheduling step now runs `python3 publish/variety.py <getScheduledPosts dump> --add <slots.json>` and
   schedules only on VARIETY_OK. Rules: no same topic in two consecutive Short slots; max 2 per topic per day; 3+
