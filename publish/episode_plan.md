@@ -12,3 +12,8 @@
 | 16 | Thu Dec 10 | Starbase hearing outcome (after the Dec 9, 7 p.m. hearing) | planned |
 | later | late Dec | Valley housing check-in with November data (Texas A&M / Texas Realtors); Oct data: sales -7.5% YoY, McAllen 9.2 months (Q3), 30-yr 7.21% (Nov 25) | waiting for data |
 Water update dropped for now: Ep2 (Nov 18) already covered the treaty, Falcon ~23% and the 50 MGD desal plan; revisit when the treaty repayment or RGV-Desal permitting moves.
+
+Topic variety (owner, Dec 6): Ep7, Ep9, Ep10, Ep11 and Ep14 are all Brownsville / Port of Brownsville. After Ep16 (Starbase hearing
+outcome, real news), pick the next topics from outside the port: e.g., Edinburg/UTRGV growth, Upper Valley (Mission, Rio Grande City)
+housing and roads, Weslaco/Mercedes small business, Valley agriculture (citrus, sugar cane, water), Harlingen airport/VA, Raymondville/Willacy.
+No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LNG final decision).

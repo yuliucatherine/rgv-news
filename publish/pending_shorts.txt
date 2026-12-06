@@ -35,3 +35,8 @@ s95_15_openings | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot | re-chec
 s101_ops_2028 | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |
 s93_port_alpha_started | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |
 s96_835_acres, s97_80m_grant, s99_95_percent_abatement, s103_renting_near_port, s104_done_ahead | ep11 | low priority | only if slots are empty |
+# PARKED Dec 6 for variety (drafts in Metricool; see publish/variety_moves_dec6.txt). LNG: none before Dec 13, max 2 per 7 days;
+#   each needs a fresh Ep9 re-check, then move the draft to an open slot and set draft false (don't create a new post).
+s68_crews_leave (LNG) | ep9 2026-12-energy-bets | Dec 13+ | drafts at Dec 23 10:20 (456965889 social, 456966249 youtube) | re-check NextDecade train timeline; landlord framing: never TikTok
+s79_coastal_opposition (LNG) | ep9 2026-12-energy-bets | Dec 13+ | drafts at Dec 24 12:20 (456966917 social, 456964789 youtube) | re-check litigation status
+s67_refinery_permit_clock | ep9 2026-12-energy-bets | Dec 10+ | drafts at Dec 22 22:20 (456967576 social, 456967937 tiktok, 456964417 youtube) | re-check permit deadline, financing

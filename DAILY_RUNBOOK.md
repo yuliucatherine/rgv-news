@@ -455,3 +455,19 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
   the gate's picture-vs-words check sees it.
 - Samples: demo/lively_test/ep14_before_sample.mp4 vs ep14_lively_sample.mp4. The static Ep14 render is kept at
   demo/ep14/episode14_static_v1.mp4.
+
+## Variety (owner asked Dec 6, 2026: a viewer said they'd seen "an LNG video too many times")
+- What happened: each episode's Shorts were dropped into the next free slots as a batch, so Dec 6 had four LNG Shorts in
+  a row plus two refinery Shorts (all six from Ep9), and two more LNG Shorts were set for the next morning. LNG had
+  also been in Ep7, Ep9 and 4 earlier Shorts. Several Ep9 Shorts reused the same ship-channel flyover.
+- Fixed Dec 6: 9 posts parked as drafts or moved (publish/variety_moves_dec6.txt); open slots refilled from other
+  episodes by the Shorts tasks.
+- Every scheduling step now runs `python3 publish/variety.py <getScheduledPosts dump> --add <slots.json>` and
+  schedules only on VARIETY_OK. Rules: no same topic in two consecutive Short slots; max 2 per topic per day; 3+
+  topics on a day with 4+ Shorts; fatigued topics (LNG) max 1 a day and 2 per 7 days. Topic keywords live in
+  variety.py (TOPICS); add a topic there when a new episode starts.
+- Interleave: a day's Shorts come from several episodes, never one episode's batch. Same flyover/photo not within
+  2 days.
+- Episode topics: check the last 14 days before picking the next topic. Brownsville port/LNG has been covered
+  heavily; favor Hidalgo, Starr and Willacy counties and non-port subjects (schools, health, agriculture, small
+  business, housing, roads, water) unless there's real news (e.g., Rio Grande LNG's first cargo would be news).
