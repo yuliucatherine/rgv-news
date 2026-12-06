@@ -1,6 +1,7 @@
 {
  "fps": 60,
  "trim_narration": true,
+ "lively": true,
  "out": "demo/ep14/episode14.mp4",
  "audio_dir": "episodes/2026-12-madeira/audio",
  "narration_json": "episodes/2026-12-madeira/narration.json",
