@@ -40,3 +40,9 @@ s96_835_acres, s97_80m_grant, s99_95_percent_abatement, s103_renting_near_port, 
 s68_crews_leave (LNG) | ep9 2026-12-energy-bets | Dec 13+ | drafts at Dec 23 10:20 (456965889 social, 456966249 youtube) | re-check NextDecade train timeline; landlord framing: never TikTok
 s79_coastal_opposition (LNG) | ep9 2026-12-energy-bets | Dec 13+ | drafts at Dec 24 12:20 (456966917 social, 456964789 youtube) | re-check litigation status
 s67_refinery_permit_clock | ep9 2026-12-energy-bets | Dec 10+ | drafts at Dec 22 22:20 (456967576 social, 456967937 tiktok, 456964417 youtube) | re-check permit deadline, financing
+# Ep12 remaining Shorts (Dec 6: s109 Dec 6 22:20, s106 Dec 7 10:20, s110 Dec 8 14:20 scheduled). Ep12 URL https://www.youtube.com/watch?v=zq-P4BwnyxI
+#   Payloads: python3 publish/make_ep12_shorts.py <url> <slots.json> 2026-11-30 (drop tiktok for daytime slots). Claims re-checked Dec 6 (valid through Dec 9).
+#   Topic is spi_coast for variety.py: max 2 a day, never back to back. s106 and s108 share the a_spi_mid photo: keep 2+ days apart.
+s108_new_mayor | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check any Patel council actions
+s113_twia | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check TDI decision on 2027 filing
+s105_spi_191m, s107_hot_17, s111_convention, s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |

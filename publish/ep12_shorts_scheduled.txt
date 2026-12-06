@@ -1,0 +1,7 @@
+# Ep12 Shorts (scheduled Dec 6 by the Ep12 Shorts task; YouTube https://www.youtube.com/watch?v=zq-P4BwnyxI)
+s109_causeway social 2026-12-06T22:20 fb/ig/tiktok 456986031 uuid 7268935423383392060
+s109_causeway youtube 2026-12-06T22:20 456986473 uuid 8410874795871651039
+s106_str_rules social 2026-12-07T10:20 fb/ig 456986840 uuid -6304526771205419167
+s106_str_rules youtube 2026-12-07T10:20 456987124 uuid 8859353319917964292
+s110_desal social 2026-12-08T14:20 fb/ig 456987452 uuid -114081876917793310
+s110_desal youtube 2026-12-08T14:20 456987777 uuid -4483600209688116453
