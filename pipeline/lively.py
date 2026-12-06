@@ -29,7 +29,7 @@ def _keys(text):
     return out
 
 
-def reveal_times(items, narr_text, nd, pad0, t0, alloc, first=0.7):
+def reveal_times(items, narr_text, nd, pad0, t0, alloc, first=0.7, fixed=0):
     """When (seconds from the card's own start) each item should appear: the narration moment its keywords are
     spoken (character-proportional estimate, same as the captions), kept in order; even spacing as fallback."""
     words = narr_text.split(); normw = [_norm(w).strip("$%") for w in words]
@@ -46,13 +46,18 @@ def reveal_times(items, narr_text, nd, pad0, t0, alloc, first=0.7):
             if pos is not None: break
         if pos is not None: last = pos
         found.append(None if pos is None else pad0 + nd * cum[pos] / total - t0 - 0.25)
-    n = len(items); lo, hi = first, max(first + 0.5, min(alloc - 1.2, alloc * 0.8))
-    even = [lo + (hi - lo) * i / max(1, n - 1) for i in range(n)] if n > 1 else [lo]
+    # every item must be on screen at least ~1.5 s before the card ends (QC Dec 6: a stat card's lines were
+    # pushed into the last 0.8 s and never readable); leading items in `fixed` show at `first` (a stat's big number)
+    n = len(items); limit = max(first + 0.3, min(alloc - 1.5, alloc * 0.85))
+    for i in range(min(fixed, n)): found[i] = first
+    if n and found[0] is not None: found[0] = min(found[0], first + 1.6)   # never leave a card empty for long
+    even = [first + (limit - first) * i / max(1, n - 1) for i in range(n)] if n > 1 else [first]
     out, prev = [], first - 0.6
     for i, t in enumerate(found):
-        t = even[i] if t is None or t < prev + 0.6 or t > alloc - 0.8 else t
-        t = max(t, prev + 0.6, first); out.append(min(t, alloc - 0.8)); prev = out[-1]
-    return out
+        t = even[i] if t is None or t < prev + 0.6 or t > limit else t
+        out.append(max(t, prev + 0.6, first)); prev = out[-1]
+    if out and out[-1] > limit: out = even   # ordering pushed items past the limit: fall back to even spacing
+    return [min(t, limit) for t in out]
 
 
 def card_layers(L, spec):
@@ -122,7 +127,7 @@ def animated_card(L, spec, alloc, tmp, tag, narr_text, nd, pad0, t0):
     W, H, FPS = L.W, L.H, L.FPS
     bp = os.path.join(tmp, f"lv_{tag}_base.png"); base.save(bp)
     times = reveal_times([t for _, t in layers], narr_text or "", nd, pad0, t0, alloc,
-                         first=0.15 if spec["type"] == "section" else 0.7)
+                         first=0.15 if spec["type"] == "section" else 0.7, fixed=1 if spec["type"] == "stat" else 0)
     args = ["-loop", "1", "-t", f"{alloc + 0.2}", "-i", bp]
     fl = [f"[0:v]fps={FPS},format=rgba[b0]"]; cur = "b0"
     for i, ((im, _), T) in enumerate(zip(layers, times)):

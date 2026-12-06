@@ -443,6 +443,11 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
   (keyword-matched to the narration text, evenly spaced when no match); the card background drifts slowly; a quiet
   synthesized whoosh on each cut and a soft tick on each reveal (no third-party audio). Card text is unchanged, so
   the accuracy gate result is unchanged.
+- Timing rules (fixed after Ep14 QC, Dec 6): a stat card's big number shows at 0.7 s (it doesn't wait for the
+  narrator); the first item of any card shows by ~2.3 s; every item is on screen at least 1.5 s before the card ends
+  (the first Ep14 render pushed the Estrella card's lines into its last 0.8 s, so they were never readable).
+  QC every lively render with a 1-fps contact sheet over each card block and check the last frame of each card shows
+  every item.
 - This is how cards meet the "Always moving" rule above. It is not the rejected explainer-UI look: same card design,
   no mock UI, no karaoke captions.
 - Next step (not built yet): cut away from long card blocks (>12 s) to the episode's own aerials/flyover after the
