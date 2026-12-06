@@ -10,5 +10,3 @@ Risky wording to read aloud once more (status, capacity, time words, superlative
   n15: time-word ['now']
   n16: superlative ['first']
   n17: superlative ['only']
-  h05: forecast ['expected']
-  h06: status-word ['planned']

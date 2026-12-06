@@ -1,6 +1,5 @@
 ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-07  PASS
 
-WARN n07 repeats much of the hook h03 (9 shared phrases, e.g. 'a filing reported by'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n07: status-word ['on hold', 'pending']
+  n17: superlative ['first']
