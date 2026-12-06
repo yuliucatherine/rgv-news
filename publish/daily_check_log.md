@@ -43,3 +43,4 @@
 - st07 Ep13 story scheduled Dec 7 17:10 (455973000).
 - Dec 7 has one TikTok (18:20 s83 full); the 22:20 Short s91 is landlord-framed ("Building or renting near Boca Chica Blvd?"), so it stays off TikTok per rule.
 - Ep13 createScheduledPost timed out 3x (R2 public URL slow; object verified). No post created (checked each time). Retry set for 21:52 CT (trig_01QsLRHHAapH9Lrm6pyy3rrC).
+- Ep13 scheduled on retry (Dec 6, 11:37 CT): 456644519 (FB + YouTube, Dec 7 17:00). No duplicates. Shorts task trig_01XXKKHfDX8EQkxdMR5Q7SfE (Dec 7 17:30).
