@@ -24,3 +24,8 @@ s65_texas_lng_waiting social TikTok removed -> 455898371
 s78_point_isabel_isd social TikTok removed -> 455898749
 s79_coastal_opposition social TikTok removed -> 455898970
 s80_refinery_same_owners social TikTok removed -> 455899613
+# Dec 6 TikTok full-format test (owner approved Dec 5): TikTok split out of the combined social post
+s66_refinery_raising_money social 455915034 2026-12-06T18:20 (FB/IG only now; was 453383690)
+s66_refinery_raising_money tiktok-full 455915302 2026-12-06T18:20 (uuid 4625774589871148873; full layout)
+s67_refinery_permit_clock social 455915546 2026-12-06T22:20 (FB/IG only now; was 453384582)
+s67_refinery_permit_clock tiktok-full 455915767 2026-12-06T22:20 (uuid -3789932192238254509; full layout)

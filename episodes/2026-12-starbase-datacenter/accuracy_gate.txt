@@ -1,8 +1,6 @@
-ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-08  FAIL
+ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-07  PASS
 
-FAIL n03: ''In late August' / 'In September'' last checked 2026-12-04, needs re-check within 3 days of 2026-12-08
-FAIL n06: ''what's planned' / 'proposes to construct' per notice' last checked 2026-12-04, needs re-check within 3 days of 2026-12-08
-WARN n03 repeats much of the hook h01 (5 shared phrases, e.g. 'acres near the port'): cut unless it adds new facts
+WARN n07 repeats much of the hook h03 (9 shared phrases, e.g. 'a filing reported by'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n06: status-word ['planned']
+  n07: status-word ['on hold', 'pending']

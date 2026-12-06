@@ -28,3 +28,9 @@
 - Ep9 s68 (Dec 7 10:20, FB/IG/YT only: rental framing) and s80 (Dec 7 16:20) re-checked (RG LNG first gas Q4 2026, first LNG Q2 2027; no AFR news) and scheduled.
 - Ep10 Shorts: s82/s84 Dec 5, s92/s83/s91 Dec 7 scheduled earlier today (Ep10 Shorts task); 7 queued for Dec 8+.
 - Next: Ep13 (trucking, Dec 7) re-check + schedule on Dec 5.
+
+## Dec 5 (late): TikTok full-format test scheduled
+- TikTok-only full-layout posts: s66 455915302 (Dec 6 18:20), s67 455915767 (Dec 6 22:20), s83 455923624 (Dec 7 18:20). FB/IG keep the regular version.
+- s83 full: hook visual swapped from the labelled flyover (text cut by the 9:16 crop) to the clean USGS aerial; credit line now wraps to two lines and names the aerial source.
+- Covers are the in-video hook frame (the stock cover said "INVESTOR BRIEF"). Gate PASS (gate now takes a config path for --short).
+- Compare 24 h TikTok views vs the earlier letterbox evening posts (948 / 819 / 489) on Dec 8.

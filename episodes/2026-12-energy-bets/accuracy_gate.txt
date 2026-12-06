@@ -1,6 +1,6 @@
-ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-07  PASS
+ACCURACY GATE episodes/2026-12-energy-bets  post date 2026-12-06  PASS
 
 WARN animation used 5 times in this episode: demo/ep9/v_channel_dusk_s.mp4 (max 3; vary the visuals)
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n14s: time-word ['now']
+  n14: time-word ['now']

@@ -9,3 +9,6 @@ s83_own_power youtube 454873948 2026-12-07T18:20
 s91_boca_chica_timeline social(fb/ig) 454874348 2026-12-07T22:20
 s91_boca_chica_timeline youtube 454874738 2026-12-07T22:20
 s92_done_undecided social TikTok removed -> 455899261
+# Dec 7 TikTok full-format test (owner approved Dec 5): TikTok split out of the combined social post
+s83_own_power social 455915960 2026-12-07T18:20 (FB/IG only now; was 454873612)
+s83_own_power tiktok-full 455923624 2026-12-07T18:20 (uuid -6236624273490753016; full layout)

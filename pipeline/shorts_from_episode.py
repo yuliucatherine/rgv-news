@@ -146,8 +146,15 @@ def compose_full(cfg, tl, blocks, sub, caps, total, tmp, out, base):
         dts.append(dt(tmp, c, "(w-tw)/2", FCAP_Y - size // 2, size, "Black", "0xFFFFFF", a, b, border=7, fade=0.05,
                       box="0x091020@0.6"))
     if cfg.get("credit"):
-        cs = fit_size(cfg["credit"], "Medium", 24, SAFE_R - SAFE_L)
-        dts.append(dt(tmp, cfg["credit"], "(w-tw)/2", FCAP_Y + 76, cs, "Medium", "0xE2E8F0", 0, total, border=3))
+        cred = cfg["credit"]; lines = [cred]
+        if fit_size(cred, "Medium", 24, SAFE_R - SAFE_L) < 22:   # too long for one readable line: split at the separator nearest the middle
+            cuts = [i for i in range(len(cred)) if cred.startswith((" · ", "; "), i)]
+            if cuts:
+                i = min(cuts, key=lambda k: abs(k - len(cred) / 2)); sep = 3 if cred.startswith(" · ", i) else 2
+                lines = [cred[:i] + (";" if sep == 2 else ""), cred[i + sep:]]
+        cs = min(fit_size(l, "Medium", 24, SAFE_R - SAFE_L) for l in lines)
+        for k, l in enumerate(lines):
+            dts.append(dt(tmp, l, "(w-tw)/2", FCAP_Y + 76 + k * (cs + 10), cs, "Medium", "0xE2E8F0", 0, total, border=3))
     end = cfg.get("end_text", "Watch the full video on YouTube")
     es = fit_size(end, "Black", 52, SAFE_R - SAFE_L - 40)
     dts.append(dt(tmp, end, "(w-tw)/2", FCAP_Y - es // 2, es, "Black", "0xFFFFFF", total - 2.4, total, box="0x091020@0.85", fade=0.3))

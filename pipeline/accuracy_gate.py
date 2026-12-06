@@ -109,7 +109,7 @@ def main():
         return out
     _one = sys.argv[sys.argv.index("--short") + 1] if "--short" in sys.argv else None
     if _one:   # --short: only what this Short actually shows (its own blocks + the episode blocks it reuses)
-        _sc = json.load(open(os.path.join(ep, "shorts", _one + ".json")))
+        _sc = json.load(open(_one if _one.endswith(".json") else os.path.join(ep, "shorts", _one + ".json")))   # a path works too (e.g. shorts_full/...)
         mine = _vids(_sc.get("blocks", []), tl.get("blocks", []))
         _kin_keep = {b for b in _sc.get("blocks", []) if isinstance(b, int)}
     else:
@@ -148,7 +148,9 @@ def main():
 
     only_short = sys.argv[sys.argv.index("--short") + 1] if "--short" in sys.argv else None
     if only_short:   # check just one Short: its own blocks plus the episode blocks it reuses
-        sc = json.load(open(os.path.join(ep, "shorts", only_short + ".json")))
+        short_dir = os.path.dirname(only_short) if only_short.endswith(".json") else os.path.join(ep, "shorts")
+        only_short = os.path.basename(only_short)[:-5] if only_short.endswith(".json") else only_short
+        sc = json.load(open(os.path.join(short_dir, only_short + ".json")))
         ids = []
         for b in sc["blocks"]:
             nid = b.get("narr") if isinstance(b, dict) else tl["blocks"][b].get("narr")
@@ -159,7 +161,7 @@ def main():
         short_files = [only_short + ".json"]
     else:
         ids = [b["narr"] for b in tl["blocks"] if b.get("narr")]
-        short_files = None
+        short_files = None; short_dir = os.path.join(ep, "shorts")
     if shorts and not only_short: ids += sorted(k for k in narr if k.startswith("h"))
     for nid in ids:
         text = narr.get(nid, "")
@@ -211,10 +213,10 @@ def main():
                     if re.search(vpat, t, re.I):
                         fails.append(f"block {k} {nid}: talks about '{wpat}' over a visual showing '{re.search(vpat, t, re.I).group(0)}'")
 
-    if shorts and os.path.isdir(os.path.join(ep, "shorts")):
-        for f in sorted(os.listdir(os.path.join(ep, "shorts"))):
+    if shorts and os.path.isdir(short_dir):
+        for f in sorted(os.listdir(short_dir)):
             if not f.endswith(".json") or (short_files and f not in short_files): continue
-            sc = json.load(open(os.path.join(ep, "shorts", f)))
+            sc = json.load(open(os.path.join(short_dir, f)))
             for b in sc.get("blocks", []):
                 if not isinstance(b, dict) or not b.get("narr"): continue
                 text = narr.get(b["narr"], b.get("text", "")) + " " + " ".join(sc.get("hook", []))
