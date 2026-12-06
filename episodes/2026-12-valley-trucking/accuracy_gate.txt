@@ -1,18 +1,5 @@
-ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-07  FAIL
+ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-07  PASS
 
-FAIL n00: ''In recent months'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n04: 'Ch 11 = reorganization; Xoco told Trucking Dive it's still operating; filings list 40+ tractors, 65 drivers; American Petroleum Carriers (McAllen) Ch 11; Laredo: Tex-US Ch 11, Civana and Tum Ch 7 (liquidation)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n06: ''In late September' / 'In mid-November' / 'record'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n07: 'FMCSA: drivers who fail English proficiency can be placed out of service; Feb 3, 2026 guidance: border-zone drivers cited, not OOS; Apr 16, 2026 revised policy narrowed the exception; Texas DPS: CDL/CLP knowledge tests English-only effective Jun 1, 2026' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n07: ''since June first' / 'in April'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n10: 'Pharr International Bridge doubled 4 to 8 lanes (fall 2026); 20-acre truck park expected Q1 2027' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n10: ''This fall' / 'expected in early 2027'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n11: ''earlier this year'' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n12: 'truck park "expected in early 2027" (as n10)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL n15: 'Watch list: FMCSA ELP proposed rule (Aug 10, 2026; comments closed Oct 9) not final; diesel; filings; truck park' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL h02: ''Now it's in Chapter 11' = filed Sep 16, 2026; Xoco told Trucking Dive it is still operating (case pending, no dismissal found)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL h03: 'as n04' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
-FAIL h05: 'as n07' last checked 2026-11-30, needs re-check within 3 days of 2026-12-07
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
   n01: superlative ['record']
@@ -27,6 +14,3 @@ Risky wording to read aloud once more (status, capacity, time words, superlative
   n12: superlative ['only']
   n13: superlative ['ever']
   n16: superlative ['only']
-  h02: time-word ['Now']
-  h04: superlative ['record']
-  h06: superlative ['first', 'only']

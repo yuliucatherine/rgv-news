@@ -11,7 +11,7 @@ USGS = "Imagery: USGS The National Map"
 FIL = "Sources: RGV Business Journal (Nov 23, 2026); Trucking Dive (Sep 2026); FreightWaves (Sep 2026)"
 XOCO = "Source: Trucking Dive (Sep 2026), Chapter 11 petition"
 BK = "Source: RGV Business Journal (Mar 7, 2026)"
-DSL = "Sources: Fox 4; Texas Tribune; KERA (Sep 2026); EIA (Nov 10, 2026)"
+DSL = "Sources: Fox 4; Texas Tribune; KERA (Sep 2026); EIA (Nov 30, 2026)"
 ELP = "Sources: Truck News (Feb 2026); Overdrive (2026); Texas DPS / Texas Tribune (Jun 1, 2026)"
 CAB = "Sources: Transport Topics; Overdrive; FreightWaves (2026); RGV Business Journal (Jun 12, 2026)"
 GROW = "Sources: RGV Business Journal (Oct 8 and Jun 12, 2026); Rio Grande Guardian; RGV Business Journal (Feb 26, 2026)"
@@ -68,7 +68,7 @@ B = [
     section("PART 2", "FUEL AND DRIVERS", "Part 2: Fuel and drivers"),
     N("n06", [stat("Texas diesel, September 2026", "RECORD ~$6", ["Sep 28: statewide disaster proclamation",
                                                                  "dyed diesel allowed on roads for 30 days",
-                                                                 "national average ~$6.13 on Nov 10 (EIA)"], accent="orange")], credit=DSL),
+                                                                 "national average ~$5.47 on Nov 30 (EIA)"], accent="orange")], credit=DSL),
     N("n07", [lst("DRIVER RULES", ["English proficiency: drivers can be placed out of service",
                                    "Border-zone exception narrowed in April 2026",
                                    "Texas CDL knowledge tests English-only since Jun 1"], accent="teal", w=0.6),

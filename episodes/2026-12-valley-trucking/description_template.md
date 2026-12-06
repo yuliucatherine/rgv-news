@@ -10,7 +10,7 @@ SOURCES
 - Trucking Dive (Sep 2026): Texas carrier files for Chapter 11 bankruptcy (Xoco Transport petition: assets, liabilities, revenue, fleet)
 - FreightWaves (Sep 2026): 16 trucking companies hit bankruptcy court in less than a month
 - RGV Business Journal (Mar 7, 2026): Valley business bankruptcies doubled in 2025 (62 to 127)
-- Fox 4 (Sep 2026); Texas Tribune (Sep 28, 2026); KERA (Sep 29, 2026): Texas diesel record and statewide disaster proclamation; EIA weekly diesel price (Nov 10, 2026)
+- Fox 4 (Sep 2026); Texas Tribune (Sep 28, 2026); KERA (Sep 29, 2026): Texas diesel record and statewide disaster proclamation; EIA weekly diesel price (week of Nov 30, 2026)
 - Truck News (Feb 2026); Overdrive (2026): FMCSA English proficiency enforcement and border-zone guidance; Texas DPS and KBTX (Jun 1, 2026): English-only CDL knowledge tests
 - Transport Topics; Overdrive; FreightWaves (2026): B-1 visa revocations for cabotage
 - RGV Business Journal (May 26 and Jun 12, 2026): Uber Freight in the Valley; (Oct 8, 2026): Pharr bridge doubles capacity; (Feb 26, 2026): Valley truck corridors
