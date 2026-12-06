@@ -1,12 +1,7 @@
-ACCURACY GATE episodes/2026-12-spi-coast  post date 2026-12-06  PASS
+ACCURACY GATE episodes/2026-12-spi-coast  post date 2026-12-08  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n07: status-word ['denied']
-  n07: capacity ['up to']
-  n08: forecast ['expected']
+  h06: status-word ['planned']
   n09: time-word ['this summer']
-  n11: superlative ['first']
   n15: time-word ['now']
-  n16: superlative ['first']
-  n17: superlative ['only']
