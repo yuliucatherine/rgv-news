@@ -436,3 +436,17 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 - Within an episode, use one animation at most 3 times (different segments).
 - The accuracy gate enforces it: FAIL "animation reused from another episode", WARN "animation used N times in this episode".
 - Ep8 (posting Dec 1) was fixed on Nov 30: the reused Pharr bridge orbit and Donna dusk flyovers were replaced with aerial photos.
+
+## Lively mode: animated cards + light sound design (owner asked Dec 6, 2026: "make the videos a little more entertaining")
+- Every new long-form timeline sets `"lively": true` (first used on Ep14, Madeira). `pipeline/lively.py`:
+  card titles appear first, then each list item / stat line / timeline point slides up as the narrator reaches it
+  (keyword-matched to the narration text, evenly spaced when no match); the card background drifts slowly; a quiet
+  synthesized whoosh on each cut and a soft tick on each reveal (no third-party audio). Card text is unchanged, so
+  the accuracy gate result is unchanged.
+- This is how cards meet the "Always moving" rule above. It is not the rejected explainer-UI look: same card design,
+  no mock UI, no karaoke captions.
+- Next step (not built yet): cut away from long card blocks (>12 s) to the episode's own aerials/flyover after the
+  last reveal, so no single card holds the screen past ~10 s. It has to go into the timeline (make_timeline.py) so
+  the gate's picture-vs-words check sees it.
+- Samples: demo/lively_test/ep14_before_sample.mp4 vs ep14_lively_sample.mp4. The static Ep14 render is kept at
+  demo/ep14/episode14_static_v1.mp4.

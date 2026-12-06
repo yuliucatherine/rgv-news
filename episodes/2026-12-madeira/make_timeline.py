@@ -106,7 +106,7 @@ for b in B:
     if b.get("narr"):
         b.setdefault("credit_y", 1000)
 
-tl = {"fps": 60, "trim_narration": True, "out": "demo/ep14/episode14.mp4", "audio_dir": "episodes/2026-12-madeira/audio",
+tl = {"fps": 60, "trim_narration": True, "lively": True, "out": "demo/ep14/episode14.mp4", "audio_dir": "episodes/2026-12-madeira/audio",
       "narration_json": "episodes/2026-12-madeira/narration.json",
       "music": {"level_lufs": -27, "segments": [
           {"track": "assets/music/Dreamer.mp3", "chapter": 0, "offset": 40},

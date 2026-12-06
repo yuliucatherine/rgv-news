@@ -204,12 +204,23 @@ def render_block(k, b, cfg, tmp):
     nd = probe_dur(narr) if narr else 0.0
     D = b.get("dur", nd + pad0 + pad1)
     vis = b["visuals"]
-    # cards are generated images
-    for j, v in enumerate(vis):
-        if "card" in v:
-            p = os.path.join(tmp, f"card_{k:03d}_{j}.png"); make_card(v["card"], p)
-            v.setdefault("zoom", [1.0, 1.035]); v["image"] = p
     wts = [v.get("weight", 1.0) for v in vis]; allocs = [D * w / sum(wts) for w in wts]
+    reveals = []   # lively mode: block times at which card items appear (for the tick sound)
+    t_off = 0.0
+    for j, (v, al) in enumerate(zip(vis, allocs)):
+        if "card" in v:
+            anim = None
+            if cfg.get("lively"):   # animated card: items slide in as the narrator reaches them
+                sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lively
+                anim = lively.animated_card(sys.modules[__name__], v["card"], al, tmp, f"{k:03d}_{j}",
+                                            b.get("text", ""), nd, pad0, t_off)
+            if anim:
+                v.pop("image", None); v["video"], v["ss"], v["len"] = anim[0], 0.0, al
+                reveals += [t_off + t for t in anim[1]]
+            else:
+                p = os.path.join(tmp, f"card_{k:03d}_{j}.png"); make_card(v["card"], p)
+                v.setdefault("zoom", [1.0, 1.035]); v["image"] = p
+        t_off += al
     args, fls = [], []
     for i, (v, al) in enumerate(zip(vis, allocs)):
         a, f = visual_filter(i, v, al, i); args += a; fls.append(f)
@@ -276,6 +287,11 @@ def render_block(k, b, cfg, tmp):
         args += ["-ss", f"{nat.get('ss', 0)}", "-t", f"{D + 0.2}", "-i", nat["src"]]; ib = idx; idx += 1
         aparts.append(f"[{ib}:a]aresample=48000,aformat=channel_layouts=stereo,volume={nat.get('gain', -14)}dB,"
                       f"afade=t=in:d=0.3,afade=t=out:st={max(0, D - 0.5)}:d=0.5[nat]")
+    if cfg.get("lively") and (k > 0 or reveals):   # quiet whoosh on the cut + a light tick per card reveal
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lively
+        sp = lively.sfx_track(os.path.join(tmp, f"sfx_{k:03d}.wav"), D, whoosh_at=0.0 if k > 0 else None, ticks=reveals)
+        args += ["-i", sp]; isx = idx; idx += 1
+        aparts.append(f"[{isx}:a]aresample=48000,aformat=channel_layouts=stereo[sfx]")
     if not aparts:
         args += ["-f", "lavfi", "-t", f"{D}", "-i", "anullsrc=r=48000:cl=stereo"]; ib = idx; idx += 1
         aparts.append(f"[{ib}:a]anull[nat]")
