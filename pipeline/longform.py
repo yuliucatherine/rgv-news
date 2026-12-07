@@ -285,7 +285,15 @@ def render_block(k, b, cfg, tmp):
             dts.append(drawtext(tmp, c, "(w-tw)/2", H - 150, 44, "SemiBold", "0xFFFFFF", t, t + dd, fade=0.08, box="0x091020@0.55"))
             t += dd
     if b.get("credit") and not tagged:
-        dts.append(drawtext(tmp, b["credit"], f"w-tw-40", b.get("credit_y", H - 46), 24, "Medium", "0xCBD5E1", 0.0, D, fade=0.3, alpha_max=0.9))
+        wins, t0 = [], 0.0   # mixed block: corner credit only while the untagged visuals (photos, flyovers) are on screen
+        for v, al in zip(vis, allocs):
+            if not ("card" in v and v["card"].get("source")):
+                if wins and abs(wins[-1][1] - t0) < 1e-6: wins[-1][1] = t0 + al
+                else: wins.append([t0, t0 + al])
+            t0 += al
+        if not any("card" in v and v["card"].get("source") for v in vis): wins = [[0.0, D]]
+        for a_, b_ in wins:
+            dts.append(drawtext(tmp, b["credit"], f"w-tw-40", b.get("credit_y", H - 46), 24, "Medium", "0xCBD5E1", a_, b_, fade=0.3, alpha_max=0.9))
     t0 = 0.0
     for v, al in zip(vis, allocs):   # per-visual credit (e.g. a photo's author and license), shown only while it is on screen
         if v.get("credit"):
