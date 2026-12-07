@@ -61,3 +61,7 @@
 ## Dec 7 ~09:50 CT: trust changes (owner approved items 1 and 2)
 - Opening line on descriptions and captions: pipeline/trust_line.py. Added to the Ep13 (now 457923238) and Ep14 (now 457924843) descriptions, Ep15 template, all make_ep*_shorts.py builders; headline_check --payload fails new captions without it. Shorts already scheduled for Dec 7-8 keep their old captions.
 - SOURCE tags on data cards (timeline "source_tags": true). Ep15 re-rendered lively + tags, QC'd, R2 replaced (ETag matches). Chapters unchanged.
+
+## Dec 7 17:30 CT: Episode 13 Shorts (scheduled task)
+- Ep13 published 17:00 (YouTube T4BmnpCDELA, Facebook). Re-check for Dec 9 posts: Xoco and APC cases still open, no new Valley filings (Peace Equipment is a 2023 case), FMCSA ELP still proposed; no post-Nov 30 EIA diesel figure found, so s120 held.
+- Scheduled (variety OK, gate PASS, headline PASS, AI flags + trust line on): s117 Dec 7 22:20 (FB/IG/TikTok + YT), s122 Dec 8 16:20 (FB/IG + YT, no TikTok in daytime), s119 Dec 9 18:20 (FB/IG/TikTok + YT). Ids in publish/ep13_shorts_scheduled.txt. Rest queued in pending_shorts.txt.

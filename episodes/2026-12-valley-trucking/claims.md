@@ -2,6 +2,7 @@
 Researched Nov 30 (see research.md). Neutral: filings, prices and rules as reported; company statements attributed. Dropped: "13,800 Valley carriers"
 (no official source), national out-of-service totals (sources conflict), Texas diesel exact price (AAA figures conflict: $5.86 / $5.97 / $6.43).
 Re-check Dec 5, 2026 (for Dec 7 post): no new Valley trucking filings found (latest RGVBJ Nov 23); Xoco case 7:26-bk-70297 (S.D. Tex., Subchapter V) active, claims deadline Nov 25, no dismissal/conversion found; FMCSA ELP rule still proposed (docket FMCSA-2026-0826, no final rule found); Texas DPS English-only CDL knowledge tests in effect, no injunction reported; Pharr second span open (RGVBJ Oct 8, 2026), truck park construction to finish Dec 2026, operational Q1 2027 (Rio Grande Guardian, Bazan); DIESEL CHANGED: EIA national avg $5.474 week of Nov 30 (5th weekly drop, >$1 below Sep 22 peak $6.529) -> n06 last sentence rewritten and re-recorded (was 'mid-November ... still about $6.13'); card + s120 caption updated.
+Re-check Dec 7, 2026 (for Dec 9 Shorts): Xoco Transport case 7:26-bk-70297 still open, company told Trucking Dive it is operating, latest docket entries mid-Nov (no dismissal/conversion found); American Petroleum Carriers case 26-70331 (filed Oct 2, 2026, claims deadline Dec 11) still open; no new Valley trucking filings found (Peace Equipment, Edcouch, is a 2023 case, 7:23-bk-70098, not a recent filing); FMCSA ELP rule still a proposal (FMCSA-2026-0826, comments closed Oct 10, no final rule found); no EIA weekly diesel figure after Nov 30 found yet, so s120 (diesel) is held for the daily check.
 
 | id | claim | status | source (with date) | checked |
 |---|---|---|---|---|
@@ -10,7 +11,7 @@ Re-check Dec 5, 2026 (for Dec 7 post): no new Valley trucking filings found (lat
 | n01 | RGVBJ cites: record diesel, immigration policy changes affecting workforce, sluggish economy lowering revenue 2024-25, heavy truck-fleet debt | fact | RGV Business Journal, Nov 23, 2026 | 2026-11-30 |
 | n02 | (framing) | none | - | - |
 | n03 | Xoco Transport (Hidalgo) voluntary Ch 11, Sep 16, 2026, S.D. Tex.; $2.2M assets, $3.3M liabilities; revenue ~$15.4M (2024) to $11.3M (2025) | fact | Trucking Dive, "Texas carrier files for Chapter 11 bankruptcy" (Sep 2026) | 2026-11-30 |
-| n04 | Ch 11 = reorganization; Xoco told Trucking Dive it's still operating; filings list 40+ tractors, 65 drivers; American Petroleum Carriers (McAllen) Ch 11; Laredo: Tex-US Ch 11, Civana and Tum Ch 7 (liquidation) | status-word | Trucking Dive (Sep 2026); RGV Business Journal, Nov 23, 2026 | 2026-12-05 |
+| n04 | Ch 11 = reorganization; Xoco told Trucking Dive it's still operating; filings list 40+ tractors, 65 drivers; American Petroleum Carriers (McAllen) Ch 11; Laredo: Tex-US Ch 11, Civana and Tum Ch 7 (liquidation) | status-word | Trucking Dive (Sep 2026); RGV Business Journal, Nov 23, 2026 | 2026-12-07 |
 | n05 | Valley business bankruptcies 62 to 127 in 2025 ('more than doubled') | fact | RGV Business Journal, Mar 7, 2026 | 2026-11-30 |
 | n06 | Texas diesel record near $6/gal in Sept 2026 (Fox 4: record $5.97; Tribune/AAA $5.86 on Sep 28); Abbott statewide disaster proclamation Sep 28: dyed diesel on roads 30 days; fuel tax not waived; national avg $5.474 for the week of Nov 30 (EIA; 5th straight weekly drop, >$1 below the Sep 22 peak of $6.529) | fact | Fox 4 (Sep 2026); Texas Tribune, Sep 28, 2026; KERA / TPR (Sep 29, 2026); EIA weekly via Blue Book Services / Logistics Management (Dec 1, 2026) | 2026-12-05 |
 | n06 | 'In late September' / 'By the end of November' / 'record' (Texas record, Sep 2026) | time-word | as above | 2026-12-05 |
@@ -31,7 +32,7 @@ Re-check Dec 5, 2026 (for Dec 7 post): no new Valley trucking filings found (lat
 | h01 | as n00 | fact | as n00 | 2026-11-30 |
 | h02 | as n03 | fact | as n03 | 2026-12-05 |
 | h02 | 'Now it's in Chapter 11' = filed Sep 16, 2026; Xoco told Trucking Dive it is still operating (case pending, no dismissal found) | time-word | Trucking Dive (Sep 2026) | 2026-12-05 |
-| h03 | as n04 | status-word | as n04 | 2026-12-05 |
+| h03 | as n04 | status-word | as n04 | 2026-12-07 |
 | h04 | as n06 | fact | as n06 | 2026-11-30 |
 | h05 | as n07 | status-word | as n07 | 2026-12-05 |
 | h06 | Texas CDL knowledge tests English-only since Jun 1, 2026 | fact | as n07 | 2026-12-05 |

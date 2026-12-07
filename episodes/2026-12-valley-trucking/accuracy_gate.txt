@@ -1,16 +1,5 @@
-ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-07  PASS
+ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-09  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n01: superlative ['record']
-  n06: superlative ['record']
-  n07: time-word ['now']
-  n07: superlative ['first', 'only']
-  n08: capacity ['capacity']
-  n10: forecast ['expected']
-  n10: time-word ['This fall']
-  n11: time-word ['this year']
-  n12: forecast ['expected']
-  n12: superlative ['only']
   n13: superlative ['ever']
-  n16: superlative ['only']

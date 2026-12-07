@@ -48,3 +48,10 @@ s113_twia | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check TDI decision 
 s105_spi_191m, s107_hot_17, s111_convention, s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |
 
 NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starbase one), set youtubeData.isAiGeneratedContent TRUE in the same update (owner decision Dec 6: YouTube AI label on for everything).
+
+# Ep13 (Valley trucking, live Dec 7: https://www.youtube.com/watch?v=T4BmnpCDELA). Scheduled: s117 (Dec 7 22:20), s122 (Dec 8 16:20), s119 (Dec 9 18:20).
+# Remaining, in priority order (re-run accuracy_gate for the post date; claims re-checked Dec 7 for n04/h03 only):
+#   s120_diesel_record  HELD: confirm the newest EIA weekly diesel average first (no figure after Nov 30 found on Dec 7); update caption if it moved a lot
+#   s124_bankruptcies_doubled, s118_revenue_drop, s121_english_rule (FMCSA rule still proposed as of Dec 7), s123_visas_cabotage,
+#   s125_fewer_trucks, s128_squeezed_growing (mentions Pharr truck park timing: re-check), s126_yard_lease and s127_lending_check (never TikTok)
+#   Build with: python3 publish/make_ep13_shorts.py https://www.youtube.com/watch?v=T4BmnpCDELA <slots.json> 2026-11-30
