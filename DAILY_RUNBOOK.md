@@ -75,9 +75,10 @@ Posts per episode:
 
 - Long video publishes at the best evening slot (Metricool `getBestTimeToPostByNetwork`,
   default 6:00 PM Central); the Short publishes the next morning (default 8:00 AM).
-- Narration is synthetic but the content isn't a realistic depiction of real people or
-  events, so `isAiGeneratedContent` stays false; the description notes the narration is
-  computer-generated.
+- AI disclosure (owner decision Dec 6, 2026): `isAiGeneratedContent` is TRUE on every YouTube
+  video and Short (the narration is an AI voice), matching Instagram `isAiGenerated` and TikTok
+  `isAigc`, which were already true. The description also says the narration is AI-generated.
+  Facebook has no flag in Metricool; the description line covers it.
 - **Review window:** videos are made in the morning and scheduled for the evening; the owner
   gets a summary with the title, the sources, and a link to the post in Metricool so it can be
   edited or deleted before it goes live.

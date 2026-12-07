@@ -46,3 +46,5 @@ s67_refinery_permit_clock | ep9 2026-12-energy-bets | Dec 10+ | drafts at Dec 22
 s108_new_mayor | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check any Patel council actions
 s113_twia | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check TDI decision on 2027 filing
 s105_spi_191m, s107_hot_17, s111_convention, s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |
+
+NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starbase one), set youtubeData.isAiGeneratedContent TRUE in the same update (owner decision Dec 6: YouTube AI label on for everything).

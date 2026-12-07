@@ -55,7 +55,7 @@ for ep, n, when, title, body, src, track, tags, hashtags in S:
             "smartLinkData": {"ids": []}, "text": text}
     yt = dict(base, providers=[{"network": "youtube"}],
               youtubeData={"title": title, "type": "short", "privacy": "public", "tags": tags, "category": "NEWS_POLITICS",
-                           "madeForKids": False, "isAiGeneratedContent": False})
+                           "madeForKids": False, "isAiGeneratedContent": True})
     soc = dict(base, providers=[{"network": "facebook"}, {"network": "instagram"}, {"network": "tiktok"}],
                videoThumbnailUrl=f"{R2}/covers/{DAY}/{n}.jpg",
                facebookData={"type": "REEL", "title": title},

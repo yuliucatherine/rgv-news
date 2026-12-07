@@ -52,3 +52,8 @@
 - Re-checks (all dated 2026-12-06): Ep12 SPI, Ep14 Madeira (Villa Homes still from ~$435K, no new arena proposal, Estrella unchanged), Starbase/data center (Dec 9 7 p.m. hearing still on; fuel-cell permit pending). No accuracy changes needed. Gates PASS for every Dec 7-8 item.
 - Ep14 scheduled: 457083716 (FB + YouTube, Dec 8 17:00; first create timed out on the r2.dev download, no post made, retried once). Story st08 457088316 (Dec 8 17:10). Shorts task trig_018TagDKLoBXnVDLJyhcGQLT (Dec 8 17:30); Dec 8 22:20 and 16:20 left open.
 - Next: Ep15 (Dec 9) re-check and schedule at the next daily check.
+
+## Dec 7 09:05 CT: YouTube AI label turned on (owner decision)
+- isAiGeneratedContent now true in all make_ep*_shorts.py builders and ep13/ep14 payloads; runbook rule rewritten.
+- 10 scheduled YouTube posts updated (new ids in publish/ai_flag_updates_dec6.txt), incl. Ep13 -> 457886738 and Ep14 -> 457889482. s109 (Dec 6 22:20) had already published, so it was left as is. Drafts are flagged for update when they're released.
+- Ep13 and Ep14 Shorts tasks updated with the new ids and an AI LABEL RULE.

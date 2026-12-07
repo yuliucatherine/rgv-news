@@ -1,0 +1,16 @@
+YouTube AI-disclosure flag (isAiGeneratedContent) turned ON for scheduled posts (owner asked Dec 6, 2026).
+Old id -> new id (uuid unchanged)
+456986473 s109 causeway (Dec 6 22:20): 409 already published, left as is
+456987124 -> 457884281 s106 str_rules (Dec 7 10:20) uuid 8859353319917964292
+456966561 -> 457885584 s102 850_ft_ships (Dec 7 12:20) uuid 7361033544386298200
+454873256 -> 457885910 s92_done_undecided (Dec 7 14:20) uuid 3442517437618539014
+454961193 -> 457886268 refinery short (Dec 7 16:20) uuid 5498274400766280481
+456644519 -> 457886738 EPISODE 13 (Dec 7 17:00, FB+YT) uuid -5783679955290077736
+454873948 -> 457887088 s83 starbase turbines (Dec 7 18:20) uuid -6192422753814097950
+455895969 -> 457887386 shipyard jobs (Dec 8 10:20) uuid -1384763167514079412
+457075928 -> 457887632 s91 boca_chica_timeline (Dec 8 12:20) uuid 1041719812826220223
+456987777 -> 457888459 s110 desal (Dec 8 14:20) uuid -4483600209688116453
+457083716 -> 457889482 EPISODE 14 (Dec 8 17:00, FB+YT) uuid 8574345076520141414
+Parked YouTube drafts NOT updated (they don't publish): 456964417 (s67), 456966249 (s68), 456964789 (s79), 446441537 (Dec 31).
+When un-drafting any of them, set youtubeData.isAiGeneratedContent true in the same update.
+Verified with getScheduledPosts Dec 7 09:03 CT: all Dec 7-8 YouTube posts true, no duplicates.
