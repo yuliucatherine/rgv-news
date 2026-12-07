@@ -1,6 +1,8 @@
 {
  "fps": 60,
  "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
  "out": "demo/ep15/episode15.mp4",
  "audio_dir": "episodes/2026-12-mcallen-health/audio",
  "narration_json": "episodes/2026-12-mcallen-health/narration.json",
