@@ -115,6 +115,7 @@ def card_layers(L, spec):
         layers.append((im, spec["by"]))
     else:   # title and anything else: static
         return None
+    L.source_tag(d, spec, acc)   # on the base layer: the source is on screen from the card's first frame
     if spec.get("footer"): d.text((W - 60, H - 50), spec["footer"], font=F("Medium", 26), fill=(148, 163, 184), anchor="rs")
     return base.convert("RGB"), layers
 

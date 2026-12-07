@@ -120,7 +120,7 @@ for b in B:
     if b.get("narr"):
         b.setdefault("credit_y", 1000)
 
-tl = {"fps": 60, "trim_narration": True, "out": "demo/ep15/episode15.mp4", "audio_dir": "episodes/2026-12-mcallen-health/audio",
+tl = {"fps": 60, "trim_narration": True, "lively": True, "source_tags": True, "out": "demo/ep15/episode15.mp4", "audio_dir": "episodes/2026-12-mcallen-health/audio",
       "narration_json": "episodes/2026-12-mcallen-health/narration.json",
       "music": {"level_lufs": -27, "segments": [
           {"track": "assets/music/Inspired.mp3", "chapter": 0, "offset": 20},

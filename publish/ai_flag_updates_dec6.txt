@@ -14,3 +14,5 @@ Old id -> new id (uuid unchanged)
 Parked YouTube drafts NOT updated (they don't publish): 456964417 (s67), 456966249 (s68), 456964789 (s79), 446441537 (Dec 31).
 When un-drafting any of them, set youtubeData.isAiGeneratedContent true in the same update.
 Verified with getScheduledPosts Dec 7 09:03 CT: all Dec 7-8 YouTube posts true, no duplicates.
+457886738 -> 457923238 EPISODE 13: description now opens with the trust line (Dec 7 09:23)
+457889482 -> 457924843 EPISODE 14: description now opens with the trust line (Dec 7 09:24)

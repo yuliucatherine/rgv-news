@@ -17,6 +17,8 @@ not scheduled", "vote due Dec 9"). A question mark does not make a misleading he
 """
 import sys, os, re, json, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trust_line
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from accuracy_gate import load_claims
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -71,7 +73,7 @@ def payload_texts(item):
         if fb: out.append(("Facebook title", fb))
         tt = (p.get("tiktokData") or {}).get("title")
         if tt: out.append(("TikTok title", tt))
-        if p.get("text"): out.append(("caption opener", re.split(r"(?<=[.!?])\s", p["text"].strip(), maxsplit=1)[0]))
+        if p.get("text"): out.append(("caption opener", re.split(r"(?<=[.!?])\s", trust_line.strip(p["text"]), maxsplit=1)[0]))
     seen, uniq = set(), []
     for w, t in out:
         if (w, t) not in seen: seen.add((w, t)); uniq.append((w, t))
@@ -93,6 +95,11 @@ def main():
         for item in payload_items(p):
             name = item.get("name")
             if name: check(name, payload_texts(item), fails, notes)
+            if name and "--all" not in a and str(item.get("date", ""))[:10] >= trust_line.ROLLOUT:   # new payloads only   # owner Dec 7: caption opens with the AI/sources line
+                for part in ("youtube", "social"):
+                    t = ((item.get(part) or {}).get("text") or "").lstrip()
+                    if t and not t.startswith(trust_line.TRUST_SHORT):
+                        fails.append(f"{name} ({part}): caption must open with the trust line (pipeline/trust_line.py)")
     print(f"HEADLINE CHECK {'PASS' if not fails else 'FAIL'} ({len(shorts)} Short configs, {len(payloads)} payload files)")
     for f in fails: print("FAIL", f)
     for n in notes: print("ok  ", n)

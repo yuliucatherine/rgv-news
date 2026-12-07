@@ -472,3 +472,15 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 - Episode topics: check the last 14 days before picking the next topic. Brownsville port/LNG has been covered
   heavily; favor Hidalgo, Starr and Willacy counties and non-port subjects (schools, health, agriculture, small
   business, housing, roads, water) unless there's real news (e.g., Rio Grande LNG's first cargo would be news).
+
+## Trust: AI label plus visible sourcing (owner decision Dec 7, 2026)
+Viewers told the owner the AI label makes them assume the content is unreliable. Two standing rules:
+1. **Opening line.** Every episode description starts (right after the title line, which is stripped for the post text)
+   with `trust_line.TRUST_LONG`; every Short caption starts with `trust_line.TRUST_SHORT` (pipeline/trust_line.py).
+   The make_epN_shorts.py builders add it, and `headline_check.py --payload` FAILS a new Short caption without it.
+   Episode description templates carry it under `{title}` (see episodes/2026-12-mcallen-health/description_template.md).
+   Keep the wording accurate: our numbers come from public records AND news reports.
+2. **On-screen source tags.** Every new long-form timeline sets `"source_tags": true` (alongside `"lively": true`).
+   The block's `credit` ("Source: ...") then shows as a SOURCE pill at the top of each stat/list/timeline card, on
+   screen from the card's first frame, instead of the small corner line. Blocks that mix a card with photos keep the
+   corner line. Shorts keep their own source line under the captions (unchanged). First used on Ep15.

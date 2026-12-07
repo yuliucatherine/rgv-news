@@ -2,6 +2,8 @@
 Usage: python3 publish/make_ep11_shorts.py <ep11_youtube_url> <slots.json>   (slots: {"s93_...": "2026-12-05T18:20:00", ...})
 Media on R2 under shorts/2026-11-30 and covers/2026-11-30."""
 import json, sys
+import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
+import trust_line
 LINK = sys.argv[1]; SLOTS = json.load(open(sys.argv[2]))
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = "2026-11-30"
 TAIL = "Narration is AI-generated. Not financial advice."
@@ -62,7 +64,7 @@ for n, title, body, src, track, tags, hashtags in S:
     if n not in SLOTS: continue
     when = SLOTS[n]
     assert len(title) <= 100, title
-    text = f"{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS} {MUS.format(track)} {TAIL}\n\n{hashtags}"
+    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS} {MUS.format(track)} {TAIL}\n\n{hashtags}"
     base = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
             "media": [f"{R2}/shorts/{DAY}/{n}.mp4"], "mediaAltText": [],
             "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,

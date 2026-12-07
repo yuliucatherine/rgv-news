@@ -3,3 +3,4 @@ Episode 14 (Madeira) scheduled Dec 6, 2026 (daily check)
 (first create timed out downloading from r2.dev; no post was made; retried once)
 Story 2026-12-08 17:10 CT facebook+instagram id 457088316 uuid 7547143085187351491
 AI flag ON (Dec 7 09:02 CT): episode id is now 457889482 (uuid unchanged)
+Trust line added to description (Dec 7 09:24): episode id is now 457924843 (uuid unchanged)

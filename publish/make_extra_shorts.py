@@ -1,6 +1,8 @@
 """Writes Metricool payloads for the extra Shorts (s69-s80, 12:20 and 16:20 slots). Captions come from each episode's
 claims.md. Usage: python3 publish/make_extra_shorts.py <ep7_youtube_url> <ep8_youtube_url> <ep9_youtube_url> [--only ep7,ep8]"""
 import json, sys
+import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
+import trust_line
 LINKS = {"ep7": sys.argv[1], "ep8": sys.argv[2], "ep9": sys.argv[3] if len(sys.argv) > 3 and not sys.argv[3].startswith("--") else ""}
 ONLY = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else ["ep7", "ep8", "ep9"]
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = "2026-11-29"
@@ -48,7 +50,7 @@ S = [s for s in S if s[0] in ONLY]
 out = []
 for ep, n, when, title, body, src, track, tags, hashtags in S:
     assert len(title) <= 100, title
-    text = f"{body}\n\nWatch the full breakdown on YouTube: {LINKS[ep]}\n\n{src} {MUS.format(track)} {TAIL}\n\n{hashtags}"
+    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINKS[ep]}\n\n{src} {MUS.format(track)} {TAIL}\n\n{hashtags}"
     base = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
             "media": [f"{R2}/shorts/{DAY}/{n}.mp4"], "mediaAltText": [],
             "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,

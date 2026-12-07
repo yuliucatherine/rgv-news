@@ -56,6 +56,20 @@ def wrap(dr, text, fnt, maxw):
     return out
 
 
+def source_tag(d, spec, acc):
+    """Prominent source line at the top of a data card (timeline flag "source_tags", owner Dec 7, 2026: viewers
+    who see the AI label should see right away where every number comes from). Pill + text, shrunk to fit."""
+    src = spec.get("source")
+    if not src or spec["type"] not in ("stat", "list", "timeline"): return
+    m, y = 160, 92
+    fp = F("Black", 26); pw = d.textlength("SOURCE", font=fp) + 36
+    d.rounded_rectangle([m, y, m + pw, y + 44], 22, fill=acc)
+    d.text((m + 18, y + 8), "SOURCE", font=fp, fill=NAVY)
+    sz = 32
+    while sz > 20 and d.textlength(src, font=F("Medium", sz)) > W - 2 * m - pw - 24: sz -= 1
+    d.text((m + pw + 20, y + 22), src, font=F("Medium", sz), fill=(226, 232, 240), anchor="lm")
+
+
 def make_card(spec, path):
     kind = spec["type"]; acc = {"orange": ORANGE, "teal": TEAL, "blue": BLUE}.get(spec.get("accent", "orange"), ORANGE)
     im = card_bg(acc); d = ImageDraw.Draw(im, "RGBA"); m = 160
@@ -102,6 +116,7 @@ def make_card(spec, path):
             d.ellipse([x - 26, yl - 26, x + 26, yl + 26], fill=col)
             d.text((x, yl - 80), big, font=F("Black", 64), fill=col, anchor="ms")
             d.text((x, yl + 90), small, font=F("SemiBold", 40), fill=SUB, anchor="ma")
+    source_tag(d, spec, acc)
     if spec.get("footer"): d.text((W - 60, H - 50), spec["footer"], font=F("Medium", 26), fill=(148, 163, 184), anchor="rs")
     im.save(path)
 
@@ -207,6 +222,13 @@ def render_block(k, b, cfg, tmp):
     wts = [v.get("weight", 1.0) for v in vis]; allocs = [D * w / sum(wts) for w in wts]
     reveals = []   # lively mode: block times at which card items appear (for the tick sound)
     t_off = 0.0
+    tagged = False   # source_tags: the block's source credit moves onto its data cards (top tag instead of corner line)
+    if cfg.get("source_tags") and b.get("credit"):
+        src = re.sub(r"^Sources?:\s*", "", b["credit"])
+        for v in vis:
+            if "card" in v and v["card"]["type"] in ("stat", "list", "timeline"):
+                v["card"] = dict(v["card"]); v["card"].setdefault("source", src)
+        tagged = all("card" in v and v["card"].get("source") for v in vis)
     for j, (v, al) in enumerate(zip(vis, allocs)):
         if "card" in v:
             anim = None
@@ -262,7 +284,7 @@ def render_block(k, b, cfg, tmp):
             dd = nd * (len(c) + 3) / tot
             dts.append(drawtext(tmp, c, "(w-tw)/2", H - 150, 44, "SemiBold", "0xFFFFFF", t, t + dd, fade=0.08, box="0x091020@0.55"))
             t += dd
-    if b.get("credit"):
+    if b.get("credit") and not tagged:
         dts.append(drawtext(tmp, b["credit"], f"w-tw-40", b.get("credit_y", H - 46), 24, "Medium", "0xCBD5E1", 0.0, D, fade=0.3, alpha_max=0.9))
     t0 = 0.0
     for v, al in zip(vis, allocs):   # per-visual credit (e.g. a photo's author and license), shown only while it is on screen
