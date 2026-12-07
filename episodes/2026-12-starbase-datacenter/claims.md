@@ -3,6 +3,8 @@ Researched Nov 30. Re-checked Dec 4 (Ep10 Shorts task): Dec 9 7 p.m. Starbase he
 report what was decided, built, spent or voted; company figures are attributed. Unverified items left out:
 "built in 83 days", "$250M of Megapacks" (DCD calls it an unconfirmed estimate), environmental complaint details.
 
+Re-checked Dec 6, 2026 (searches, for s91 on Dec 8): Starbase City Commission public hearing on the SpaceX tax abatement still set for Wed Dec 9, 7 p.m. (KRGV; city notice); TCEQ fuel-cell air permit (filed Nov 13, ~4.3 GW Bloom) still pending, no decision reported (Power Magazine; TechCrunch Dec 1). No changes needed.
+
 | id | claim | status | source (with date) | checked |
 |---|---|---|---|---|
 | n00 | $24B computing complex + gas plant on ~444 acres between Boca Chica Blvd and the Port of Brownsville, inside Starbase city limits; not at the launch site | fact | Texas Tribune, Nov 10, 2026; MyRGV, Nov 11, 2026; Starbase public notice via Yahoo/MyRGV | 2026-12-04 |
@@ -33,7 +35,7 @@ report what was decided, built, spent or voted; company figures are attributed. 
 | n14 | (advice) peak ~5,500 per application; no construction schedule published | opinion | as n09 | - |
 | n15 | (advice) each taxing unit decides its own Ch. 312 abatement; a city abatement covers city taxes, not county taxes | fact | Texas Tax Code Ch. 312 (each taxing unit's own agreement) | 2026-12-04 |
 | n16 | (advice) done vs pending, as n03-n13 and n07b (fuel-cell permit pending) | status-word | as n03-n13 | 2026-12-04 |
-| n17 | Watch list: Dec 9 hearing; TCEQ decision on the fuel-cell permit; state action after the new governor takes office; operations start | forecast | as n11, n13, n08 | 2026-12-04 |
+| n17 | Watch list: Dec 9 hearing; TCEQ decision on the fuel-cell permit; state action after the new governor takes office; operations start | forecast | as n11, n13, n08 | 2026-12-06 |
 | n18 | (closing) 'after the December ninth hearing' | time-word | as n11 | 2026-12-04 |
 | h01 | $24B, ~444 acres near the Port of Brownsville, not the launch site | fact | as n00 | 2026-12-04 |
 | h02 | Starbase public hearing Dec 9 on a tax break | time-word | as n11 | 2026-12-04 |
@@ -47,6 +49,6 @@ report what was decided, built, spent or voted; company figures are attributed. 
 | h08 | Permits on hold (Sep 21), resumed; air permit Nov 16 | status-word | as n07 | 2026-12-04 |
 | h09 | ~$13.8B taxable value; each taxing unit decides | fact | as n06, n15 | 2026-12-04 |
 | h10 | Hinojosa pledged pause on new approvals; authority disputed | status-word | as n13 | 2026-12-04 |
-| h11 | (framing) timeline to watch | forecast | as n17 | 2026-12-04 |
+| h11 | (framing) timeline to watch | forecast | as n17 | 2026-12-06 |
 | h12 | done vs undecided | status-word | as n16 | 2026-12-04 |
 | n00 | Card text says 'not at the launch site' (the point of the line); no launch-site imagery or labels on screen; flyover labels only the approximate area near the Port of Brownsville | visual-ok | - | 2026-12-04 |

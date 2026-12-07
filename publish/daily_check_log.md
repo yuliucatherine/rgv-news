@@ -44,3 +44,11 @@
 - Dec 7 has one TikTok (18:20 s83 full); the 22:20 Short s91 is landlord-framed ("Building or renting near Boca Chica Blvd?"), so it stays off TikTok per rule.
 - Ep13 createScheduledPost timed out 3x (R2 public URL slow; object verified). No post created (checked each time). Retry set for 21:52 CT (trig_01QsLRHHAapH9Lrm6pyy3rrC).
 - Ep13 scheduled on retry (Dec 6, 11:37 CT): 456644519 (FB + YouTube, Dec 7 17:00). No duplicates. Shorts task trig_01XXKKHfDX8EQkxdMR5Q7SfE (Dec 7 17:30).
+
+## 2026-12-06 19:43 CT daily check
+- Last 24h: no failed posts (Dec 6 all published / pending as planned).
+- Variety fixes (owner asked Dec 6): LNG/refinery Shorts spread out; s67/s68/s79 parked as drafts (Dec 22-24); s91 un-drafted to Dec 8 12:20; s102 moved to Dec 7 12:20. Log in publish/variety_moves_dec6.txt. variety.py prints VARIETY_OK for Dec 7-8.
+- Ep12 Shorts scheduled: s109 (Dec 6 22:20), s106 (Dec 7 10:20), s110 (Dec 8 14:20); see publish/ep12_shorts_scheduled.txt.
+- Re-checks (all dated 2026-12-06): Ep12 SPI, Ep14 Madeira (Villa Homes still from ~$435K, no new arena proposal, Estrella unchanged), Starbase/data center (Dec 9 7 p.m. hearing still on; fuel-cell permit pending). No accuracy changes needed. Gates PASS for every Dec 7-8 item.
+- Ep14 scheduled: 457083716 (FB + YouTube, Dec 8 17:00; first create timed out on the r2.dev download, no post made, retried once). Story st08 457088316 (Dec 8 17:10). Shorts task trig_018TagDKLoBXnVDLJyhcGQLT (Dec 8 17:30); Dec 8 22:20 and 16:20 left open.
+- Next: Ep15 (Dec 9) re-check and schedule at the next daily check.
