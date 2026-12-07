@@ -57,3 +57,7 @@
 - isAiGeneratedContent now true in all make_ep*_shorts.py builders and ep13/ep14 payloads; runbook rule rewritten.
 - 11 scheduled YouTube posts updated (new ids in publish/ai_flag_updates_dec6.txt), incl. Ep13 -> 457886738 and Ep14 -> 457889482. s109 (Dec 6 22:20) had already published, so it was left as is. Drafts are flagged for update when they're released.
 - Ep13 and Ep14 Shorts tasks updated with the new ids and an AI LABEL RULE.
+
+## Dec 7 ~09:50 CT: trust changes (owner approved items 1 and 2)
+- Opening line on descriptions and captions: pipeline/trust_line.py. Added to the Ep13 (now 457923238) and Ep14 (now 457924843) descriptions, Ep15 template, all make_ep*_shorts.py builders; headline_check --payload fails new captions without it. Shorts already scheduled for Dec 7-8 keep their old captions.
+- SOURCE tags on data cards (timeline "source_tags": true). Ep15 re-rendered lively + tags, QC'd, R2 replaced (ETag matches). Chapters unchanged.
