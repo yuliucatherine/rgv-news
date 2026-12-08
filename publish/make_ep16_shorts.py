@@ -22,7 +22,7 @@ S = [
   "Mayor Omar Ochoa has committed to an independent water supply for Edinburg by 2030. The city is studying desalination of brackish groundwater and water reclamation; we haven't seen a site or cost announced. Separately, it is spending about $33 million to expand its wastewater plant from 12.3 to 13.5 million gallons a day.",
   "Source: RGV Business Journal (Apr 9, 2026).", "Unanswered Questions",
   ["Edinburg", "water", "desalination", "Hidalgo County", "infrastructure", "Texas"], "#Edinburg #Water #Desalination #RioGrandeValley #Texas"),
- ("s156_sh68_2029", "State Highway 68: TxDOT's 2023 plan showed a 2026 start. Its engineer now lists 2029",
+ ("s156_sh68_2029", "State Highway 68: TxDOT's engineer lists a 2029 start for the northern section",
   "State Highway 68 is planned as a new expressway of about 22 miles from Edinburg to the Alamo-Donna area. TxDOT's 2023 materials showed Phase 1 construction starting in 2026; in November 2025, TxDOT's Pharr District engineer listed an anticipated 2029 start for its northern section.",
   "Sources: TxDOT SH 68 materials (Feb 2023); Rio Grande Guardian (Nov 26, 2025).", "Deliberate Thought",
   ["State Highway 68", "TxDOT", "Edinburg", "roads", "Hidalgo County", "Texas"], "#SH68 #TxDOT #Edinburg #RioGrandeValley #Texas"),

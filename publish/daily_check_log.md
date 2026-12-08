@@ -72,3 +72,10 @@
 - Scheduled: Ep15 458741730 (Dec 9 17:00), Story st09 458742098 (17:10), Ep15 Shorts task trig_01Jt4VjJ6J62ovJKTUQvq3qu (Dec 9 17:30).
 - Dec 9 Short fills (variety OK, gates PASS, trust line + AI flags): s113_twia 10:20 (458714084 social, 458714307 YT), s90_governor_pause 12:20 (458714780 social, 458715047 YT). Re-checks: Saronic (no change), Hinojosa pledge (no change). Shipyard Shorts skipped for Dec 9 (same Brownsville aerial as two Dec 8 Shorts); s85 skipped (same SH-4 aerial as Dec 8 s91).
 - Plan: Ep16 Dec 10 = Edinburg growth (non-port, Hidalgo County; START research/build at the Dec 8 check); Starbase hearing outcome moved to Dec 11 (Ep17) for accurate reporting; swap back if Edinburg isn't ready by Dec 9 night.
+
+## 2026-12-08 (early): Ep16 Edinburg built and QC'd
+- Episode 4.3 min; QC fixes: SH 68 timeline labels (start years, not source years), subdivision card titled "recorded → proposed", "delayed highway" wording removed (thumbnail, description; sources give two start dates, not a delay).
+- R2 (ETag verified): episodes/2026-12-07/episode16.mp4, episode16_thumb.jpg; carousels/2026-12-10/st10_ep16_new_01.jpg; shorts/ + covers/2026-12-07/ s153-s160.
+- publish/ep16_post.json built (Dec 10 17:00, AI label on, trust line, headline check PASS).
+- Shorts s153-s160 QC'd: s156 hook changed to "NORTH SECTION: 2029" and caption title reworded; s160 credit shortened (was clipped). Test payload headline check PASS.
+- To do at the Dec 8 daily check: schedule episode Dec 10 17:00 + Story 17:10; create the Ep16 Shorts task for Dec 10 17:30.
