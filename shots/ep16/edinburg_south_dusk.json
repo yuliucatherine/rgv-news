@@ -1,0 +1,78 @@
+{
+ "terrain_dir": "data/terrain_edinburg_n",
+ "texture": "data/terrain_edinburg_n/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 1.5,
+ "downsample": 4,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "AgX",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 30,
+ "imagery_glow": 0.0,
+ "imagery_tint": [
+  1.0,
+  0.97,
+  0.92
+ ],
+ "world_color": [
+  0.75,
+  0.62,
+  0.55
+ ],
+ "world_strength": 0.1,
+ "sun": {
+  "elevation": 13,
+  "energy": 2.4,
+  "color": [
+   1.0,
+   0.78,
+   0.55
+  ],
+  "angle": 2,
+  "azimuth": 250
+ },
+ "sky": {
+  "sun_elevation": 13,
+  "sun_rotation": 250,
+  "strength": 0.05
+ },
+ "camera": {
+  "start": {
+   "over": [
+    -98.168,
+    26.378
+   ],
+   "height": 46,
+   "look_at": [
+    -98.168,
+    26.335
+   ]
+  },
+  "end": {
+   "over": [
+    -98.17,
+    26.338
+   ],
+   "height": 34,
+   "look_at": [
+    -98.172,
+    26.3
+   ]
+  }
+ },
+ "labels": [
+  {
+   "name": "Edinburg",
+   "lon": -98.163,
+   "lat": 26.302
+  }
+ ]
+}

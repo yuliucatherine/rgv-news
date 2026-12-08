@@ -1,0 +1,21 @@
+ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-10  PASS
+
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n01: time-word ['now']
+  n01: superlative ['first']
+  n02: status-word ['planned']
+  n03: forecast ['expects']
+  n03: superlative ['first']
+  n05: superlative ['first']
+  n06: status-word ['proposed']
+  n06: time-word ['Now', 'this year']
+  n07: status-word ['planned', 'under construction']
+  n09: time-word ['Now']
+  n11: status-word ['planned']
+  n12: status-word ['proposed']
+  n12: capacity ['capacity']
+  n13: status-word ['planned']
+  n13: time-word ['today']
+  n14: capacity ['capacity']
+  n16: superlative ['only']

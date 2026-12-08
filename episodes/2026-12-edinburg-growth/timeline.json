@@ -1,0 +1,612 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep16/episode16.mp4",
+ "audio_dir": "episodes/2026-12-edinburg-growth/audio",
+ "narration_json": "episodes/2026-12-edinburg-growth/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 0,
+    "offset": 15
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/I_Can_Feel_it_Coming.mp3",
+    "chapter": 2,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 4,
+    "offset": 30
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep16/v_edinburg_south_s.mp4",
+     "ss": 0,
+     "weight": 0.6,
+     "len": 12.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Edinburg · new home lots",
+      "big": "867 → 1,631",
+      "lines": [
+       "recorded in 2025 → proposed by April 2026",
+       "population +2.6% in a year (city)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.4
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: Edinburg's growth",
+   "credit": "Sources: Valley Business Report; UTRGV Rider (State of the City coverage, Apr 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "ALSO IN THE MIX",
+      "items": [
+       "Retail sales: $2B in 2025, a first",
+       "Water: own supply promised by 2030",
+       "SH 68: anticipated start 2029"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; Valley Business Report; KRGV; Rio Grande Guardian; TxDOT",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep16/aerial/a_edinburg_north.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "North Edinburg · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "kinetic": {
+    "words": [
+     "BUILT",
+     "OR PLANNED?"
+    ],
+    "at": 0.6,
+    "step": 0.5,
+    "hold": 2.8,
+    "size": 120,
+    "box": "0x091020@0.55"
+   },
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE GROWTH",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: The growth",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "image": "assets/photos/ep16/aerial/a_edinburg_downtown.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.45
+     ],
+     "credit": "Downtown Edinburg · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Edinburg population (city figures)",
+      "big": "108,733",
+      "lines": [
+       "2024, up 2.6% from 105,956 in 2023",
+       "city expects 113,000+ by 2028"
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.55
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 9, 2026), Mayor Ochoa's State of the City",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Edinburg construction, 2025 (city)",
+      "big": "$407M+",
+      "lines": [
+       "construction activity citywide",
+       "commercial permit value: +110% vs 2024"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 9, 2026), Mayor Ochoa's State of the City",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Edinburg retail sales",
+      "big": "$2B",
+      "lines": [
+       "in 2025, a first for the city"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 9, 2026), Mayor Ochoa's State of the City",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "THE PIPELINE",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The pipeline",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "NEW SUBDIVISIONS",
+      "points": [
+       [
+        "32",
+        "2025: 867 lots, 248 acres"
+       ],
+       [
+        "45",
+        "2026 by April: 1,631 lots"
+       ]
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    },
+    {
+     "image": "assets/photos/ep16/aerial/a_edinburg_north.jpg",
+     "weight": 0.4,
+     "zoom": [
+      1.08,
+      1.2
+     ],
+     "pan": [
+      0.4,
+      0.55,
+      0.55,
+      0.45
+     ],
+     "credit": "North Edinburg · Imagery: USGS The National Map"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Valley Business Report; UTRGV Rider (State of the City coverage, Apr 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "THE 127 FIGURE",
+      "items": [
+       "~127 more subdivisions in the city's count",
+       "One report: under construction",
+       "Another: planned (pipeline)",
+       "Not the same as finished homes"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Apr 9, 2026); Valley Business Report (Apr 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "image": "assets/photos/ep16/aerial/a_utrgv_edinburg.jpg",
+     "weight": 0.45,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "UTRGV Edinburg campus · project site not shown · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "UTRGV biomedical research center",
+      "big": "$160M",
+      "lines": [
+       "announced by Mayor Ochoa (Apr 9)",
+       "no timetable or street address given"
+      ],
+      "accent": "blue"
+     },
+     "weight": 0.55
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Apr 21, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "WHAT COULD SLOW IT",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: What could slow it",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WATER",
+      "items": [
+       "Mayor: own water supply by 2030",
+       "Studying: brackish groundwater desalination",
+       "Also: water reclamation",
+       "Site and cost: not announced"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 9, 2026), Mayor Ochoa's State of the City",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Edinburg wastewater plant",
+      "big": "~$33M",
+      "lines": [
+       "expansion: 12.3 → 13.5 million gallons a day",
+       "city capital plan: ~$275M over the next few years"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Apr 9, 2026), Mayor Ochoa's State of the City",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "image": "assets/photos/ep16/aerial/a_edinburg_east.jpg",
+     "weight": 0.4,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "East Edinburg · SH 68 route not shown · Imagery: USGS The National Map"
+    },
+    {
+     "card": {
+      "type": "timeline",
+      "title": "STATE HIGHWAY 68 (~22 MILES)",
+      "points": [
+       [
+        "2023",
+        "TxDOT: start 2026"
+       ],
+       [
+        "2025",
+        "TxDOT: 2029 start (north)"
+       ]
+      ],
+      "accent": "orange"
+     },
+     "weight": 0.6
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT SH 68 materials (Feb 2023); Rio Grande Guardian (Nov 26, 2025)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: What it means for builders, buyers and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD",
+      "items": [
+       "Lots proposed by April: ~2x 2025's total",
+       "Price against new competition",
+       "Check water and sewer capacity for your phase"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Valley Business Report; UTRGV Rider (State of the City coverage, Apr 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUY",
+      "items": [
+       "Growth and retail: real",
+       "Water plan and SH 68: years out",
+       "Ask which lines serve the lot today"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; Valley Business Report; KRGV; Rio Grande Guardian; TxDOT",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND",
+      "items": [
+       "Subdivisions aren't sales",
+       "Check permits, closings, utility capacity",
+       "No timeline, no underwriting credit"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; Valley Business Report; KRGV; Rio Grande Guardian; TxDOT",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Water supply decision",
+       "SH 68 letting date",
+       "UTRGV research center timeline",
+       "Next subdivision and permit counts"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; Valley Business Report; KRGV; Rio Grande Guardian; TxDOT",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "video": "demo/ep16/v_edinburg_south_s.mp4",
+     "ss": 6.0,
+     "weight": 1.0,
+     "len": 9.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit_y": 1000
+  }
+ ]
+}
