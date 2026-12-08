@@ -260,7 +260,7 @@
     {
      "card": {
       "type": "timeline",
-      "title": "NEW SUBDIVISIONS",
+      "title": "SUBDIVISIONS: RECORDED → PROPOSED",
       "points": [
        [
         "32",
@@ -455,12 +455,12 @@
       "title": "STATE HIGHWAY 68 (~22 MILES)",
       "points": [
        [
-        "2023",
-        "TxDOT: start 2026"
+        "2026",
+        "start, per TxDOT in 2023"
        ],
        [
-        "2025",
-        "TxDOT: 2029 start (north)"
+        "2029",
+        "north section, per Nov 2025"
        ]
       ],
       "accent": "orange"
