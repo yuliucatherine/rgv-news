@@ -26,7 +26,6 @@ s86_jobs_numbers | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-
 s87_brownsville_444 | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n03, n04
 s88_permit_hold | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n07, n07b (fuel-cell permit status)
 s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-check n11 after the Dec 9 hearing outcome
-s90_governor_pause | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n13 (Hinojosa pledge)
 # Ep11 remaining Shorts (Dec 5: only 3 Dec 8 slots used; Dec 6-7 were full). Ep11 URL https://www.youtube.com/watch?v=2YoSrUBYVK4
 #   Payloads: python3 publish/make_ep11_shorts.py <url> <slots.json>. Claims re-checked Dec 5 (valid through Dec 8). Supply now exceeds 6 slots/day:
 #   pick the most resident-relevant (local jobs, training, ship size) and drop the rest rather than stacking. Checklist ones (s103) off TikTok.
@@ -44,7 +43,7 @@ s67_refinery_permit_clock | ep9 2026-12-energy-bets | Dec 10+ | drafts at Dec 22
 #   Payloads: python3 publish/make_ep12_shorts.py <url> <slots.json> 2026-11-30 (drop tiktok for daytime slots). Claims re-checked Dec 6 (valid through Dec 9).
 #   Topic is spi_coast for variety.py: max 2 a day, never back to back. s106 and s108 share the a_spi_mid photo: keep 2+ days apart.
 s108_new_mayor | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check any Patel council actions
-s113_twia | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check TDI decision on 2027 filing
+
 s105_spi_191m, s107_hot_17, s111_convention, s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |
 
 NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starbase one), set youtubeData.isAiGeneratedContent TRUE in the same update (owner decision Dec 6: YouTube AI label on for everything).

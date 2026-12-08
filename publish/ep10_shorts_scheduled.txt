@@ -12,3 +12,7 @@ s92_done_undecided social TikTok removed -> 455899261
 # Dec 7 TikTok full-format test (owner approved Dec 5): TikTok split out of the combined social post
 s83_own_power social 455915960 2026-12-07T18:20 (FB/IG only now; was 454873612)
 s83_own_power tiktok-full 455923624 2026-12-07T18:20 (uuid -6236624273490753016; full layout)
+
+Dec 7 daily check: Dec 9 fill
+s90_governor_pause 2026-12-09 12:20 social (FB/IG) 458714780 uuid 4585643431048137627
+s90_governor_pause 2026-12-09 12:20 youtube 458715047 uuid -4623717480807315315

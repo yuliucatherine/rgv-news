@@ -12,11 +12,11 @@ JOBS = "Source: RGV Business Journal (Nov 20, 2026), Texas Workforce Commission 
 SECT = "Sources: RGV Business Journal (Nov 20 and Jul 7, 2026); BLS industry definitions"
 NURSE = "Source: RGV Business Journal (Jul 7, 2026): state records; South Texas College"
 AM = "Sources: Texas A&M University System (Nov 12, 2026); KRGV (Nov 13, 2026); RGV Business Journal (Oct 22, 2026)"
-UH = "Sources: Rio Grande Guardian (Apr 24, 2026); KRGV (Oct 27, 2025)"
+UH = "Sources: Rio Grande Guardian (Apr 24, 2026); KRGV (Apr 2026); TDLR filing; KURV"
 ER = "Source: RGV Business Journal (May 23, 2026)"
 TGMC = "Source: RGV Business Journal (Apr 24, 2026)"
 MED = "Source: RGV Business Journal (Sep 1, 2026): state records"
-CHIRP = "Sources: Texas Tribune (Aug 31, 2026); RGV Business Journal (Sep 1, 2026)"
+CHIRP = "Sources: Texas Tribune (Aug 31, 2026); Fierce Healthcare; Houston Chronicle (Sep 2026)"
 ISD = "Sources: Texas Tribune Schools Explorer; RGV Business Journal (Nov 20, 2026)"
 ALL = "Sources: RGV Business Journal; KRGV; Rio Grande Guardian; Texas Tribune; Texas A&M University System"
 
@@ -78,7 +78,7 @@ B = [
     N("n08", [lst("UH + DHR HEALTH CENTER", ["Broke ground Apr 23, 2026, on DHR's McAllen campus",
                                              "Backed by $15M in state funding",
                                              "Research, medical training, patient clinics",
-                                             "Size and opening date: not announced"], accent="blue")], credit=UH),
+                                             "4 stories, ~64,000 sq ft; completion: 2027"], accent="blue")], credit=UH),
     N("n09", [stat("Mission Regional + Prime Healthcare", "$10.5M", ["24-hour emergency department, Palmview",
                                                                      "~13,800 sq ft",
                                                                      "construction to finish by summer 2027"], w=0.55),
@@ -93,9 +93,9 @@ B = [
     section("PART 3", "WHAT COULD SLOW IT", "Part 3: What could slow it"),
     N("n12", [stat("Hidalgo County Medicaid (Jan 2026)", "~212,000", ["enrolled; ~152,000 of them children",
                                                                       "uninsured: ~28% (Texas: ~19%)"], accent="blue")], credit=MED),
-    N("n13", [stat("Texas hospital Medicaid payments (late Aug 2026)", "~$9.8B", ["approval held up by federal regulators",
-                                                                                 "hospitals said: ~$27M a day lost",
-                                                                                 "reports since differ on approvals"], accent="blue")], credit=CHIRP),
+    N("n13", [stat("Texas hospital Medicaid payments (Sept 2026)", "~$12B", ["released after a federal hold (Gov. Abbott)",
+                                                                                 "during the hold, hospitals said: ~$27M a day lost",
+                                                                                 "dispute: how local hospital taxes are calculated"], accent="blue")], credit=CHIRP),
     N("n14", [stat("McAllen ISD", "~19,400", ["students, down ~20% since 2016",
                                               "the jobs count includes private & charter schools"], accent="teal")], credit=ISD),
     section("PART 4", "WHAT IT MEANS FOR BUILDERS, BUYERS AND LENDERS", "Part 4: What it means for builders, buyers and lenders"),
@@ -104,7 +104,7 @@ B = [
                                    "Hospital proposal: wait for license, financing, groundbreaking"])], credit=ALL),
     N("n16", [lst("IF YOU BUY", ["Health & education: most new jobs over the year",
                                  "Many health jobs depend on Medicaid",
-                                 "Watch the hospital funding dispute"], accent="teal")], credit=JOBS),
+                                 "Watch Medicaid funding decisions"], accent="teal")], credit=JOBS),
     N("n17", [lst("IF YOU LEND", ["Check the tenant's payer mix",
                                   "Medicaid-heavy clinic: different risk",
                                   "Don't count announced projects"], accent="blue")], credit=MED),

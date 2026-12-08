@@ -1,4 +1,4 @@
-ACCURACY GATE episodes/2026-12-mcallen-health  post date 2026-12-03  PASS
+ACCURACY GATE episodes/2026-12-mcallen-health  post date 2026-12-09  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
@@ -16,12 +16,5 @@ Risky wording to read aloud once more (status, capacity, time words, superlative
   n10: superlative ['biggest']
   n11: time-word ['now']
   n12: time-word ['Now']
-  n13: status-word ['approved']
+  n13: superlative ['first']
   n19: superlative ['only']
-  h01: time-word ['now']
-  h03: time-word ['this month']
-  h04: status-word ['proposed']
-  h05: status-word ['proposed']
-  h06: status-word ['broke ground']
-  h10: forecast ['expected']
-  h12: status-word ['planned']

@@ -1,5 +1,6 @@
-ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-08  PASS
+ACCURACY GATE episodes/2026-12-starbase-datacenter  post date 2026-12-09  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n13: status-word ['under construction']
   n17: superlative ['first']

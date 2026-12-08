@@ -333,7 +333,7 @@
        "Broke ground Apr 23, 2026, on DHR's McAllen campus",
        "Backed by $15M in state funding",
        "Research, medical training, patient clinics",
-       "Size and opening date: not announced"
+       "4 stories, ~64,000 sq ft; completion: 2027"
       ],
       "accent": "blue"
      },
@@ -344,7 +344,7 @@
     0.15,
     0.3
    ],
-   "credit": "Sources: Rio Grande Guardian (Apr 24, 2026); KRGV (Oct 27, 2025)",
+   "credit": "Sources: Rio Grande Guardian (Apr 24, 2026); KRGV (Apr 2026); TDLR filing; KURV",
    "credit_y": 1000
   },
   {
@@ -492,12 +492,12 @@
     {
      "card": {
       "type": "stat",
-      "label": "Texas hospital Medicaid payments (late Aug 2026)",
-      "big": "~$9.8B",
+      "label": "Texas hospital Medicaid payments (Sept 2026)",
+      "big": "~$12B",
       "lines": [
-       "approval held up by federal regulators",
-       "hospitals said: ~$27M a day lost",
-       "reports since differ on approvals"
+       "released after a federal hold (Gov. Abbott)",
+       "during the hold, hospitals said: ~$27M a day lost",
+       "dispute: how local hospital taxes are calculated"
       ],
       "accent": "blue"
      },
@@ -508,7 +508,7 @@
     0.15,
     0.3
    ],
-   "credit": "Sources: Texas Tribune (Aug 31, 2026); RGV Business Journal (Sep 1, 2026)",
+   "credit": "Sources: Texas Tribune (Aug 31, 2026); Fierce Healthcare; Houston Chronicle (Sep 2026)",
    "credit_y": 1000
   },
   {
@@ -589,7 +589,7 @@
       "items": [
        "Health & education: most new jobs over the year",
        "Many health jobs depend on Medicaid",
-       "Watch the hospital funding dispute"
+       "Watch Medicaid funding decisions"
       ],
       "accent": "teal"
      },

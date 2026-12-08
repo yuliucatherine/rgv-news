@@ -5,6 +5,8 @@ report what was decided, built, spent or voted; company figures are attributed. 
 
 Re-checked Dec 6, 2026 (searches, for s91 on Dec 8): Starbase City Commission public hearing on the SpaceX tax abatement still set for Wed Dec 9, 7 p.m. (KRGV; city notice); TCEQ fuel-cell air permit (filed Nov 13, ~4.3 GW Bloom) still pending, no decision reported (Power Magazine; TechCrunch Dec 1). No changes needed.
 
+Re-check Dec 7, 2026 (s90 for Dec 9): Hinojosa's pledge unchanged (halt new data center approvals until the Legislature acts; takes office Jan 19, 2027; existing abatements can't be repealed by a governor) per DCD, ABC13, KSAT; nothing new in December found.
+
 | id | claim | status | source (with date) | checked |
 |---|---|---|---|---|
 | n00 | $24B computing complex + gas plant on ~444 acres between Boca Chica Blvd and the Port of Brownsville, inside Starbase city limits; not at the launch site | fact | Texas Tribune, Nov 10, 2026; MyRGV, Nov 11, 2026; Starbase public notice via Yahoo/MyRGV | 2026-12-04 |
@@ -30,8 +32,8 @@ Re-checked Dec 6, 2026 (searches, for s91 on Dec 8): Starbase City Commission pu
 | n11 | Starbase City Commission: public hearing Dec 9, 2026 (7 p.m.) on a Ch. 312 abatement and Ch. 380 economic development agreement; notice doesn't disclose size or length | status-word | Newsweek (Nov 2026); VoltGrid News; Yahoo / MyRGV (notice) | 2026-12-04 |
 | n11 | 'December ninth' (future date) | time-word | as above | 2026-12-04 |
 | n12 | Newsweek reports two of the three Starbase commissioners are SpaceX executives (attributed) | fact | Newsweek, "SpaceX seeks tax break from Texas city, led by SpaceX executives" (Nov 2026) | 2026-12-04 |
-| n13 | Governor-elect Gina Hinojosa (takes office January 2027) pledged a moratorium on new data center approvals until the Legislature passes protections; one report: not for projects operating or under construction; analysts dispute governor's authority | status-word | ABC13 Houston; KSAT / Texas Tribune, Nov 4, 2026; U.S. News (Nov 4, 2026) | 2026-12-04 |
-| n13 | 'takes office in January' | time-word | as above | 2026-12-04 |
+| n13 | Governor-elect Gina Hinojosa (takes office January 2027) pledged a moratorium on new data center approvals until the Legislature passes protections; one report: not for projects operating or under construction; analysts dispute governor's authority | status-word | ABC13 Houston; KSAT / Texas Tribune, Nov 4, 2026; U.S. News (Nov 4, 2026) | 2026-12-07 |
+| n13 | 'takes office in January' | time-word | as above | 2026-12-07 |
 | n14 | (advice) peak ~5,500 per application; no construction schedule published | opinion | as n09 | - |
 | n15 | (advice) each taxing unit decides its own Ch. 312 abatement; a city abatement covers city taxes, not county taxes | fact | Texas Tax Code Ch. 312 (each taxing unit's own agreement) | 2026-12-04 |
 | n16 | (advice) done vs pending, as n03-n13 and n07b (fuel-cell permit pending) | status-word | as n03-n13 | 2026-12-04 |
@@ -48,7 +50,7 @@ Re-checked Dec 6, 2026 (searches, for s91 on Dec 8): Starbase City Commission pu
 | h07 | Brownsville disannexed ~444 acres; got up to $220M for water projects | fact | as n03, n04 | 2026-12-04 |
 | h08 | Permits on hold (Sep 21), resumed; air permit Nov 16 | status-word | as n07 | 2026-12-04 |
 | h09 | ~$13.8B taxable value; each taxing unit decides | fact | as n06, n15 | 2026-12-04 |
-| h10 | Hinojosa pledged pause on new approvals; authority disputed | status-word | as n13 | 2026-12-04 |
+| h10 | Hinojosa pledged pause on new approvals; authority disputed | status-word | as n13 | 2026-12-07 |
 | h11 | (framing) timeline to watch | forecast | as n17 | 2026-12-06 |
 | h12 | done vs undecided | status-word | as n16 | 2026-12-04 |
 | n00 | Card text says 'not at the launch site' (the point of the line); no launch-site imagery or labels on screen; flyover labels only the approximate area near the Port of Brownsville | visual-ok | - | 2026-12-04 |
