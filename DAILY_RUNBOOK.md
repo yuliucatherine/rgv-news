@@ -285,6 +285,9 @@ YouTube Shorts were the reverse: Starship footage led (1,401 and 1,109), local t
 ## Flyover edges and hook repeats (Nov 27, 2026)
 - geo_shot `"skirt": true` adds a huge flat plane in the map's edge colour, so the terrain edge never shows as a dark band.
   Fetch a terrain box wide enough for the camera's view (data/terrain_bridges_wide: Pharr + Donna, 4096 px USGS texture_hi.jpg).
+  texture_hi.jpg via aerial_fetch.py: terrain meta width_m is in Web-Mercator metres; pass the GROUND width
+  (width_m * cos(centre latitude)) and the Mercator-centre latitude, or the texture covers ~12% too much and misaligns (Dec 7, Ep16).
+  Check by blending texture.jpg and texture_hi.jpg 50/50: crisp = aligned.
 - Tracked labels now stay fully inside the frame and fade out as the pin nears the edge (overlay.py).
 - A Short's hook visual must not repeat in the next block; swap the block inline (shorts_from_episode accepts dict blocks).
 - Covers: pick the frame from the hook (frame_fraction ~0.07) so each cover shows a real place, and make every cover in a batch different.
