@@ -16,13 +16,13 @@ Re-checked Dec 6, 2026 (searches, for the Dec 8 post): Villa Homes still listing
 | n04 | 'this summer' (Aug 2026 listings) | time-word | eXp Realty listings (Aug 2026) | 2026-12-06 |
 | n05 | Amenities: ~13 mi trails, parks, pools, clubhouses, tennis; just north of South Texas Academy for Medical Professions; Los Fresnos ISD elementary planned nearby (phase 3 area) | fact | City of Brownsville release; MyRGV / Brownsville Herald, Feb 28, 2025 | 2026-12-06 |
 | n05 | 'Planned amenities' / 'planned nearby' = developer and Herald plans, not built | status-word | City of Brownsville release; MyRGV / Brownsville Herald, Feb 28, 2025 | 2026-12-06 |
-| n06 | 'Now, who pays' (transition, not a date) | time-word | - (no date claim) | 2026-12-06 |
-| n06 | Brownsville created TIRZ #4 covering Madeira in Dec 2020; TIRZ mechanism: increment in property tax revenue funds zone infrastructure | fact | MyRGV (Dec 2020); Cameron County economic development page; Texas Tax Code Ch. 311 | 2026-12-06 |
-| n07 | Cameron County joined (interlocal 2021C071, Mar 30, 2021) at 60% of county M&O tax on increment; development agreement: city contribution ~$90M infrastructure via reimbursement of 50% of future tax revenues (VirtualBX) | fact | Cameron County economic development page; Virtual Builders Exchange ("Brownsville City Commission OKs 1,330-Acre Madeira Development Agreement") | 2026-11-30 |
+| n06 | 'Now, who pays' (transition, not a date) | time-word | - (no date claim) ; Dec 8: no TIRZ No. 4 changes found | 2026-12-08 |
+| n06 | Brownsville created TIRZ #4 covering Madeira in Dec 2020; TIRZ mechanism: increment in property tax revenue funds zone infrastructure | fact | MyRGV (Dec 2020); Cameron County economic development page; Texas Tax Code Ch. 311 ; Dec 8: no TIRZ No. 4 changes found | 2026-12-08 |
+| n07 | Cameron County joined (interlocal 2021C071, Mar 30, 2021) at 60% of county M&O tax on increment; development agreement: city contribution ~$90M infrastructure via reimbursement of 50% of future tax revenues (VirtualBX) | fact | Cameron County economic development page; Virtual Builders Exchange ("Brownsville City Commission OKs 1,330-Acre Madeira Development Agreement") ; Dec 8: no TIRZ No. 4 changes found | 2026-12-08 |
 | n08 | (analysis) reimbursement depends on growth in the zone | opinion | as n06, n07 | - |
 | n09 | Arena proposition: county use of 2% venue tax on hotel rooms and car rentals; county study cost $125M-$150M | fact | MyRGV, Apr 17 and May 5, 2025 | 2026-11-30 |
-| n10 | Nov 2021: 4,829-4,754 (75 votes); May 2022: 9,019-8,810 (209 votes); May 2025: 9,769-6,272 (~61/39); no later proposal found | fact | MyRGV, Nov 3, 2021; MyRGV, May 7, 2022; MyRGV, May 5, 2025 | 2026-12-06 |
-| n10 | 'We haven't found a new arena proposal since' | status-word | searches Nov 30, 2026 | 2026-12-06 |
+| n10 | Nov 2021: 4,829-4,754 (75 votes); May 2022: 9,019-8,810 (209 votes); May 2025: 9,769-6,272 (~61/39); no later proposal found | fact | MyRGV, Nov 3, 2021; MyRGV, May 7, 2022; MyRGV, May 5, 2025 ; Dec 8: KRGV/UTRGV Rider confirm 4,829-4,754 (unofficial, 100% precincts); no new arena proposal found (Dec 8 search) | 2026-12-08 |
+| n10 | 'We haven't found a new arena proposal since' | status-word | searches Nov 30, 2026 ; Dec 8: KRGV/UTRGV Rider confirm 4,829-4,754 (unofficial, 100% precincts); no new arena proposal found (Dec 8 search) | 2026-12-08 |
 | n11 | Developer: commercial waits for critical mass of housing; site could take ~10 years | forecast | MyRGV / Brownsville Herald, Feb 28, 2025 | 2026-12-06 |
 | n12 | Brownsville commission approved Estrella Reinvestment Zone No. 6 (~1,021 acres, anticipated taxable value >$2B), July 7, 2026; north of the toll road | fact | City commission meeting summary (Govly, Jul 7, 2026); Citizen Portal; KRGV | 2026-12-06 |
 | n12 | 'In July' | time-word | as above | 2026-12-06 |
@@ -34,7 +34,7 @@ Re-checked Dec 6, 2026 (searches, for the Dec 8 post): Villa Homes still listing
 | n17 | (closing) | none | - | - |
 | h01 | as n00 | fact | as n00 | 2026-11-30 |
 | h02 | as n00 (3,000 lots planned) | fact | as n00 | 2026-11-30 |
-| h03 | as n10 | fact | as n10 | 2026-11-30 |
+| h03 | as n10 | fact | as n10 ; Dec 8 re-check as n10 | 2026-12-08 |
 | h04 | as n06 | fact | as n06 | 2026-11-30 |
 | h05 | as n04 | fact | as n04 | 2026-11-30 |
 | h06 | May 2022 arena vote failed by 209 votes | fact | MyRGV, May 7, 2022 | 2026-11-30 |

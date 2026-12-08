@@ -54,3 +54,14 @@ NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starba
 #   s124_bankruptcies_doubled, s118_revenue_drop, s121_english_rule (FMCSA rule still proposed as of Dec 7), s123_visas_cabotage,
 #   s125_fewer_trucks, s128_squeezed_growing (mentions Pharr truck park timing: re-check), s126_yard_lease and s127_lending_check (never TikTok)
 #   Build with: python3 publish/make_ep13_shorts.py https://www.youtube.com/watch?v=T4BmnpCDELA <slots.json> 2026-11-30
+
+# Ep14 Shorts (Dec 8 task): Ep14 live https://www.youtube.com/watch?v=rhtdKSQrQlc
+#   SCHEDULED: s131_arena_three_times Dec 8 22:20 (FB/IG/TikTok + YT); s132_tirz_explained Dec 9 14:20 (FB/IG + YT). Ids in ep14_shorts_scheduled.txt.
+#   HELD (facts changed or unconfirmed, Dec 8 searches):
+#     s133_lots_prices: hook "HOMES FROM THE $350s" -- Zillow (Acacia Place at Madeira, Villa Homes) now shows plans from $435,000; Homes.com a Madeira new build at $425,460.
+#       Needs new price lines (re-render hook/caption) before posting.
+#     s130_3000_lots, s136_commercial_later (and s140_who_pays if it says commercial waits): TDLR filing TABS2027005653 "Madeira Plaza" commercial shell building,
+#       11240 Expressway 77 N frontage rd, est. $3.2M, start 11/16/2026. If it's inside Madeira, "commercial waits for enough homes" is out of date. Confirm location first.
+#     s135_estrella: KRGV headline "Cameron County joins Brownsville to boost north side housing growth" -- possibly county joining Estrella zone (status change). Re-check first.
+#   QUEUED (gate each with --post-date before use; Dec 10+ needs fresh re-checks): s129_madeira_1300, s134_209_votes (same photo as s131: not before Dec 11),
+#     s137_tirz_taxes (same photo as s132: not before Dec 12), s138_build_phases, s139_lending_timeline (never TikTok).
