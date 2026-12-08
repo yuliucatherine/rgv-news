@@ -65,3 +65,10 @@
 ## Dec 7 17:30 CT: Episode 13 Shorts (scheduled task)
 - Ep13 published 17:00 (YouTube T4BmnpCDELA, Facebook). Re-check for Dec 9 posts: Xoco and APC cases still open, no new Valley filings (Peace Equipment is a 2023 case), FMCSA ELP still proposed; no post-Nov 30 EIA diesel figure found, so s120 held.
 - Scheduled (variety OK, gate PASS, headline PASS, AI flags + trust line on): s117 Dec 7 22:20 (FB/IG/TikTok + YT), s122 Dec 8 16:20 (FB/IG + YT, no TikTok in daytime), s119 Dec 9 18:20 (FB/IG/TikTok + YT). Ids in publish/ep13_shorts_scheduled.txt. Rest queued in pending_shorts.txt.
+
+## 2026-12-07 19:43 CT daily check
+- Last 24h: every post PUBLISHED (Ep13 T4BmnpCDELA + FB, st07, all Shorts incl. TikTok). No failures.
+- ACCURACY FIX (Ep15, Dec 9, not yet posted): (1) UH + DHR center size WAS announced at the Apr 23 groundbreaking (four stories, ~64,000 sq ft; completion in 2027 per TDLR/KURV) - narration said "no size announced". (2) Medicaid: the federal hold that began Sep 1 ended in September with nearly $12B released (Gov. Abbott; Fierce Healthcare, Houston Chronicle) - narration said "reports differ on approvals". n08, n13, n16 re-recorded (James, eleven_v4, 1 take each, 954 credits), cards/description/claims updated, episode rebuilt (5.6 min), QC'd, R2 replaced (ETag matches). Ep15 Short captions s146/s149 fixed; those Shorts must be re-rendered before use (in the Shorts task prompt).
+- Scheduled: Ep15 458741730 (Dec 9 17:00), Story st09 458742098 (17:10), Ep15 Shorts task trig_01Jt4VjJ6J62ovJKTUQvq3qu (Dec 9 17:30).
+- Dec 9 Short fills (variety OK, gates PASS, trust line + AI flags): s113_twia 10:20 (458714084 social, 458714307 YT), s90_governor_pause 12:20 (458714780 social, 458715047 YT). Re-checks: Saronic (no change), Hinojosa pledge (no change). Shipyard Shorts skipped for Dec 9 (same Brownsville aerial as two Dec 8 Shorts); s85 skipped (same SH-4 aerial as Dec 8 s91).
+- Plan: Ep16 Dec 10 = Edinburg growth (non-port, Hidalgo County; START research/build at the Dec 8 check); Starbase hearing outcome moved to Dec 11 (Ep17) for accurate reporting; swap back if Edinburg isn't ready by Dec 9 night.
