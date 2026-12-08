@@ -3,7 +3,7 @@ Usage: python3 publish/make_ep16_shorts.py <ep16_youtube_url> <slots.json> [r2_d
 slots.json: {"s153_lots_1631": "2026-12-10T18:20:00", ...} (Central). Media on R2 under shorts/<r2_day> and covers/<r2_day>."""
 import json, sys
 import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
-import trust_line
+import trust_line, post_rules
 LINK = sys.argv[1]; SLOTS = json.load(open(sys.argv[2]))
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if len(sys.argv) > 3 else "2026-12-07"
 TAIL = "Narration is AI-generated. Not financial advice."
@@ -43,6 +43,16 @@ S = [
   "Sources: RGV Business Journal; Valley Business Report; KRGV; Rio Grande Guardian; TxDOT.", "Industrial Cinematic",
   ["Edinburg", "growth", "real estate", "UTRGV", "Hidalgo County", "Texas"], "#Edinburg #Growth #RealEstate #RioGrandeValley #Texas"),
 ]
+QUESTIONS = {
+ "s153_lots_1631": "Live in Edinburg, or building there? Are new homes going up near you? Tell us below.",
+ "s154_retail_2b": "Where do you shop in Edinburg now that you didn't a few years ago? Tell us below.",
+ "s155_water_2030": "Live, build or lend in Edinburg? Is water on your list of worries? Tell us below.",
+ "s156_sh68_2029": "Would State Highway 68 change your commute, or where you'd buy? Tell us below.",
+ "s157_utrgv_160m": "What should a $160 million research center bring to Edinburg? Tell us below.",
+ "s158_127_subdivisions": "Are the new subdivisions near you filling up or sitting empty? Tell us what you see.",
+ "s159_build_checklist": "Builders: what's the hardest step in getting a lot ready in Edinburg? Tell us below.",
+ "s160_built_vs_planned": "What should we add to our Edinburg watch list? Tell us below."
+}   # owner Dec 8: caption question
 out = []
 for n, title, body, src, track, tags, hashtags in S:
     if n not in SLOTS: continue
@@ -62,6 +72,7 @@ for n, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/ep16_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")
 

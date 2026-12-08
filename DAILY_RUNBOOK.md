@@ -4,6 +4,10 @@ Followed by the automated daily session. One episode per day: a long-form video 
 16:9) for YouTube + Facebook, and one Short/Reel (30–60 s, 9:16) cut from its strongest segment.
 
 ## Audience and angle
+**Residents AND investors (owner, Dec 8, 2026).** Most viewers live in the Valley (TikTok is our biggest audience);
+builders, buyers, lenders and investors are the second audience. Every episode and Short should land for both:
+lead with what it means for people who live here (rent, jobs, commute, taxes, water, schools), then what it means
+if you build, buy or lend. Earlier wording, kept for the investor half:
 Housing developers, builders and real-estate investors watching the Rio Grande Valley.
 Each episode covers **developments in Texas that can affect the RGV**: the exciting side
 (projects, employers, infrastructure, funding, population growth) **and** the concerning
@@ -76,8 +80,10 @@ Posts per episode:
 - Long video publishes at the best evening slot (Metricool `getBestTimeToPostByNetwork`,
   default 6:00 PM Central); the Short publishes the next morning (default 8:00 AM).
 - AI disclosure (owner decision Dec 6, 2026): `isAiGeneratedContent` is TRUE on every YouTube
-  video and Short (the narration is an AI voice), matching Instagram `isAiGenerated` and TikTok
-  `isAigc`, which were already true. The description also says the narration is AI-generated.
+  video and Short (the narration is an AI voice), matching Instagram `isAiGenerated`. The description also says the
+  narration is AI-generated. **TikTok (owner, Dec 8):** the `isAigc` toggle is OFF; instead the caption carries a clear
+  AI disclosure in its first two paragraphs (TikTok accepts a caption disclosure in place of its toggle). Never post a
+  TikTok without that caption line. pipeline/post_rules.py enforces both.
   Facebook has no flag in Metricool; the description line covers it.
 - **Review window:** videos are made in the morning and scheduled for the evening; the owner
   gets a summary with the title, the sources, and a link to the post in Metricool so it can be
@@ -479,11 +485,35 @@ scheduled; city hearing pending), s40 "FREEZES ... IN LIMBO?", s52 "STUCK" (sour
 ## Trust: AI label plus visible sourcing (owner decision Dec 7, 2026)
 Viewers told the owner the AI label makes them assume the content is unreliable. Two standing rules:
 1. **Opening line.** Every episode description starts (right after the title line, which is stripped for the post text)
-   with `trust_line.TRUST_LONG`; every Short caption starts with `trust_line.TRUST_SHORT` (pipeline/trust_line.py).
-   The make_epN_shorts.py builders add it, and `headline_check.py --payload` FAILS a new Short caption without it.
+   with `trust_line.TRUST_LONG`. Short captions (owner, Dec 8): the hook/title line FIRST, then `trust_line.TRUST_SHORT`
+   as the second paragraph, so the feed shows the hook and the disclosure together (pipeline/post_rules.py).
+   The make_epN_shorts.py builders add it, and `headline_check.py --payload` FAILS a new Short caption without it in the first two paragraphs.
    Episode description templates carry it under `{title}` (see episodes/2026-12-mcallen-health/description_template.md).
    Keep the wording accurate: our numbers come from public records AND news reports.
 2. **On-screen source tags.** Every new long-form timeline sets `"source_tags": true` (alongside `"lively": true`).
    The block's `credit` ("Source: ...") then shows as a SOURCE pill at the top of each stat/list/timeline card, on
    screen from the card's first frame, instead of the small corner line. Blocks that mix a card with photos keep the
    corner line. Shorts keep their own source line under the captions (unchanged). First used on Ep15.
+
+
+## Engagement (owner, Dec 8, 2026: "make those changes")
+Numbers behind it (Nov 15-Dec 8): TikTok median ~300-600 views with breakouts of 10K-27K (bankruptcies, "SpaceX warns it
+could leave", a $4B AI campus with no tax breaks, a ship channel deeper than Houston's); Instagram Reels median ~110 views,
+~50% skip in 3 s, 2 comments across 80 Reels; YouTube long-form 6-200 views; the only real-footage Short was our best on YouTube.
+1. **Both audiences.** See "Audience and angle". Abstract data Shorts (vacancy %, acreage) and checklists underperform:
+   at most one builder/lender checklist Short per episode, and frame data as what it means for people here.
+2. **First 2 seconds.** Hook narration and hook text lead with the tension or stakes (a named player, a change, a number
+   that matters to residents), not with setup. The on-screen hook is visible from frame one.
+3. **End on a question** residents or investors can answer from their own experience (neutral, never a leading or political
+   question, never asks people to share personal health, money or immigration details). Two forms:
+   - on screen: short config `"question"` (<= ~36 characters), drawn over the top of the video band for the last 5 s;
+   - caption: `QUESTIONS = {name: text}` in the builder, inserted before the YouTube link by post_rules.
+4. **Instagram only at 12:20, 18:20 and 22:20** (post_rules drops it from other slots). Facebook and YouTube keep all six.
+5. **Comments.** Replies must come from the channel within the first hour where possible.
+   - YouTube: Claude can reply through vidIQ once the owner connects the RGV News channel to vidIQ with owner access.
+     vidIQ requires the owner to approve the exact reply text for each reply: Claude drafts, owner approves, Claude posts.
+   - TikTok, Instagram, Facebook: no reply tool. Claude can read TikTok/Instagram comments through vidIQ (paid credits)
+     and drafts replies for the owner to paste.
+   - Reply rules: factual, short, sourced (point to the description), neutral, thank corrections and fix real errors fast;
+     don't argue, don't engage insults, never share or ask for personal information.
+6. **Spanish:** not on this channel. A separate Spanish-language channel is a possible later project (owner, Dec 8).

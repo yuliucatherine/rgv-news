@@ -2,7 +2,7 @@
 claims.md. Usage: python3 publish/make_extra_shorts.py <ep7_youtube_url> <ep8_youtube_url> <ep9_youtube_url> [--only ep7,ep8]"""
 import json, sys
 import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
-import trust_line
+import trust_line, post_rules
 LINKS = {"ep7": sys.argv[1], "ep8": sys.argv[2], "ep9": sys.argv[3] if len(sys.argv) > 3 and not sys.argv[3].startswith("--") else ""}
 ONLY = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else ["ep7", "ep8", "ep9"]
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = "2026-11-29"
@@ -64,6 +64,7 @@ for ep, n, when, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/extra_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out), "max chars")
 

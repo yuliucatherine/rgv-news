@@ -99,6 +99,10 @@ def main(cfg):
                       box="0x091020@0.55"))   # dark backing keeps captions readable over light footage
     if cfg.get("credit"):
         dts.append(dt(tmp, cfg["credit"], f"{SAFE_R}-tw", VID_Y + 608 - 40, 24, "Medium", "0xE2E8F0", 0, total, border=3))
+    if cfg.get("question"):   # owner Dec 8: end on a question residents/investors can answer; shown over the top of the video band, captions stay visible
+        q = cfg["question"]; qs = fit_size(q, "Black", 46, SAFE_R - SAFE_L - 40)
+        dts.append(dt(tmp, q, "(w-tw)/2", VID_Y + 36, qs, "Black", "0xFFFFFF", max(0, total - 5.0), total,
+                      box="0xF97316@0.92", fade=0.3))
     end = cfg.get("end_text", "Watch the full video on YouTube")
     es = fit_size(end, "Black", 50, SAFE_R - SAFE_L - 40)
     dts.append(dt(tmp, end, "(w-tw)/2", CAP_Y - es // 2, es, "Black", "0xFFFFFF", total - 2.4, total,
@@ -155,6 +159,10 @@ def compose_full(cfg, tl, blocks, sub, caps, total, tmp, out, base):
         cs = min(fit_size(l, "Medium", 24, SAFE_R - SAFE_L) for l in lines)
         for k, l in enumerate(lines):
             dts.append(dt(tmp, l, "(w-tw)/2", FCAP_Y + 76 + k * (cs + 10), cs, "Medium", "0xE2E8F0", 0, total, border=3))
+    if cfg.get("question"):
+        q = cfg["question"]; qs = fit_size(q, "Black", 48, SAFE_R - SAFE_L - 40)
+        dts.append(dt(tmp, q, "(w-tw)/2", FIT_Y - qs - 40, qs, "Black", "0xFFFFFF", max(0, total - 5.0), total,
+                      box="0xF97316@0.92", fade=0.3))
     end = cfg.get("end_text", "Watch the full video on YouTube")
     es = fit_size(end, "Black", 52, SAFE_R - SAFE_L - 40)
     dts.append(dt(tmp, end, "(w-tw)/2", FCAP_Y - es // 2, es, "Black", "0xFFFFFF", total - 2.4, total, box="0x091020@0.85", fade=0.3))

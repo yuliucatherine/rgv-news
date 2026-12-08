@@ -3,7 +3,7 @@ Usage: python3 publish/make_ep15_shorts.py <ep15_youtube_url> <slots.json> [r2_d
 slots.json: {"s141_one_in_three": "2026-12-09T18:20:00", ...} (Central). Media on R2 under shorts/<r2_day> and covers/<r2_day>."""
 import json, sys
 import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
-import trust_line
+import trust_line, post_rules
 LINK = sys.argv[1]; SLOTS = json.load(open(sys.argv[2]))
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if len(sys.argv) > 3 else "2026-12-01"
 TAIL = "Narration is AI-generated. Not financial advice."
@@ -59,6 +59,20 @@ S = [
   "Sources: Texas A&M University System; KRGV; Rio Grande Guardian; RGV Business Journal; Texas Tribune.", "Industrial Cinematic",
   ["McAllen", "health care", "hospital", "Texas A&M", "Medicaid", "Texas"], "#McAllen #HealthCare #RealEstate #RioGrandeValley #Texas"),
 ]
+QUESTIONS = {
+ "s141_one_in_three": "Do you or someone in your family work in health care or education in the Valley? Tell us below.",
+ "s142_jobs_4500": "Looking for work in the McAllen area? Has it gotten easier or harder this year? Tell us below.",
+ "s143_am_building": "What should a new health education building in McAllen bring to the Valley? Tell us below.",
+ "s144_hospital_proposed": "Does north McAllen need another hospital? Patients, builders and lenders: tell us below.",
+ "s145_hospital_license": "Following the proposed hospital? What would you want to see before it's real? Tell us below.",
+ "s146_uh_dhr": "Studying medicine or nursing in the Valley? Tell us what would keep you here.",
+ "s147_palmview_er": "Live in Palmview or western Hidalgo County? How far is your nearest ER today? Tell us below.",
+ "s148_medicaid_212k": "What questions do you have about Medicaid funding in the Valley? Tell us below.",
+ "s149_hospital_27m": "Work at a Valley hospital, or lend to one? How are you reading this? Tell us below.",
+ "s150_nurses": "Nurses: what would keep more of you working in the Valley? Tell us below.",
+ "s151_isd_enrollment": "Parents and teachers: are classes smaller at your school than a few years ago? Tell us below.",
+ "s152_built_vs_planned": "What should we add to our McAllen health care watch list? Tell us below."
+}   # owner Dec 8: caption question
 out = []
 for n, title, body, src, track, tags, hashtags in S:
     if n not in SLOTS: continue
@@ -78,6 +92,7 @@ for n, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/ep15_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")
 

@@ -3,7 +3,7 @@ Usage: python3 publish/make_ep12_shorts.py <ep12_youtube_url> <slots.json> [r2_d
 slots.json: {"s105_spi_191m": "2026-12-06T18:20:00", ...} (Central). Media on R2 under shorts/<r2_day> and covers/<r2_day>."""
 import json, sys
 import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
-import trust_line
+import trust_line, post_rules
 LINK = sys.argv[1]; SLOTS = json.load(open(sys.argv[2]))
 R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if len(sys.argv) > 3 else "2026-11-30"
 TAIL = "Narration is AI-generated. Not financial advice."
@@ -78,6 +78,7 @@ for n, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/ep12_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")
 

@@ -16,3 +16,11 @@ When un-drafting any of them, set youtubeData.isAiGeneratedContent true in the s
 Verified with getScheduledPosts Dec 7 09:03 CT: all Dec 7-8 YouTube posts true, no duplicates.
 457886738 -> 457923238 EPISODE 13: description now opens with the trust line (Dec 7 09:23)
 457889482 -> 457924843 EPISODE 14: description now opens with the trust line (Dec 7 09:24)
+
+# Dec 8 (owner): stop TikTok AI toggle (isAigc false); caption keeps a clear AI disclosure in its first lines
+#   (TikTok's rules accept a caption disclosure in place of the toggle). Captions: hook line first, trust line second.
+s98_35_percent_local social Dec 8 18:20: 455896718 -> 460101249 (uuid -2195554297625423989)
+s131_arena_three_times social Dec 8 22:20: 460094588 -> 460101552 (uuid 3782064446960911554; hook first + question added)
+s119_ch11_not_shutdown social Dec 9 18:20: 458610285 -> 460101966 (uuid -7710569957742522666; hook first + question added)
+s132_tirz_explained social Dec 9 14:20: 460095213 -> 460106199 (FB only now: IG dropped, 14:20 not an IG slot; hook first + question)
+s113_twia social Dec 9 10:20: 458714084 -> 460106511 (FB only now: IG dropped, 10:20 not an IG slot; hook first + question)

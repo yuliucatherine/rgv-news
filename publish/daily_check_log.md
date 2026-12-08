@@ -79,3 +79,13 @@
 - publish/ep16_post.json built (Dec 10 17:00, AI label on, trust line, headline check PASS).
 - Shorts s153-s160 QC'd: s156 hook changed to "NORTH SECTION: 2029" and caption title reworded; s160 credit shortened (was clipped). Test payload headline check PASS.
 - To do at the Dec 8 daily check: schedule episode Dec 10 17:00 + Story 17:10; create the Ep16 Shorts task for Dec 10 17:30.
+
+## 2026-12-08 evening: engagement changes (owner: "make those changes", TikTok AI toggle off)
+- Analytics Nov 15-Dec 8 reviewed (TikTok median ~300-600, breakouts 10-27K; IG median ~110, ~50% 3-s skip; YT small). Runbook "Engagement" + "Audience and angle" updated: residents AND investors.
+- New pipeline/post_rules.py in every Shorts builder: hook line first, trust line second; TikTok isAigc false (caption disclosure kept, as TikTok allows);
+  TikTok 18:20/22:20 only; Instagram 12:20/18:20/22:20 only; caption question. headline_check now requires the trust line in the first two paragraphs.
+- On-screen question support in shorts_from_episode.py ("question" in config). Ep15 + Ep16 Shorts re-rendering with questions -> R2 (publish/rerender_q_dec8.log).
+- Updated scheduled posts: s98 (460101249), s131 (460101552), s119 (460101966): TikTok toggle off, hook first (+question on s131/s119);
+  s132 (460106199) and s113 (460106511): Instagram dropped (non-IG slots), hook first, question.
+- Comment replies: YouTube channel isn't connected to vidIQ with owner access (canReply false); vidIQ also out of credits. TikTok/IG/FB have no reply tool.
+- Tasks updated: daily check (labels, engagement, comments step), Ep15 Shorts task (re-render note, new rules).
