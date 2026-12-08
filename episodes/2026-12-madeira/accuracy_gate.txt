@@ -1,14 +1,5 @@
-ACCURACY GATE episodes/2026-12-madeira  post date 2026-12-08  PASS
+ACCURACY GATE episodes/2026-12-madeira  post date 2026-12-09  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n00: status-word ['planned']
-  n01: superlative ['first']
-  n02: status-word ['planned']
-  n03: superlative ['first']
-  n04: time-word ['this summer']
-  n05: status-word ['Planned', 'planned']
   n06: time-word ['Now']
-  n12: status-word ['approved']
-  n12: superlative ['only']
-  n17: superlative ['only']
