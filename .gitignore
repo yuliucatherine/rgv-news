@@ -8,3 +8,4 @@ demo/
 assets/photos/*/dl.log
 publish/logs_rerender_*.txt
 publish/rerender_q_dec8.log
+publish/followup_chip_dec8.log

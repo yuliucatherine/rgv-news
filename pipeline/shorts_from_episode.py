@@ -85,7 +85,7 @@ def main(cfg):
     chip = "RGV NEWS"
     dts.append(f"drawbox=x={SAFE_L}:y={SAFE_TOP + 8}:w=196:h=52:color=0xF97316@1:t=fill")
     dts.append(dt(tmp, chip, SAFE_L + 20, SAFE_TOP + 20, 30, "Black", "0x091020"))
-    dts.append(dt(tmp, cfg.get("chip_sub", "INVESTOR BRIEF"), SAFE_L + 216, SAFE_TOP + 20, 28, "Bold", "0xF1F5F9"))
+    dts.append(dt(tmp, cfg.get("chip_sub", "VALLEY BRIEF"), SAFE_L + 216, SAFE_TOP + 20, 28, "Bold", "0xF1F5F9"))
     y = SAFE_TOP + 92
     for line in cfg["hook"]:
         orange = line.startswith("*") and line.endswith("*"); txt = line.strip("*")

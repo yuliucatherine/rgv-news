@@ -34,7 +34,7 @@ def main(cfg, out, frac=0.35):
     x0, y = 80, 360
     d.rectangle([x0, y, x0 + 230, y + 60], fill=ORANGE)
     d.text((x0 + 22, y + 10), "RGV NEWS", font=F("Black", 36), fill=NAVY)
-    d.text((x0 + 252, y + 12), "INVESTOR BRIEF", font=F("Bold", 32), fill=SUB)
+    d.text((x0 + 252, y + 12), "VALLEY BRIEF", font=F("Bold", 32), fill=SUB)
     y += 100
     for line in cfg["hook"]:
         orange = line.startswith("*") and line.endswith("*"); txt = line.strip("*")
