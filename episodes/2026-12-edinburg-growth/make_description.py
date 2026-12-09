@@ -1,15 +1,16 @@
-"""Fills description_template.md from demo/ep16/episode16_meta.json and the photos the timeline actually uses -> description.md"""
+"""Fills description_template.md from demo/ep16v2/episode16_meta.json and the photos the timeline actually uses -> description.md"""
 import json, os, re
 D = os.path.dirname(os.path.abspath(__file__))
 TITLE = open(os.path.join(D, "title.txt")).read().strip() if os.path.exists(os.path.join(D, "title.txt")) else "TITLE"
-meta = json.load(open("demo/ep16/episode16_meta.json"))
+meta = json.load(open("demo/ep16v2/episode16_meta.json"))
 ch = "\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in meta["chapters"])
 tl = json.load(open(os.path.join(D, "timeline.json")))
 used = []
 for b in tl["blocks"]:
     for v in b["visuals"]:
-        p = v.get("image", "")
-        if "/aerial/" not in p and p and p not in used: used.append(p)
+        bg = (v.get("card") or {}).get("bg")
+        for p in (v.get("image", ""), bg if isinstance(bg, str) else ""):   # card backgrounds count too (Dec 9 refresh)
+            if p and "/aerial/" not in p and p not in used: used.append(p)
 cred = {}
 for p in used:
     cj = os.path.join(os.path.dirname(p), "credits.json"); cred.update(json.load(open(cj)))
