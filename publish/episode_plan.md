@@ -23,3 +23,6 @@ No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LN
 - Per-episode pages: video embed, full script as text, every source linked (built from narration.json, claims.md, description.md).
 - Public corrections page (e.g. the Dec 8 Patel-term fix); topic pages (Starbase, water, housing, trucking); newsletter sign-up.
 - Hosting: Cloudflare Pages (free; we already use Cloudflare R2), domain ~$10-15/yr. Generate pages automatically after each episode.
+
+## Viewer-question leads
+- Dec 9: TikTok viewer (desal Short) asked how the SPI desal plant would affect the Laguna Madre. Sources conflict on where the brine goes: MyRGV Jun 25 2026 says offshore intake and discharge; HyperSinc says Laguna Madre or Gulf, to be settled in review. Answer when RGV Desal files with TCEQ (Short or segment: intake, brine outfall, pipeline route across the Laguna).
