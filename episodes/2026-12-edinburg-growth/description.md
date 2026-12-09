@@ -20,7 +20,14 @@ SOURCES
 - Rio Grande Guardian (Nov 26, 2025): TxDOT engineer: New relief routes, upgrades needed as Valley traffic surges (SH 68 north: anticipated start 2029)
 
 VISUALS
-Aerial photos: USGS The National Map (public domain). 3D flyover from north Edinburg toward downtown over USGS imagery (elevation: AWS Terrain Tiles) by RGV News. Project sites and the SH 68 route are not shown.
+Photos (Wikimedia Commons):
+- Edinburg City Hall plaza: Mig Esc, CC BY 3.0
+- Edinburg City Hall: Mig Esc, CC BY 3.0
+- Old Hidalgo County Jail, downtown Edinburg: Larry D. Moore, CC BY 4.0
+- UTRGV Medical Education Building, Edinburg: MrAlexGarrido, CC BY-SA 4.0
+- Edinburg: Mig Esc, CC BY 3.0
+- UTRGV Library, Edinburg: MrAlexGarrido, CC BY-SA 4.0
+3D map by RGV News: Edinburg's main roads from U.S. Census TIGER/Line over stylized USGS imagery (elevation: AWS Terrain Tiles). 3D view of the UTRGV Edinburg campus over USGS The National Map imagery (public domain). Project sites, the planned research center and the SH 68 route are not shown.
 
 MUSIC
 "Rising Tide", "Inspired", "I Can Feel it Coming", "Unanswered Questions" and "Deliberate Thought" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

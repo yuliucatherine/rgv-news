@@ -10,14 +10,14 @@ for b in tl["blocks"]:
     for v in b["visuals"]:
         bg = (v.get("card") or {}).get("bg")
         for p in (v.get("image", ""), bg if isinstance(bg, str) else ""):   # card backgrounds count too (Dec 9 refresh)
-            if p and "/aerial/" not in p and p not in used: used.append(p)
+            if p and "/aerial/" not in p and not p.startswith("demo/") and p not in used: used.append(p)   # demo/ = our own Blender frames
 cred = {}
 for p in used:
     cj = os.path.join(os.path.dirname(p), "credits.json"); cred.update(json.load(open(cj)))
 lines = []
 for p in used:
     c = cred[os.path.splitext(os.path.basename(p))[0]]
-    name = c.get("title") or re.sub(r"\s*\(\d{6,}\)", "", os.path.splitext(c["file"])[0])
+    name = c.get("title") or c.get("place") or re.sub(r"\s*\(\d{6,}\)", "", os.path.splitext(c["file"])[0])
     lines.append(f"- {name}: {c['artist']}, {c['license']}")
 NAMES = {"Crusade_Heavy_Industry": "Crusade - Heavy Industry"}
 music = [NAMES.get(os.path.basename(s["track"])[:-4], os.path.basename(s["track"])[:-4].replace("_", " ")) for s in tl["music"]["segments"]]

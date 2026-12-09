@@ -40,7 +40,10 @@ def BGP(name, mode="side", focus=(0.5, 0.5)):
 
 
 def BGV(video, t, mode="side", footer=None):
-    d = {"bg": {"video": video, "t": t}, "bg_mode": mode}
+    """Card background from a Blender shot: the raw render frame at video time t (no 2D labels baked in).
+    The smoothed shots run 24 s from 288 frames, so frame = t * 12."""
+    fdir = {RMAP: f"{E2}/roadmap", UTO: f"{E2}/utrgv"}[video]
+    d = {"bg": f"{fdir}/f{max(1, min(288, round(t * 12))):04d}.png", "bg_mode": mode}
     if footer: d["footer"] = footer
     return d
 
@@ -107,8 +110,8 @@ B = [
                             "Studying: brackish groundwater desalination",
                             "Also: water reclamation",
                             "Site and cost: not announced"], accent="blue", **BGP("g_city_hall", focus=(0.6, 0.5)))], credit=SOTC),
-    N("n10", [bars("WASTEWATER CAPACITY (MILLION GAL/DAY)", [["Today", 12.3, "12.3"], ["After ~$33M expansion", 13.5, "13.5"]],
-                   accent="teal", note="City capital plan: ~$275M over the next few years", **BGV(RMAP, 20.5, "full", footer=RF))], credit=SOTC),
+    N("n10", [bars("WASTEWATER CAPACITY", [["Today", 12.3, "12.3"], ["After ~$33M expansion", 13.5, "13.5"]],
+                   accent="teal", note="Million gallons a day. City capital plan: ~$275M over the next few years", **BGV(RMAP, 20.5, "full", footer=RF))], credit=SOTC),
     N("n11", [V(RMAP, 16.0, None, w=0.4),
               tl("STATE HIGHWAY 68 (~22 MILES)", [["2026", "start, per TxDOT in 2023"], ["2029", "north section, per Nov 2025"]], w=0.6,
                  **BGV(RMAP, 23.8, "full", footer="SH 68 route not shown · " + RF))], credit=SH68),
@@ -126,7 +129,7 @@ B = [
                                      "SH 68 letting date",
                                      "UTRGV research center timeline",
                                      "Next subdivision and permit counts"], **BGP("g_utrgv_library"))], credit=ALL),
-    N("n16", [V(RMAP, 15.5, 8.0)], pad=[0.3, 1.5]),
+    N("n16", [V(UTO, 15.0, 8.0)], pad=[0.3, 1.5]),
 ]
 
 for b in B:

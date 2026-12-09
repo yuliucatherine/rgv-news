@@ -82,25 +82,36 @@ def text_w(spec, m=160):
 
 
 def draw_bars(d, spec, acc, prog_title, progs, m=160):
-    """Bar chart card: {"type": "bars", "title": ..., "rows": [[label, value, "display"], ...], "unit_note": ...}.
-    progs: 0..1 per row (bar growth and number count-up); value display counts up when it's a plain number."""
-    d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK + (int(255 * prog_title),))
+    """Bar chart card: {"type": "bars", "title": ..., "rows": [[label, value, "display"], ...], "note": ...}.
+    progs: 0..1 per row (bar growth). The exact figure is shown from the row's first frame (owner rule: no on-screen
+    number may ever be wrong, so no count-up that a short card could cut off mid-way)."""
+    ft = 84
+    while ft > 52 and d.textlength(spec["title"], font=F("Black", ft)) > W - 2 * m: ft -= 4
+    d.text((m, 200 + (84 - ft) // 2), spec["title"], font=F("Black", ft), fill=INK + (int(255 * prog_title),))
     d.rectangle([m, 320, m + 140, 328], fill=acc + (int(255 * prog_title),))
     rows = spec["rows"]; vmax = max(r[1] for r in rows) or 1
-    x0 = m + 560; x1 = W - m - 260; y = 420; gap = min(150, int(520 / max(1, len(rows))))
+    x0 = m + 560; x1 = W - m - 260; y = 420; gap = min(150, int(400 / max(1, len(rows))))
     for i, (label, val, disp) in enumerate(rows):
         p = max(0.0, min(1.0, progs[i])); e = 1 - (1 - p) ** 3
         if p <= 0: y += gap; continue
-        a = int(255 * min(1.0, p * 3))
+        a = int(255 * min(1.0, p * 4))
         col = acc if i == len(rows) - 1 else (148, 163, 184)
         d.text((m, y + 10), label, font=F("SemiBold", 46), fill=INK + (a,))
         bw = (x1 - x0) * (val / vmax) * e
         d.rounded_rectangle([x0, y + 6, x0 + max(12, bw), y + 66], 12, fill=col + (a,))
-        txt = disp
-        if p < 1 and re.fullmatch(r"[\d,]+", disp): txt = f"{int(round(val * e)):,}"
-        d.text((x0 + max(12, bw) + 24, y + 4), txt, font=F("Black", 56), fill=INK + (a,))
+        d.text((x0 + max(12, bw) + 24, y + 4), disp, font=F("Black", 56), fill=INK + (a,))
         y += gap
-    if spec.get("note"): d.text((m, H - 150), spec["note"], font=F("Medium", 34), fill=SUB + (int(255 * prog_title),))
+    if spec.get("note"):
+        d.text((m, 420 + gap * len(rows) + 20), spec["note"], font=F("Medium", 36), fill=SUB + (int(255 * prog_title),))
+
+
+def list_font(d, spec, tw, m=160):
+    """List item font/spacing that keeps the last line above the caption zone (y < 860)."""
+    for sz, lh, gap in ((54, 70, 34), (48, 62, 28), (44, 56, 22)):
+        y = 400
+        for b in spec["items"]: y += lh * len(wrap(d, b, F("SemiBold", sz), tw - 80)) + gap
+        if y - gap <= 860: return sz, lh, gap
+    return 44, 56, 22
 
 
 def wrap(dr, text, fnt, maxw):
@@ -152,11 +163,11 @@ def make_card(spec, path):
     elif kind == "list":
         d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK)
         d.rectangle([m, 320, m + 140, 328], fill=acc)
-        f = F("SemiBold", 54); y = 400
+        sz, lh, gp = list_font(d, spec, tw, m); f = F("SemiBold", sz); y = 400
         for b in spec["items"]:
             d.rounded_rectangle([m, y + 16, m + 26, y + 42], 6, fill=acc)
-            for l in wrap(d, b, f, tw - 80): d.text((m + 60, y), l, font=f, fill=INK); y += 70
-            y += 34
+            for l in wrap(d, b, f, tw - 80): d.text((m + 60, y), l, font=f, fill=INK); y += lh
+            y += gp
     elif kind == "stat":
         d.text((m, 250), spec.get("label", "").upper(), font=F("Bold", 44), fill=acc)
         sz = 230   # shrink long figures (e.g. "$1,373 → $1,570") so they never run off the right edge

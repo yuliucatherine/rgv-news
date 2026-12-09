@@ -72,12 +72,12 @@ def card_layers(L, spec):
     if kind == "list":
         d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK)
         d.rectangle([m, 320, m + 140, 328], fill=acc)
-        f = F("SemiBold", 54); y = 400
+        sz, lh, gp = L.list_font(d, spec, tw, m); f = F("SemiBold", sz); y = 400
         for b in spec["items"]:
             im, dd = new()
             dd.rounded_rectangle([m, y + 16, m + 26, y + 42], 6, fill=acc)
-            for l in wrap(dd, b, f, tw - 80): dd.text((m + 60, y), l, font=f, fill=INK); y += 70
-            y += 34; layers.append((im, b))
+            for l in wrap(dd, b, f, tw - 80): dd.text((m + 60, y), l, font=f, fill=INK); y += lh
+            y += gp; layers.append((im, b))
     elif kind == "stat":
         d.text((m, 250), spec.get("label", "").upper(), font=F("Bold", 44), fill=acc)
         sz = 230
@@ -129,13 +129,14 @@ def animated_bars(L, spec, alloc, tmp, tag, narr_text, nd, pad0, t0):
     base = L.card_base(spec, acc).convert("RGBA"); L.source_tag(ImageDraw.Draw(base, "RGBA"), spec, acc)
     rows = spec["rows"]
     times = reveal_times([f"{r[0]} {r[2]}" for r in rows], narr_text or "", nd, pad0, t0, alloc, first=0.7)
+    times = [min(t, max(0.3, alloc - 1.6 - 0.4 * (len(rows) - 1 - i))) for i, t in enumerate(times)]   # every row fully drawn well before the card ends
     out = os.path.join(tmp, f"lv_{tag}.mp4"); n = int(alloc * fps) + 1
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(fps), "-i", "-", "-vf", f"fps={L.FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
                            "-crf", "18", "-t", f"{alloc:.3f}", out], stdin=subprocess.PIPE)
     for i in range(n):
         t = i / fps; fr = base.copy(); d = ImageDraw.Draw(fr, "RGBA")
-        L.draw_bars(d, spec, acc, min(1.0, t / 0.4), [(t - T) / 0.9 for T in times])
+        L.draw_bars(d, spec, acc, min(1.0, t / 0.4), [(t - T) / 0.7 for T in times])
         pr.stdin.write(fr.convert("RGB").tobytes())
     pr.stdin.close(); pr.wait()
     return out, times

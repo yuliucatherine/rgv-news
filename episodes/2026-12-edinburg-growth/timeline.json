@@ -64,10 +64,7 @@
       ],
       "accent": "orange",
       "note": "Proposed lots are plans, not finished homes",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 23.0
-      },
+      "bg": "demo/ep16v2/roadmap/f0276.png",
       "bg_mode": "full"
      },
      "weight": 0.45
@@ -225,10 +222,7 @@
        "Commercial permit value: +110% vs 2024"
       ],
       "accent": "teal",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 21.5
-      },
+      "bg": "demo/ep16v2/roadmap/f0258.png",
       "bg_mode": "side",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
      },
@@ -282,10 +276,7 @@
       "tag": "PART 2",
       "title": "THE PIPELINE",
       "accent": "orange",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 19.0
-      },
+      "bg": "demo/ep16v2/roadmap/f0228.png",
       "bg_mode": "full"
      },
      "weight": 1.0
@@ -318,10 +309,7 @@
       ],
       "accent": "orange",
       "note": "Lots: 867 recorded in 2025 → 1,631 proposed by April",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 22.5
-      },
+      "bg": "demo/ep16v2/roadmap/f0270.png",
       "bg_mode": "full"
      },
      "weight": 0.62
@@ -353,10 +341,7 @@
        "Not the same as finished homes"
       ],
       "accent": "teal",
-      "bg": {
-       "video": "demo/ep16v2/v_utrgv_s.mp4",
-       "t": 7.0
-      },
+      "bg": "demo/ep16v2/utrgv/f0084.png",
       "bg_mode": "side",
       "footer": "Edinburg · Imagery: USGS The National Map"
      },
@@ -467,7 +452,7 @@
     {
      "card": {
       "type": "bars",
-      "title": "WASTEWATER CAPACITY (MILLION GAL/DAY)",
+      "title": "WASTEWATER CAPACITY",
       "rows": [
        [
         "Today",
@@ -481,11 +466,8 @@
        ]
       ],
       "accent": "teal",
-      "note": "City capital plan: ~$275M over the next few years",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 20.5
-      },
+      "note": "Million gallons a day. City capital plan: ~$275M over the next few years",
+      "bg": "demo/ep16v2/roadmap/f0246.png",
       "bg_mode": "full",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
      },
@@ -522,10 +504,7 @@
        ]
       ],
       "accent": "orange",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 23.8
-      },
+      "bg": "demo/ep16v2/roadmap/f0286.png",
       "bg_mode": "full",
       "footer": "SH 68 route not shown · Roads: U.S. Census TIGER/Line · stylized USGS imagery"
      },
@@ -579,10 +558,7 @@
        "Check water and sewer capacity for your phase"
       ],
       "accent": "orange",
-      "bg": {
-       "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 18.5
-      },
+      "bg": "demo/ep16v2/roadmap/f0222.png",
       "bg_mode": "side",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
      },
@@ -640,10 +616,7 @@
        "No timeline, no underwriting credit"
       ],
       "accent": "blue",
-      "bg": {
-       "video": "demo/ep16v2/v_utrgv_s.mp4",
-       "t": 18.0
-      },
+      "bg": "demo/ep16v2/utrgv/f0216.png",
       "bg_mode": "side",
       "footer": "Edinburg · Imagery: USGS The National Map"
      },
@@ -693,8 +666,8 @@
    "narr": "n16",
    "visuals": [
     {
-     "video": "demo/ep16v2/v_roadmap_s.mp4",
-     "ss": 15.5,
+     "video": "demo/ep16v2/v_utrgv_s.mp4",
+     "ss": 15.0,
      "weight": 1.0,
      "len": 8.0
     }
