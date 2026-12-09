@@ -109,3 +109,9 @@
 - Left open: Dec 9 16:20 and Dec 10 14:20 (candidates needed more re-checks). Dec 9 22:20 for the Ep15 Shorts task.
 - Ep16 (Dec 10): visual refresh v2 building (renders + build chain); schedule after QC tonight. Ep17 (Dec 11): after the Dec 9 hearing.
 - Comments: vidIQ out of credits and YouTube channel not connected with owner access; skipped.
+
+## Dec 9 (06:30 UTC) — Ep16 Shorts on R2
+- Container restart interrupted the s153–s160 re-render at s155; resumed from s155 (demo/ep16v2/shorts_resume.sh).
+- All 8 Shorts + covers rendered and verified on R2 (MD5 = ETag) under shorts/ and covers/2026-12-07/ — see publish/ep16_shorts_r2.log.
+- Spot-checked s153 and s158: new hooks (campus orbit, road-map flyover), exact figures, end question box OK.
+- Ready for the Dec 10 17:30 CT Shorts task (trig_01HmRcY8fmTd6kSkk3WSLztp).
