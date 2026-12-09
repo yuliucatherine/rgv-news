@@ -1,5 +1,5 @@
-ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-09  PASS
+ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-10  PASS
 
+WARN n05 repeats much of the hook h08 (10 shared phrases, e.g. '2025 from sixty two'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n13: superlative ['ever']

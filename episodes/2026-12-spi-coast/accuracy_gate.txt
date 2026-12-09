@@ -2,5 +2,4 @@ ACCURACY GATE episodes/2026-12-spi-coast  post date 2026-12-09  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n11: superlative ['first']
-  n15: time-word ['now']
+  n16: superlative ['first']
