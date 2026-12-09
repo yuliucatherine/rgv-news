@@ -42,7 +42,7 @@
    "visuals": [
     {
      "video": "demo/ep16v2/v_roadmap_s.mp4",
-     "ss": 0,
+     "ss": 6.0,
      "weight": 0.55,
      "len": 7.5
     },
@@ -66,7 +66,7 @@
       "note": "Proposed lots are plans, not finished homes",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 11.5
+       "t": 23.0
       },
       "bg_mode": "full"
      },
@@ -227,7 +227,7 @@
       "accent": "teal",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 9.0
+       "t": 21.5
       },
       "bg_mode": "side",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
@@ -284,7 +284,7 @@
       "accent": "orange",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 6.0
+       "t": 19.0
       },
       "bg_mode": "full"
      },
@@ -320,7 +320,7 @@
       "note": "Lots: 867 recorded in 2025 → 1,631 proposed by April",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 10.5
+       "t": 22.5
       },
       "bg_mode": "full"
      },
@@ -328,7 +328,7 @@
     },
     {
      "video": "demo/ep16v2/v_roadmap_s.mp4",
-     "ss": 4.0,
+     "ss": 13.0,
      "weight": 0.38
     }
    ],
@@ -355,7 +355,7 @@
       "accent": "teal",
       "bg": {
        "video": "demo/ep16v2/v_utrgv_s.mp4",
-       "t": 2.0
+       "t": 7.0
       },
       "bg_mode": "side",
       "footer": "Edinburg · Imagery: USGS The National Map"
@@ -375,7 +375,7 @@
    "visuals": [
     {
      "video": "demo/ep16v2/v_utrgv_s.mp4",
-     "ss": 5.0,
+     "ss": 12.0,
      "weight": 0.45
     },
     {
@@ -484,7 +484,7 @@
       "note": "City capital plan: ~$275M over the next few years",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 7.5
+       "t": 20.5
       },
       "bg_mode": "full",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
@@ -504,7 +504,7 @@
    "visuals": [
     {
      "video": "demo/ep16v2/v_roadmap_s.mp4",
-     "ss": 3.0,
+     "ss": 16.0,
      "weight": 0.4
     },
     {
@@ -524,7 +524,7 @@
       "accent": "orange",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 12.0
+       "t": 23.8
       },
       "bg_mode": "full",
       "footer": "SH 68 route not shown · Roads: U.S. Census TIGER/Line · stylized USGS imagery"
@@ -581,7 +581,7 @@
       "accent": "orange",
       "bg": {
        "video": "demo/ep16v2/v_roadmap_s.mp4",
-       "t": 2.5
+       "t": 18.5
       },
       "bg_mode": "side",
       "footer": "Roads: U.S. Census TIGER/Line · stylized USGS imagery"
@@ -642,7 +642,7 @@
       "accent": "blue",
       "bg": {
        "video": "demo/ep16v2/v_utrgv_s.mp4",
-       "t": 9.0
+       "t": 18.0
       },
       "bg_mode": "side",
       "footer": "Edinburg · Imagery: USGS The National Map"
@@ -694,7 +694,7 @@
    "visuals": [
     {
      "video": "demo/ep16v2/v_roadmap_s.mp4",
-     "ss": 4.0,
+     "ss": 15.5,
      "weight": 1.0,
      "len": 8.0
     }
