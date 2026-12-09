@@ -89,3 +89,11 @@
   s132 (460106199) and s113 (460106511): Instagram dropped (non-IG slots), hook first, question.
 - Comment replies: YouTube channel isn't connected to vidIQ with owner access (canReply false); vidIQ also out of credits. TikTok/IG/FB have no reply tool.
 - Tasks updated: daily check (labels, engagement, comments step), Ep15 Shorts task (re-render note, new rules).
+
+## 2026-12-08 19:05 CT: TikTok full-layout test result (Metricool; lifetime totals, no 24-h split available)
+- Only 2 of 3 full-layout posts ran: s67 (Dec 6 22:20) was parked as a draft in the Dec 6 variety moves.
+- Full layout: s66 refinery (Dec 6 18:20) 1,380 views / 69 likes (5.0%); s83 SpaceX power (Dec 7 18:20) 501 / 26 (5.2%).
+- Letterbox evenings, lifetime now: Interstates 1,035 / 42 (4.1%); 3 corridors 872 / 13 (1.5%); USMCA 525 / 24 (4.6%);
+  for context LNG summary (Dec 5 22:20) 2,107 / 81 (3.8%); SPI causeway (Dec 6 22:20, letterbox) 5,587 / 138 (2.5%).
+- Read: views in the same range (topic matters more than layout); like rate a little higher on full layout. Two posts is too few.
+- Recommendation: keep testing for a week (full layout on alternate evening TikToks), then decide. Watch-time metrics come back empty from Metricool.
