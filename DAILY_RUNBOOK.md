@@ -517,3 +517,28 @@ could leave", a $4B AI campus with no tax breaks, a ship channel deeper than Hou
    - Reply rules: factual, short, sourced (point to the description), neutral, thank corrections and fix real errors fast;
      don't argue, don't engage insults, never share or ask for personal information.
 6. **Spanish:** not on this channel. A separate Spanish-language channel is a possible later project (owner, Dec 8).
+
+## Visual refresh (owner, Dec 9, 2026: "update the pictures and blender animations and clips again")
+The owner found three things stale: straight-down satellite stills, look-alike golden-hour flyovers, and identical navy
+cards. From Ep16 on:
+1. **Pictures: ground level first.** At most 1-2 top-down USGS stills per episode. Search Wikimedia Commons through its
+   API (generator=search, prop=imageinfo|extmetadata; pause 4 s between calls, back off on 429) and keep only CC0, public
+   domain, CC BY or CC BY-SA JPEGs, landscape, >= 1600 px. Download the **1920px thumbnail** (Commons refuses bulk
+   originals). Save to assets/photos/<ep>/ground/ with credits.json ("<place> · Photo: <author>, <license>"), show
+   that credit on screen, and label a photo only with what its file description supports (never call an existing
+   building a planned project; say "Pictured: existing ...").
+2. **Blender: two shots per episode in two different styles, none used in the previous 3 episodes.** Menu
+   (log the style in episode_plan.md):
+   - *Road map*: `imagery_duotone` navy map + glowing roads that draw themselves (Census TIGER roads via geopandas,
+     e.g. data/tiger_48215), slow high orbit, labels from 45%. Never draw an unconfirmed route (SH 68 etc.).
+   - *Morning orbit*: low orbit with cool morning light and light depth of field over a small high-detail terrain
+     (terrain_fetch zoom 15 + aligned aerial_fetch texture_hi; check the 50/50 blend).
+   - *Golden-hour flyover* (the old default): at most every third episode.
+   - New styles welcome (night palette, split-screen then/now, animated boundaries from official GIS).
+   OpenStreetMap's Overpass API doesn't respond from the container: no 3D buildings from OSM.
+3. **Cards: on pictures, not flat navy.** Card specs take `"bg"` (photo path, or {"video": path, "t": s} for a
+   Blender still), `"bg_mode"` ("side": text left, picture right; "full": darkened everywhere), `"bg_focus"` and
+   `"footer"` (the photo credit). Use `"type": "bars"` for any before/after or A-vs-B numbers (bars grow and count up
+   as the narrator reaches each row). Aim for no more than 3 plain navy cards per episode. Short hooks use a ground
+   photo or a Blender clip, not a satellite still.
+First used on Ep16 (episodes/2026-12-edinburg-growth/make_timeline.py; v1 kept as make_timeline_v1.py).

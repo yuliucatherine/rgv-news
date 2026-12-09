@@ -44,6 +44,65 @@ def card_bg(accent=ORANGE):
     return im
 
 
+def card_base(spec, accent=ORANGE):
+    """Card background (Dec 9, 2026 refresh, owner: cards looked the same every time). With "bg" (a photo path, or
+    {"video": path, "t": seconds} for a Blender/flyover still) the card sits on that picture, darkened on the text side;
+    without it, the classic navy gradient. "bg_mode": "side" (default; text left, picture clear on the right) or "full"."""
+    bg = spec.get("bg")
+    if not bg: return card_bg(accent)
+    if isinstance(bg, dict):
+        fr = os.path.join(os.path.dirname(os.path.abspath(bg["video"])), f"_still_{os.path.basename(bg['video'])}_{bg.get('t', 1.0)}.png")
+        if not os.path.exists(fr):
+            run("ffmpeg", "-y", "-loglevel", "error", "-ss", bg.get("t", 1.0), "-i", bg["video"], "-frames:v", "1", fr)
+        src = Image.open(fr)
+    else:
+        src = Image.open(bg)
+    src = src.convert("RGB"); sw, sh = src.size; s_ = max(W / sw, H / sh)
+    src = src.resize((int(sw * s_ + 1), int(sh * s_ + 1)), Image.LANCZOS)
+    fx, fy = spec.get("bg_focus", [0.5, 0.5])
+    x0 = int((src.width - W) * fx); y0 = int((src.height - H) * fy)
+    arr = np.asarray(src.crop((x0, y0, x0 + W, y0 + H))).astype(np.float32)
+    xx = np.linspace(0, 1, W)[None, :, None]; yy = np.linspace(0, 1, H)[:, None, None]
+    if spec.get("bg_mode", "side") == "full" or spec["type"] in ("timeline", "bars"):
+        a = np.full((1, W, 1), 0.8, np.float32)
+    else:
+        a = np.clip(0.95 - np.clip((xx - 0.42) / 0.5, 0, 1) * 0.7, 0.25, 0.95)
+    a = np.clip(a + 0.25 * np.clip((yy - 0.8) / 0.2, 0, 1) + 0.15 * np.clip((0.12 - yy) / 0.12, 0, 1), 0, 0.97)
+    arr = arr * (1 - a) + np.array(NAVY, np.float32) * a
+    im = Image.fromarray(arr.clip(0, 255).astype(np.uint8)); dr = ImageDraw.Draw(im, "RGBA")
+    dr.rectangle([0, 0, 10, H], fill=accent + (255,))   # accent edge
+    return im
+
+
+def text_w(spec, m=160):
+    """Text column width: narrower on side-mode photo cards so the picture stays visible on the right."""
+    if spec.get("bg") and spec.get("bg_mode", "side") == "side" and spec["type"] not in ("timeline", "bars"):
+        return int(W * 0.56) - m
+    return W - 2 * m
+
+
+def draw_bars(d, spec, acc, prog_title, progs, m=160):
+    """Bar chart card: {"type": "bars", "title": ..., "rows": [[label, value, "display"], ...], "unit_note": ...}.
+    progs: 0..1 per row (bar growth and number count-up); value display counts up when it's a plain number."""
+    d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK + (int(255 * prog_title),))
+    d.rectangle([m, 320, m + 140, 328], fill=acc + (int(255 * prog_title),))
+    rows = spec["rows"]; vmax = max(r[1] for r in rows) or 1
+    x0 = m + 560; x1 = W - m - 260; y = 420; gap = min(150, int(520 / max(1, len(rows))))
+    for i, (label, val, disp) in enumerate(rows):
+        p = max(0.0, min(1.0, progs[i])); e = 1 - (1 - p) ** 3
+        if p <= 0: y += gap; continue
+        a = int(255 * min(1.0, p * 3))
+        col = acc if i == len(rows) - 1 else (148, 163, 184)
+        d.text((m, y + 10), label, font=F("SemiBold", 46), fill=INK + (a,))
+        bw = (x1 - x0) * (val / vmax) * e
+        d.rounded_rectangle([x0, y + 6, x0 + max(12, bw), y + 66], 12, fill=col + (a,))
+        txt = disp
+        if p < 1 and re.fullmatch(r"[\d,]+", disp): txt = f"{int(round(val * e)):,}"
+        d.text((x0 + max(12, bw) + 24, y + 4), txt, font=F("Black", 56), fill=INK + (a,))
+        y += gap
+    if spec.get("note"): d.text((m, H - 150), spec["note"], font=F("Medium", 34), fill=SUB + (int(255 * prog_title),))
+
+
 def wrap(dr, text, fnt, maxw):
     out = []
     for para in text.split("\n"):
@@ -60,7 +119,7 @@ def source_tag(d, spec, acc):
     """Prominent source line at the top of a data card (timeline flag "source_tags", owner Dec 7, 2026: viewers
     who see the AI label should see right away where every number comes from). Pill + text, shrunk to fit."""
     src = spec.get("source")
-    if not src or spec["type"] not in ("stat", "list", "timeline"): return
+    if not src or spec["type"] not in ("stat", "list", "timeline", "bars"): return
     m, y = 160, 92
     fp = F("Black", 26); pw = d.textlength("SOURCE", font=fp) + 36
     d.rounded_rectangle([m, y, m + pw, y + 44], 22, fill=acc)
@@ -72,7 +131,7 @@ def source_tag(d, spec, acc):
 
 def make_card(spec, path):
     kind = spec["type"]; acc = {"orange": ORANGE, "teal": TEAL, "blue": BLUE}.get(spec.get("accent", "orange"), ORANGE)
-    im = card_bg(acc); d = ImageDraw.Draw(im, "RGBA"); m = 160
+    im = card_base(spec, acc); d = ImageDraw.Draw(im, "RGBA"); m = 160; tw = text_w(spec, m)
     if kind == "title":
         d.rounded_rectangle([m, 360, m + 18, 470], 4, fill=ORANGE)
         f = F("Black", 120); y = 340
@@ -96,16 +155,18 @@ def make_card(spec, path):
         f = F("SemiBold", 54); y = 400
         for b in spec["items"]:
             d.rounded_rectangle([m, y + 16, m + 26, y + 42], 6, fill=acc)
-            for l in wrap(d, b, f, W - 2 * m - 80): d.text((m + 60, y), l, font=f, fill=INK); y += 70
+            for l in wrap(d, b, f, tw - 80): d.text((m + 60, y), l, font=f, fill=INK); y += 70
             y += 34
     elif kind == "stat":
         d.text((m, 250), spec.get("label", "").upper(), font=F("Bold", 44), fill=acc)
         sz = 230   # shrink long figures (e.g. "$1,373 → $1,570") so they never run off the right edge
-        while sz > 110 and d.textlength(spec["big"], font=F("Black", sz)) > W - 2 * m: sz -= 6
+        while sz > 110 and d.textlength(spec["big"], font=F("Black", sz)) > tw: sz -= 6
         d.text((m, 310 + (230 - sz) * 0.55), spec["big"], font=F("Black", sz), fill=INK)
         y = 600
         for l in spec.get("lines", []):
-            d.text((m, y), l, font=F("SemiBold", 52), fill=SUB); y += 74
+            for ll_ in wrap(d, l, F("SemiBold", 52), tw): d.text((m, y), ll_, font=F("SemiBold", 52), fill=SUB); y += 74
+    elif kind == "bars":
+        draw_bars(d, spec, acc, 1.0, [1.0] * len(spec["rows"]))
     elif kind == "timeline":
         d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK)
         pts = spec["points"]; x0, x1, yl = m + 230, W - m - 230, 620
@@ -226,7 +287,7 @@ def render_block(k, b, cfg, tmp):
     if cfg.get("source_tags") and b.get("credit"):
         src = re.sub(r"^Sources?:\s*", "", b["credit"])
         for v in vis:
-            if "card" in v and v["card"]["type"] in ("stat", "list", "timeline"):
+            if "card" in v and v["card"]["type"] in ("stat", "list", "timeline", "bars"):
                 v["card"] = dict(v["card"]); v["card"].setdefault("source", src)
         tagged = all("card" in v and v["card"].get("source") for v in vis)
     for j, (v, al) in enumerate(zip(vis, allocs)):

@@ -1,0 +1,65 @@
+{
+ "g_city_hall": {
+  "file": "Edinburg, TX, USA - panoramio - Mig Esc (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edinburg,_TX,_USA_-_panoramio_-_Mig_Esc_(2).jpg",
+  "artist": "Mig Esc",
+  "license": "CC BY 3.0",
+  "place": "Edinburg City Hall",
+  "date": "Taken on 8",
+  "credit": "Edinburg City Hall · Photo: Mig Esc, CC BY 3.0"
+ },
+ "g_city_hall_walk": {
+  "file": "Edinburg, TX, USA - panoramio - Mig Esc (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edinburg,_TX,_USA_-_panoramio_-_Mig_Esc_(4).jpg",
+  "artist": "Mig Esc",
+  "license": "CC BY 3.0",
+  "place": "Edinburg City Hall plaza",
+  "date": "Taken on 8",
+  "credit": "Edinburg City Hall plaza · Photo: Mig Esc, CC BY 3.0"
+ },
+ "g_old_jail": {
+  "file": "Old Hidalgo County Jail Edinburg Texas 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Hidalgo_County_Jail_Edinburg_Texas_2021.jpg",
+  "artist": "Larry D. Moore",
+  "license": "CC BY 4.0",
+  "place": "Old Hidalgo County Jail, downtown Edinburg",
+  "date": "Taken on 2",
+  "credit": "Old Hidalgo County Jail, downtown Edinburg · Photo: Larry D. Moore, CC BY 4.0"
+ },
+ "g_utrgv_med": {
+  "file": "UTRGV Medical Education Education Building, Edinburg Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UTRGV_Medical_Education_Education_Building,_Edinburg_Campus.jpg",
+  "artist": "MrAlexGarrido",
+  "license": "CC BY-SA 4.0",
+  "place": "UTRGV Medical Education Building, Edinburg",
+  "date": "2016-05-25",
+  "credit": "UTRGV Medical Education Building, Edinburg · Photo: MrAlexGarrido, CC BY-SA 4.0"
+ },
+ "g_utrgv_library": {
+  "file": "UTRGV Library, Edinburg Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UTRGV_Library,_Edinburg_Campus.jpg",
+  "artist": "MrAlexGarrido",
+  "license": "CC BY-SA 4.0",
+  "place": "UTRGV Library, Edinburg",
+  "date": "2016-05-25",
+  "credit": "UTRGV Library, Edinburg · Photo: MrAlexGarrido, CC BY-SA 4.0"
+ },
+ "g_utrgv_education": {
+  "file": "UTRGV College of Education Complex, Edinburg Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UTRGV_College_of_Education_Complex,_Edinburg_Campus.jpg",
+  "artist": "MrAlexGarrido",
+  "license": "CC BY-SA 4.0",
+  "place": "UTRGV College of Education, Edinburg",
+  "date": "2016-05-25",
+  "credit": "UTRGV College of Education, Edinburg · Photo: MrAlexGarrido, CC BY-SA 4.0"
+ },
+ "g_gazebo": {
+  "file": "Edinburg, TX, USA - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edinburg,_TX,_USA_-_panoramio.jpg",
+  "artist": "Mig Esc",
+  "license": "CC BY 3.0",
+  "place": "Edinburg",
+  "date": "Taken on 8",
+  "credit": "Edinburg · Photo: Mig Esc, CC BY 3.0"
+ }
+}

@@ -1,6 +1,6 @@
 """Reusable Blender aerial flyover: real elevation draped with real aerial imagery, an optional
 glowing route that draws itself, and named points exported for 2D labels. Options for distinct looks: "sun"
-(elevation/azimuth/energy/color), "world_color", "imagery_tint", "camera.orbit" (one slow arc) and "dof".
+(elevation/azimuth/energy/color), "world_color", "imagery_tint", "imagery_duotone" (stylized map), "camera.orbit" (one slow arc) and "dof".
 Driven by a JSON config (see shots/*.json). Writes PNG frames + labels.json.
 Usage: python3 geo_shot.py <config.json> <frames_dir>      (env ONLY_FRAME=n renders one test frame)
 """
@@ -72,6 +72,10 @@ if cfg.get("nodata_fill") == "mean" and nod.any() and (~nod).any():   # blank im
     im[nod] = im[~nod].mean(0)
 im = im * cfg.get("imagery_gain", 1.08)
 if cfg.get("imagery_tint"): im = im * np.array(cfg["imagery_tint"], np.float32)   # e.g. warm [1.08,0.96,0.82] for golden hour
+if cfg.get("imagery_duotone"):   # stylized map look (Dec 9, 2026): {"dark": [r,g,b], "light": [r,g,b], "lo": 0.15, "hi": 0.85} in 0-255
+    du = cfg["imagery_duotone"]; g = im.mean(-1, keepdims=True) / 255.0
+    g = np.clip((g - du.get("lo", 0.15)) / (du.get("hi", 0.85) - du.get("lo", 0.15)), 0, 1) ** du.get("gamma", 1.0)
+    im = np.array(du["dark"], np.float32) * (1 - g) + np.array(du["light"], np.float32) * g
 Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)).save(proc, quality=92)
 mat = bpy.data.materials.new("terrain"); mat.use_nodes = True
 nt = mat.node_tree; bsdf = nt.nodes["Principled BSDF"]

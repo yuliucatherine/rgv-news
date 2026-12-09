@@ -65,7 +65,7 @@ def card_layers(L, spec):
     F, W, H, wrap = L.F, L.W, L.H, L.wrap
     INK, SUB, NAVY, ORANGE = L.INK, L.SUB, L.NAVY, L.ORANGE
     kind = spec["type"]; acc = {"orange": L.ORANGE, "teal": L.TEAL, "blue": L.BLUE}.get(spec.get("accent", "orange"), ORANGE)
-    base = L.card_bg(acc).convert("RGBA"); d = ImageDraw.Draw(base, "RGBA"); m = 160
+    base = L.card_base(spec, acc).convert("RGBA"); d = ImageDraw.Draw(base, "RGBA"); m = 160; tw = L.text_w(spec, m)
     layers = []
     def new():
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); return im, ImageDraw.Draw(im, "RGBA")
@@ -76,17 +76,19 @@ def card_layers(L, spec):
         for b in spec["items"]:
             im, dd = new()
             dd.rounded_rectangle([m, y + 16, m + 26, y + 42], 6, fill=acc)
-            for l in wrap(dd, b, f, W - 2 * m - 80): dd.text((m + 60, y), l, font=f, fill=INK); y += 70
+            for l in wrap(dd, b, f, tw - 80): dd.text((m + 60, y), l, font=f, fill=INK); y += 70
             y += 34; layers.append((im, b))
     elif kind == "stat":
         d.text((m, 250), spec.get("label", "").upper(), font=F("Bold", 44), fill=acc)
         sz = 230
-        while sz > 110 and d.textlength(spec["big"], font=F("Black", sz)) > W - 2 * m: sz -= 6
+        while sz > 110 and d.textlength(spec["big"], font=F("Black", sz)) > tw: sz -= 6
         im, dd = new(); dd.text((m, 310 + (230 - sz) * 0.55), spec["big"], font=F("Black", sz), fill=INK)
         layers.append((im, spec["big"] + " " + spec.get("label", "")))
         y = 600
         for l in spec.get("lines", []):
-            im, dd = new(); dd.text((m, y), l, font=F("SemiBold", 52), fill=SUB); y += 74; layers.append((im, l))
+            im, dd = new()
+            for ll_ in wrap(dd, l, F("SemiBold", 52), tw): dd.text((m, y), ll_, font=F("SemiBold", 52), fill=SUB); y += 74
+            layers.append((im, l))
     elif kind == "timeline":
         d.text((m, 200), spec["title"], font=F("Black", 84), fill=INK)
         pts = spec["points"]; x0, x1, yl = m + 230, W - m - 230, 620
@@ -120,8 +122,28 @@ def card_layers(L, spec):
     return base.convert("RGB"), layers
 
 
+def animated_bars(L, spec, alloc, tmp, tag, narr_text, nd, pad0, t0):
+    """Bar chart that grows and counts up as the narrator reaches each row (Dec 9, 2026 card refresh)."""
+    W, H = L.W, L.H; fps = min(L.FPS, 30)
+    acc = {"orange": L.ORANGE, "teal": L.TEAL, "blue": L.BLUE}.get(spec.get("accent", "orange"), L.ORANGE)
+    base = L.card_base(spec, acc).convert("RGBA"); L.source_tag(ImageDraw.Draw(base, "RGBA"), spec, acc)
+    rows = spec["rows"]
+    times = reveal_times([f"{r[0]} {r[2]}" for r in rows], narr_text or "", nd, pad0, t0, alloc, first=0.7)
+    out = os.path.join(tmp, f"lv_{tag}.mp4"); n = int(alloc * fps) + 1
+    pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(fps), "-i", "-", "-vf", f"fps={L.FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
+                           "-crf", "18", "-t", f"{alloc:.3f}", out], stdin=subprocess.PIPE)
+    for i in range(n):
+        t = i / fps; fr = base.copy(); d = ImageDraw.Draw(fr, "RGBA")
+        L.draw_bars(d, spec, acc, min(1.0, t / 0.4), [(t - T) / 0.9 for T in times])
+        pr.stdin.write(fr.convert("RGB").tobytes())
+    pr.stdin.close(); pr.wait()
+    return out, times
+
+
 def animated_card(L, spec, alloc, tmp, tag, narr_text, nd, pad0, t0):
     """Render the card as an mp4 of length alloc; returns (path, reveal times relative to the card start) or None."""
+    if spec["type"] == "bars": return animated_bars(L, spec, alloc, tmp, tag, narr_text, nd, pad0, t0)
     cl = card_layers(L, spec)
     if cl is None: return None
     base, layers = cl

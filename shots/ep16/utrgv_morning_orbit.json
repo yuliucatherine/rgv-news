@@ -1,0 +1,71 @@
+{
+ "terrain_dir": "data/terrain_utrgv",
+ "texture": "data/terrain_utrgv/texture_hi.jpg",
+ "metres_per_unit": 50,
+ "vertical_exaggeration": 1.5,
+ "downsample": 1,
+ "min_elev": 0.0,
+ "fps": 24,
+ "samples": 8,
+ "view_transform": "Standard",
+ "resolution": [
+  1280,
+  720
+ ],
+ "skirt": true,
+ "nodata_fill": "mean",
+ "seconds": 12,
+ "lens": 42,
+ "imagery_glow": 0.0,
+ "imagery_gain": 0.9,
+ "imagery_tint": [
+  0.96,
+  1.0,
+  1.05
+ ],
+ "world_color": [
+  0.55,
+  0.68,
+  0.85
+ ],
+ "world_strength": 0.25,
+ "sun": {
+  "elevation": 24,
+  "energy": 1.9,
+  "color": [
+   0.97,
+   0.98,
+   1.0
+  ],
+  "angle": 2,
+  "azimuth": 105
+ },
+ "sky": {
+  "sun_elevation": 22,
+  "sun_rotation": 105,
+  "strength": 0.12
+ },
+ "dof": {
+  "fstop": 2.0
+ },
+ "camera": {
+  "orbit": {
+   "center": [
+    -98.1735,
+    26.3058
+   ],
+   "radius_m": 1700,
+   "height": 34,
+   "end_height": 28,
+   "start_deg": 120,
+   "end_deg": 175
+  }
+ },
+ "labels": [
+  {
+   "name": "UTRGV Edinburg campus",
+   "lon": -98.1738,
+   "lat": 26.3058
+  }
+ ]
+}
