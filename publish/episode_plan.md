@@ -18,3 +18,8 @@ Topic variety (owner, Dec 6): Ep7, Ep9, Ep10, Ep11 and Ep14 are all Brownsville 
 outcome, real news), pick the next topics from outside the port: e.g., Edinburg/UTRGV growth, Upper Valley (Mission, Rio Grande City)
 housing and roads, Weslaco/Mercedes small business, Valley agriculture (citrus, sugar cane, water), Harlingen airport/VA, Raymondville/Willacy.
 No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LNG final decision).
+
+## Future: RGV News website (owner idea, Dec 9, 2026; start once the channel grows, ~1,000 YouTube subscribers or steady search traffic)
+- Per-episode pages: video embed, full script as text, every source linked (built from narration.json, claims.md, description.md).
+- Public corrections page (e.g. the Dec 8 Patel-term fix); topic pages (Starbase, water, housing, trucking); newsletter sign-up.
+- Hosting: Cloudflare Pages (free; we already use Cloudflare R2), domain ~$10-15/yr. Generate pages automatically after each episode.
