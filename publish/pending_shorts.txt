@@ -21,8 +21,6 @@
 #   Payloads: python3 publish/make_ep10_shorts.py <url> <slots.json> 2026-11-30. After the Dec 9 hearing, re-check any caption that mentions it (s89 city tax decision).
 #   s82, s84, s92 (Dec 5/7), s83, s91 (Dec 7) already scheduled. Use empty Dec 8-12 slots (6/day), no back-to-back same picture.
 s81_not_launch_site | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n00, n03
-s85_water_220m | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n04, n05
-s86_jobs_numbers | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n08, n09
 s87_brownsville_444 | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n03, n04
 s88_permit_hold | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n07, n07b (fuel-cell permit status)
 s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-check n11 after the Dec 9 hearing outcome
@@ -51,7 +49,7 @@ NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starba
 # Ep13 (Valley trucking, live Dec 7: https://www.youtube.com/watch?v=T4BmnpCDELA). Scheduled: s117 (Dec 7 22:20), s122 (Dec 8 16:20), s119 (Dec 9 18:20).
 # Remaining, in priority order (re-run accuracy_gate for the post date; claims re-checked Dec 7 for n04/h03 only):
 #   s120_diesel_record  HELD: confirm the newest EIA weekly diesel average first (no figure after Nov 30 found on Dec 7); update caption if it moved a lot
-#   s124_bankruptcies_doubled, s118_revenue_drop, s121_english_rule (FMCSA rule still proposed as of Dec 7), s123_visas_cabotage,
+#   s118_revenue_drop, s121_english_rule (FMCSA rule still proposed as of Dec 7), s123_visas_cabotage,
 #   s125_fewer_trucks, s128_squeezed_growing (mentions Pharr truck park timing: re-check), s126_yard_lease and s127_lending_check (never TikTok)
 #   Build with: python3 publish/make_ep13_shorts.py https://www.youtube.com/watch?v=T4BmnpCDELA <slots.json> 2026-11-30
 
@@ -65,3 +63,5 @@ NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starba
 #     s135_estrella: KRGV headline "Cameron County joins Brownsville to boost north side housing growth" -- possibly county joining Estrella zone (status change). Re-check first.
 #   QUEUED (gate each with --post-date before use; Dec 10+ needs fresh re-checks): s129_madeira_1300, s134_209_votes (same photo as s131: not before Dec 11),
 #     s137_tirz_taxes (same photo as s132: not before Dec 12), s138_build_phases, s139_lending_timeline (never TikTok).
+# Dec 8 daily check: s108_new_mayor HELD -- its narration says Patel was mayor "from 2013 to 2016"; PI-SP Press (Nov 2017) calls him the
+#   outgoing mayor then, and a Stahl profile says Stahl's 2014 run filled Patel's unexpired term. Years unconfirmed: re-cut without them or drop.

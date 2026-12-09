@@ -97,3 +97,15 @@
   for context LNG summary (Dec 5 22:20) 2,107 / 81 (3.8%); SPI causeway (Dec 6 22:20, letterbox) 5,587 / 138 (2.5%).
 - Read: views in the same range (topic matters more than layout); like rate a little higher on full layout. Two posts is too few.
 - Recommendation: keep testing for a week (full layout on alternate evening TikToks), then decide. Watch-time metrics come back empty from Metricool.
+
+## 2026-12-08 daily check (19:43 CT)
+- Published OK today: Ep14 (17:00), Story, all Shorts incl. s98 at 18:20 (FB/IG/TikTok + YT). No failed posts.
+- Gates PASS for every post in the next 48 h: s131 (tonight), s113, s90, s132, s119, Ep15 + Story (Dec 9).
+- Filled: s85_water_220m Dec 10 10:20 (460195803 / 460196110), s124_bankruptcies_doubled Dec 10 12:20 (460196484 / 460197816),
+  s86_jobs_numbers Dec 10 16:20 (460201931 / 460202263). VARIETY_OK. Re-checked: s86 job figures (Thomasnet Nov 16), SPI "elected".
+- ACCURACY FLAG: Ep12 (SPI, aired Dec 6) and s108 say Barry Patel was mayor "from 2013 to 2016". PI-SP Press (Nov 2017) calls him the
+  outgoing mayor in 2017; a Stahl profile says Stahl's 2014 run filled Patel's unexpired term. Years unconfirmed. s108 HELD; claim marked DISPUTED.
+  Published Ep12 can't be edited through Metricool: owner to decide on a description correction in YouTube Studio.
+- Left open: Dec 9 16:20 and Dec 10 14:20 (candidates needed more re-checks). Dec 9 22:20 for the Ep15 Shorts task.
+- Ep16 (Dec 10): visual refresh v2 building (renders + build chain); schedule after QC tonight. Ep17 (Dec 11): after the Dec 9 hearing.
+- Comments: vidIQ out of credits and YouTube channel not connected with owner access; skipped.

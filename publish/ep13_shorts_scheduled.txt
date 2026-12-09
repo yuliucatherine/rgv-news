@@ -5,3 +5,7 @@ s122_cdl_english_only 2026-12-08 16:20 social (FB/IG only, daytime) 458609441 uu
 s122_cdl_english_only 2026-12-08 16:20 youtube 458609914 uuid -2679843047053899220
 s119_ch11_not_shutdown 2026-12-09 18:20 social (FB/IG/TikTok) 460101966 (was 458610285) uuid -7710569957742522666
 s119_ch11_not_shutdown 2026-12-09 18:20 youtube 458610579 uuid 8256341320488275393
+
+Dec 8 daily check: Dec 10 fill
+s124_bankruptcies_doubled 2026-12-10 12:20 social (FB/IG) 460196484 uuid -3171162536103621341
+s124_bankruptcies_doubled 2026-12-10 12:20 youtube 460197816 uuid 6596252766641800304
