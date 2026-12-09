@@ -115,3 +115,10 @@
 - All 8 Shorts + covers rendered and verified on R2 (MD5 = ETag) under shorts/ and covers/2026-12-07/ — see publish/ep16_shorts_r2.log.
 - Spot-checked s153 and s158: new hooks (campus orbit, road-map flyover), exact figures, end question box OK.
 - Ready for the Dec 10 17:30 CT Shorts task (trig_01HmRcY8fmTd6kSkk3WSLztp).
+
+## Dec 9 (17:30 CT task) — Ep15 Shorts
+- Ep15 live 17:00 (YouTube 5BCp79Vf4iw; FB published). Re-rendered s141–s152 + covers verified on R2 (publish/rerender_ep15_dec9.log); QC'd s146/s149/s152 (corrected n08/n13/n16 lines present; end question shows).
+- Fresh searches for Dec 11–12 posts: Texas General still no license/groundbreaking; $12B Medicaid release announcement stands (claims.md re-check Dec 9).
+- Gates PASS, VARIETY_OK, headline check PASS. Scheduled 4 Shorts / 8 posts (ids in ep15_shorts_scheduled.txt); 8 queued in pending_shorts.txt.
+- Worker restart mid-run: checked getScheduledPosts after the last post — no duplicates.
+- Left for Ep16 task: Dec 10 18:20/22:20, Dec 11 10:20/14:20/16:20/18:20/22:20, Dec 12 except 12:20.

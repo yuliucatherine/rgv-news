@@ -1,0 +1,100 @@
+{
+ "data": [
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-09T17:00:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "McAllen Health & Education Jobs: Nearly 1 in 3, a $50M A&M Building, a Proposed 300-Bed Hospital",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "McAllen Health & Education Jobs: Nearly 1 in 3, a $50M A&M Building, a Proposed 300-Bed Hospital",
+    "type": "video"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-09T18:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Chapter 11 isn't a shutdown. What it means when a Valley trucking company files",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Chapter 11 isn't a shutdown. What it means when a Valley trucking company files",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T10:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "SpaceX's up to $220M for Brownsville water doesn't buy it any water",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "SpaceX's up to $220M for Brownsville water doesn't buy it any water",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T12:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Valley business bankruptcies more than doubled in 2025: 62 to 127. two Valley trucking companies have filed for Chapter 11",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Valley business bankruptcies more than doubled in 2025: 62 to 127. two Valley trucking companies have filed for Chapter 11",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T16:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "SpaceX data center: ~5,500 at peak construction, 500+ permanent jobs (company)",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "SpaceX data center: ~5,500 at peak construction, 500+ permanent jobs (company)",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T17:00:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Edinburg's Growth: 1,631 Lots Proposed, $2B in Retail Sales, and a 2030 Water Promise",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Edinburg's Growth: 1,631 Lots Proposed, $2B in Retail Sales, and a 2030 Water Promise",
+    "type": "video"
+   }
+  }
+ ]
+}

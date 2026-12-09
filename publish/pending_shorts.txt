@@ -65,3 +65,11 @@ NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starba
 #     s137_tirz_taxes (same photo as s132: not before Dec 12), s138_build_phases, s139_lending_timeline (never TikTok).
 # Dec 8 daily check: s108_new_mayor HELD -- its narration says Patel was mayor "from 2013 to 2016"; PI-SP Press (Nov 2017) calls him the
 #   outgoing mayor then, and a Stahl profile says Stahl's 2014 run filled Patel's unexpired term. Years unconfirmed: re-cut without them or drop.
+
+## Ep15 (McAllen health & education jobs) — queued Dec 9 (episode live: https://www.youtube.com/watch?v=5BCp79Vf4iw)
+Scheduled: s141 (Dec 9 22:20), s143 (Dec 10 14:20), s148 (Dec 11 12:20), s144 (Dec 12 12:20) — see ep15_shorts_scheduled.txt.
+Queued (all on R2 shorts/ and covers/2026-12-01/, verified): s142_jobs_4500, s145_hospital_license, s146_uh_dhr, s147_palmview_er,
+  s149_hospital_27m, s150_nurses, s151_isd_enrollment, s152_built_vs_planned.
+Before posting: re-run accuracy_gate (claims checked Dec 9, valid through Dec 12); s142/s141 jobs figures go stale when TWC November data
+  lands (mid-Dec); s152 says "this month" for the A&M start (December only); health_jobs max 2/day; a_mcallen_north reused by s144 Dec 12
+  (s150 uses it too: not before Dec 15); flyover v_mcallen_north used by s143 Dec 10 (s145/s149/s152: not before Dec 13).
