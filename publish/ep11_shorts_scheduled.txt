@@ -6,3 +6,5 @@ s98_35_percent_local social 455896718 2026-12-08T18:20
 s98_35_percent_local youtube 455896887 2026-12-08T18:20
 s94_10000_jobs_breakdown social TikTok removed -> 455899872
 s102_850_ft_ships social TikTok removed -> 455900168
+Dec 9 daily check: s100_10m_training 2026-12-11 10:20 social (FB) 461756794 uuid 8843544873610790272
+Dec 9 daily check: s100_10m_training 2026-12-11 10:20 youtube 461756992 uuid 2013993308867153303

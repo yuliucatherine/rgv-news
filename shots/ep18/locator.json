@@ -1,0 +1,40 @@
+{
+ "county_fips": "48215",
+ "out": "demo/ep18/v_locator.mp4",
+ "seconds": 21.5,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "water": "data/geo/tl_2023_48215_areawater.zip",
+ "title": "HIDALGO COUNTY \u00b7 DECEMBER 2026",
+ "pins": [
+  [
+   "Mission",
+   -98.3253,
+   26.2159,
+   "$50M plant: filed"
+  ],
+  [
+   "Edinburg",
+   -98.1633,
+   26.3017,
+   "17 opportunity zones"
+  ],
+  [
+   "Pharr",
+   -98.1836,
+   26.1948,
+   "$106M plant: planned"
+  ],
+  [
+   "Weslaco",
+   -97.9908,
+   26.1595,
+   "$33M sewer plant: approved"
+  ]
+ ],
+ "palette": "navy"
+}

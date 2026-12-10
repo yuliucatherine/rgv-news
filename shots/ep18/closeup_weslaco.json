@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.9906,
+  26.1554
+ ],
+ "out": "demo/ep18/v_closeup_weslaco.mp4",
+ "start_m": 5000,
+ "end_m": 900,
+ "seconds": 13,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "S Texas Blvd & 6th St, Weslaco",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2400,
+ "max_labels": 6,
+ "drift_deg": 6,
+ "grade": "dusk"
+}

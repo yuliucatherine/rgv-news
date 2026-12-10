@@ -27,7 +27,7 @@ s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-
 # Ep11 remaining Shorts (Dec 5: only 3 Dec 8 slots used; Dec 6-7 were full). Ep11 URL https://www.youtube.com/watch?v=2YoSrUBYVK4
 #   Payloads: python3 publish/make_ep11_shorts.py <url> <slots.json>. Claims re-checked Dec 5 (valid through Dec 8). Supply now exceeds 6 slots/day:
 #   pick the most resident-relevant (local jobs, training, ship size) and drop the rest rather than stacking. Checklist ones (s103) off TikTok.
-s100_10m_training | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot | strong local angle
+# s100_10m_training SCHEDULED Dec 11 10:20 (Dec 9 daily check; ids in ep11_shorts_scheduled.txt)
 s95_15_openings | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot | re-check hiring
 s101_ops_2028 | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |
 s93_port_alpha_started | ep11 2026-12-saronic-port-alpha | Dec 9+ | open slot |

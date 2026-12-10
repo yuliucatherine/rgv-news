@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.184,
+  26.19499
+ ],
+ "out": "demo/ep18/v_closeup_pharr_downtown.mp4",
+ "start_m": 4500,
+ "end_m": 900,
+ "seconds": 7,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Cage Blvd & Business 83, Pharr",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2200,
+ "max_labels": 5,
+ "drift_deg": -7,
+ "grade": "dusk"
+}

@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.203,
+  26.0806
+ ],
+ "out": "demo/ep18/v_closeup_pharr_bridge.mp4",
+ "start_m": 6500,
+ "end_m": 1000,
+ "seconds": 15.5,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Road to the Pharr International Bridge",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": -5,
+ "grade": "day"
+}

@@ -49,6 +49,15 @@ def _walk(x, out):
     return out
 
 
+_LEDGER_CACHE = None
+def _same(p):
+    """A stills folder or frame set logged with {"same_as": clip} counts as that clip."""
+    global _LEDGER_CACHE
+    if _LEDGER_CACHE is None: _LEDGER_CACHE = json.load(open(LEDGER)) if os.path.exists(LEDGER) else {}
+    e = _LEDGER_CACHE.get(p) or _LEDGER_CACHE.get(p.rstrip("/") + "/")
+    return e["same_as"] if e and e.get("same_as") else p
+
+
 def assets(blocks, tl_blocks=None):
     out = []
     for b in blocks:
@@ -59,7 +68,7 @@ def assets(blocks, tl_blocks=None):
         if p.endswith(EXEMPT): continue
         if "/f0" in p and p.endswith(".png") and "/demo/" in "/" + p:   # raw Blender frame used as a still -> its clip folder
             p = os.path.dirname(p) + "/"
-        norm.append(p)
+        norm.append(_same(p))
     return norm
 
 

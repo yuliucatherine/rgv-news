@@ -1,0 +1,633 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep18/episode18.mp4",
+ "audio_dir": "episodes/2026-12-hidalgo-factories/audio",
+ "narration_json": "episodes/2026-12-hidalgo-factories/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 0,
+    "offset": 10
+   },
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 1,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 2,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 3,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 4,
+    "offset": 25
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 5,
+    "offset": 45
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep18/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: four December projects",
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "APPROVED, FILED OR PLANNED?",
+      "items": [
+       "Approved: $33M state loan for Weslaco's sewer plant",
+       "Approved: 17 Edinburg opportunity zones",
+       "Filed: Mission plant's $9.7M first project",
+       "Planned: $106M Pharr plant"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep18/locator/f0260.png",
+      "bg_mode": "full",
+      "footer": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 2-8, 2026); KRGV; IRS",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "MISSION: AN ALUMINUM PLANT",
+      "accent": "orange",
+      "bg": "assets/photos/ep18/ground/g_mission.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Mission · Photo: Mig Esc, CC BY 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Mission's aluminum plant",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "video": "demo/ep18/v_closeup_mission.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 6, 2026, state filing); KRGV (Jul 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "MISSION PLANT (ZERLUMA)",
+      "rows": [
+       [
+        "First project, state filing",
+        9.7,
+        "$9.7M"
+       ],
+       [
+        "Planned investment",
+        50,
+        "$50M"
+       ]
+      ],
+      "accent": "orange",
+      "note": "~98,000 sq ft industrial shell building, Expressway Business Park",
+      "bg": "assets/photos/ep18/ground/g_mission.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.5,
+       0.55
+      ],
+      "footer": "Mission · Photo: Mig Esc, CC BY 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 6, 2026, state filing); KRGV (Jul 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "STATE FILING: CONSTRUCTION",
+      "points": [
+       [
+        "Jan 10, 2027",
+        "scheduled start"
+       ],
+       [
+        "Sept 1, 2027",
+        "scheduled finish"
+       ]
+      ],
+      "accent": "orange",
+      "bg": "demo/ep18/closeup_mission/f0205.png",
+      "bg_mode": "full",
+      "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 0.5
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Projected at the July groundbreaking",
+      "big": "~70",
+      "lines": [
+       "permanent jobs",
+       "plus 250-300 construction jobs over 2-3 years"
+      ],
+      "accent": "teal"
+     },
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 6, 2026, state filing); KRGV (Jul 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "PHARR: A $106M PLAN",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Pharr's planned plant",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "video": "demo/ep18/v_closeup_pharr_bridge.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Marmon Foodservice Technologies (Berkshire Hathaway)",
+      "big": "$106M",
+      "lines": [
+       "Planned plant near the Pharr bridge, west of U.S. 281",
+       "Already: McAllen warehouse, 200+ employees in Reynosa"
+      ],
+      "accent": "orange",
+      "bg": "demo/ep18/closeup_pharr_downtown/f0200.png",
+      "bg_mode": "side",
+      "footer": "Downtown Pharr (plant site not shown) · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "PHARR PLANT: WHAT WE KNOW",
+      "items": [
+       "Plan reported Dec 8, 2026",
+       "No construction start found",
+       "No opening date found",
+       "Site not shown on our maps"
+      ],
+      "accent": "blue",
+      "bg": "demo/ep18/closeup_pharr_downtown/f0060.png",
+      "bg_mode": "full",
+      "footer": "Downtown Pharr · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "WESLACO: $33M FOR SEWERS",
+      "accent": "orange",
+      "bg": "assets/photos/ep18/ground/g_weslaco_station.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Weslaco's old railroad station · Photo: Isaac Monter, CC BY-SA 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: Weslaco's wastewater plant",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "video": "demo/ep18/v_closeup_weslaco.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 4, 2026), Texas Water Development Board",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "WESLACO'S $33M FROM THE STATE",
+      "rows": [
+       [
+        "30-year loan at 1.4%-2.8%",
+        23,
+        "$23M"
+       ],
+       [
+        "Principal forgiveness",
+        10,
+        "$10M"
+       ]
+      ],
+      "accent": "teal",
+      "note": "Clean Water State Revolving Fund · approved Dec 3, 2026"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 4, 2026), Texas Water Development Board",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "image": "assets/photos/ep18/ground/g_weslaco_library.jpg",
+     "weight": 0.4,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.5
+     ],
+     "credit": "Weslaco Public Library · Photo: Isaac Monter, CC BY-SA 3.0"
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Weslaco",
+      "big": "~43,000",
+      "lines": [
+       "residents",
+       "12,520 wastewater connections",
+       "Construction timeline: not yet reported"
+      ],
+      "accent": "blue",
+      "bg": "assets/photos/ep18/ground/g_weslaco_station.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Weslaco's old railroad station · Photo: Isaac Monter, CC BY-SA 3.0"
+     },
+     "weight": 0.6
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 4, 2026), Texas Water Development Board",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "EDINBURG: 17 TAX ZONES",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Edinburg's opportunity zones",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "video": "demo/ep18/v_closeup_edinburg.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 2, 2026); IRS Opportunity Zones FAQ",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "OPPORTUNITY ZONES",
+      "points": [
+       [
+        "Jan 1, 2027",
+        "17 Edinburg tracts take effect"
+       ],
+       [
+        "10+ years",
+        "hold for the biggest tax break"
+       ],
+       [
+        "Dec 31, 2036",
+        "designations end"
+       ]
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 2, 2026); IRS Opportunity Zones FAQ",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange",
+      "bg": "assets/photos/ep18/ground/g_weslaco_library.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Weslaco Public Library · Photo: Isaac Monter, CC BY-SA 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for workers, builders and investors",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU'RE LOOKING FOR WORK",
+      "items": [
+       "Mission plant: construction set for Jan 2027",
+       "~70 permanent jobs projected",
+       "250-300 construction jobs over 2-3 years"
+      ],
+      "accent": "orange",
+      "bg": "demo/ep18/closeup_weslaco/f0200.png",
+      "bg_mode": "side",
+      "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 6, 2026, state filing); KRGV (Jul 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD OR INVEST NEAR PHARR",
+      "items": [
+       "Marmon's plant is a plan",
+       "Watch: city and county approvals",
+       "Watch: a state construction filing"
+      ],
+      "accent": "blue",
+      "bg": "demo/ep18/closeup_pharr_bridge/f0200.png",
+      "bg_mode": "side",
+      "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD IN WESLACO",
+      "items": [
+       "Plant capacity matters for new connections",
+       "Money approved Dec 3",
+       "Watch: the construction schedule"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep18/closeup_edinburg/f0200.png",
+      "bg_mode": "side",
+      "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 4, 2026), Texas Water Development Board",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Mission: construction start (Jan 10)",
+       "Pharr: approvals and filings",
+       "Weslaco: construction schedule",
+       "Edinburg: zones open Jan 1"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: RGV Business Journal (Dec 2-8, 2026); KRGV; IRS",
+   "credit_y": 1000
+  }
+ ]
+}

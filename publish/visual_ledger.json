@@ -23,5 +23,70 @@
   "framing": "wide",
   "style": "golden_flyover",
   "episode": "2026-12-mcallen-health"
+ },
+ "demo/ep18/v_closeup_mission.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/closeup_mission.json"
+ },
+ "demo/ep18/closeup_mission/": {
+  "same_as": "demo/ep18/v_closeup_mission.mp4",
+  "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep18/v_closeup_pharr_bridge.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/closeup_pharr_bridge.json"
+ },
+ "demo/ep18/closeup_pharr_bridge/": {
+  "same_as": "demo/ep18/v_closeup_pharr_bridge.mp4",
+  "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep18/v_closeup_weslaco.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/closeup_weslaco.json"
+ },
+ "demo/ep18/closeup_weslaco/": {
+  "same_as": "demo/ep18/v_closeup_weslaco.mp4",
+  "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep18/v_closeup_edinburg.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/closeup_edinburg.json"
+ },
+ "demo/ep18/closeup_edinburg/": {
+  "same_as": "demo/ep18/v_closeup_edinburg.mp4",
+  "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep18/v_closeup_pharr_downtown.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/closeup_pharr_downtown.json"
+ },
+ "demo/ep18/closeup_pharr_downtown/": {
+  "same_as": "demo/ep18/v_closeup_pharr_downtown.mp4",
+  "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep18/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "episode": "2026-12-hidalgo-factories",
+  "config": "shots/ep18/locator.json"
+ },
+ "demo/ep18/locator/": {
+  "same_as": "demo/ep18/v_locator.mp4",
+  "episode": "2026-12-hidalgo-factories"
  }
 }

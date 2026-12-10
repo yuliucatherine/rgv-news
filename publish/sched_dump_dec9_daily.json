@@ -1,0 +1,116 @@
+{
+ "data": [
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-09T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Nearly 1 in 3 McAllen-area jobs are now in health care and education",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Nearly 1 in 3 McAllen-area jobs are now in health care and education",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T10:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "SpaceX's up to $220M for Brownsville water doesn't buy it any water",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "SpaceX's up to $220M for Brownsville water doesn't buy it any water",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T12:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Valley business bankruptcies more than doubled in 2025: 62 to 127. two Valley trucking companies have filed for Chapter 11",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Valley business bankruptcies more than doubled in 2025: 62 to 127. two Valley trucking companies have filed for Chapter 11",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T14:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Texas A&M plans a $50M health building in McAllen. What goes in it",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "Texas A&M plans a $50M health building in McAllen. What goes in it",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-10T16:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "SpaceX data center: ~5,500 at peak construction, 500+ permanent jobs (company)",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "SpaceX data center: ~5,500 at peak construction, 500+ permanent jobs (company)",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-11T12:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "About 212,000 Hidalgo County residents were on Medicaid in January",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "About 212,000 Hidalgo County residents were on Medicaid in January",
+    "type": "short"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-12T12:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "A 300-bed hospital is proposed in north McAllen. Where it stands",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "A 300-bed hospital is proposed in north McAllen. Where it stands",
+    "type": "short"
+   }
+  }
+ ]
+}

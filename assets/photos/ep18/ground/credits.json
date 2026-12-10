@@ -1,0 +1,29 @@
+{
+ "g_weslaco_station": {
+  "file": "Weslaco Old Railroad Station.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Weslaco_Old_Railroad_Station.JPG",
+  "artist": "Isaac Monter",
+  "license": "CC BY-SA 3.0",
+  "place": "Weslaco's old railroad station",
+  "date": "2012-07-01",
+  "credit": "Weslaco's old railroad station \u00b7 Photo: Isaac Monter, CC BY-SA 3.0"
+ },
+ "g_weslaco_library": {
+  "file": "Weslaco Library.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Weslaco_Library.jpg",
+  "artist": "Isaac Monter",
+  "license": "CC BY-SA 3.0",
+  "place": "Weslaco Public Library",
+  "date": "2012-07-15",
+  "credit": "Weslaco Public Library \u00b7 Photo: Isaac Monter, CC BY-SA 3.0"
+ },
+ "g_mission": {
+  "file": "Mission, TX, USA - panoramio - Mig Esc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mission,_TX,_USA_-_panoramio_-_Mig_Esc.jpg",
+  "artist": "Mig Esc",
+  "license": "CC BY 3.0",
+  "place": "Mission",
+  "date": "Taken on 20 August 2",
+  "credit": "Mission \u00b7 Photo: Mig Esc, CC BY 3.0"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.3258,
+  26.2153
+ ],
+ "out": "demo/ep18/v_closeup_mission.mp4",
+ "start_m": 5500,
+ "end_m": 900,
+ "seconds": 11.5,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Conway Ave & Business 83, Mission",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2400,
+ "max_labels": 6,
+ "drift_deg": -4,
+ "grade": "mono"
+}

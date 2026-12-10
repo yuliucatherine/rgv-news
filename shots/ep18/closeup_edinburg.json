@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.16253,
+  26.30038
+ ],
+ "out": "demo/ep18/v_closeup_edinburg.mp4",
+ "start_m": 6000,
+ "end_m": 950,
+ "seconds": 12,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Closner Blvd & Cano St, Edinburg",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 5,
+ "grade": "day"
+}
