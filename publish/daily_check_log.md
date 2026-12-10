@@ -140,3 +140,4 @@
 - 5 TikTok-only cuts with their own scripts (15 new lines, claims rows, gate PASS, headline check PASS), full-screen, series tag; on R2 tiktok/2026-12-10/ (ETag verified); scheduled TikTok-only: Dec 11 18:20 #1, 22:20 YOU ASKED (desal), Dec 12 18:20 #2, 22:20 #3, Dec 13 18:20 #4.
 - post_rules now drops TikTok from regular Shorts in those slots (publish/tiktok_cuts.json register). headline_check reads the cuts file.
 - Daily task updated (step 3b) to keep TikTok slots filled with cuts through Dec 24; week-1 review scheduled Dec 17 10:00 CT.
+- Dec 10 17:30 Ep16 Shorts task: Ep16 live (YT HFjItqkfdwM). Scheduled s155 Dec 10 18:20 (FB/IG/TT 463201595, YT 463201845), s160 Dec 11 14:20 (FB 463202857, YT 463203142), s157 Dec 12 10:20 (FB 463203452, YT 463203704). Claims re-checked Dec 10 (no changes); added status-word rows h01/h08. Variety OK. s153/s156 (campus orbit), s154/s158 (high flyover hook), s159 queued.

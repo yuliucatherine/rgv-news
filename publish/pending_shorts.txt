@@ -73,3 +73,12 @@ Queued (all on R2 shorts/ and covers/2026-12-01/, verified): s142_jobs_4500, s14
 Before posting: re-run accuracy_gate (claims checked Dec 9, valid through Dec 12); s142/s141 jobs figures go stale when TWC November data
   lands (mid-Dec); s152 says "this month" for the A&M start (December only); health_jobs max 2/day; a_mcallen_north reused by s144 Dec 12
   (s150 uses it too: not before Dec 15); flyover v_mcallen_north used by s143 Dec 10 (s145/s149/s152: not before Dec 13).
+
+## Ep16 Edinburg growth (YouTube https://www.youtube.com/watch?v=HFjItqkfdwM; media R2 shorts/2026-12-07, covers/2026-12-07; builder publish/make_ep16_shorts.py <url> <slots> 2026-12-07)
+Scheduled Dec 10: s155 (Dec 10 18:20), s160 (Dec 11 14:20), s157 (Dec 12 10:20). Claims re-checked Dec 10 (valid through Dec 13).
+- s153_lots_1631: queued for Dec 14+ (uses the UTRGV campus orbit, same as s157 on Dec 12; keep 2+ days apart; also not within 2 days of s156)
+- s156_sh68_2029: queued Dec 14+ (campus orbit; not within 2 days of s153 or s157)
+- s154_retail_2b: queued; opens on the high road-map flyover, so re-cut the hook to a ground photo before scheduling
+- s158_127_subdivisions: queued; opens on the high road-map flyover, so re-cut the hook before scheduling
+- s159_build_checklist: queued; never TikTok
+Re-check claims with fresh searches before any post after Dec 13.
