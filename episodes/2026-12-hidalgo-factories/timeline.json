@@ -73,7 +73,7 @@
        "Planned: $106M Pharr plant"
       ],
       "accent": "teal",
-      "bg": "demo/ep18/locator/f0260.png",
+      "bg": "demo/ep18/locator/f0060.png",
       "bg_mode": "full",
       "footer": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water"
      },
@@ -187,7 +187,7 @@
        ]
       ],
       "accent": "orange",
-      "bg": "demo/ep18/closeup_mission/f0205.png",
+      "bg": "demo/ep18/closeup_mission/f0045.png",
       "bg_mode": "full",
       "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
      },
@@ -263,7 +263,7 @@
        "Already: McAllen warehouse, 200+ employees in Reynosa"
       ],
       "accent": "orange",
-      "bg": "demo/ep18/closeup_pharr_downtown/f0200.png",
+      "bg": "demo/ep18/closeup_pharr_downtown/f0030.png",
       "bg_mode": "side",
       "footer": "Downtown Pharr (plant site not shown) · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
      },
@@ -357,18 +357,18 @@
       "title": "WESLACO'S $33M FROM THE STATE",
       "rows": [
        [
-        "30-year loan at 1.4%-2.8%",
+        "30-year loan",
         23,
         "$23M"
        ],
        [
-        "Principal forgiveness",
+        "Forgiven",
         10,
         "$10M"
        ]
       ],
       "accent": "teal",
-      "note": "Clean Water State Revolving Fund · approved Dec 3, 2026"
+      "note": "Loan at 1.4%-2.8% interest · Clean Water revolving fund · approved Dec 3, 2026"
      },
      "weight": 1.0
     }
@@ -473,11 +473,11 @@
       "points": [
        [
         "Jan 1, 2027",
-        "17 Edinburg tracts take effect"
+        "17 tracts start"
        ],
        [
         "10+ years",
-        "hold for the biggest tax break"
+        "biggest tax break"
        ],
        [
         "Dec 31, 2036",
@@ -536,7 +536,7 @@
        "250-300 construction jobs over 2-3 years"
       ],
       "accent": "orange",
-      "bg": "demo/ep18/closeup_weslaco/f0200.png",
+      "bg": "demo/ep18/closeup_weslaco/f0045.png",
       "bg_mode": "side",
       "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
      },
@@ -563,7 +563,7 @@
        "Watch: a state construction filing"
       ],
       "accent": "blue",
-      "bg": "demo/ep18/closeup_pharr_bridge/f0200.png",
+      "bg": "demo/ep18/closeup_pharr_bridge/f0045.png",
       "bg_mode": "side",
       "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
      },
@@ -590,7 +590,7 @@
        "Watch: the construction schedule"
       ],
       "accent": "teal",
-      "bg": "demo/ep18/closeup_edinburg/f0200.png",
+      "bg": "demo/ep18/closeup_edinburg/f0045.png",
       "bg_mode": "side",
       "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
      },

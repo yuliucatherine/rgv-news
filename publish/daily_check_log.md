@@ -122,3 +122,11 @@
 - Gates PASS, VARIETY_OK, headline check PASS. Scheduled 4 Shorts / 8 posts (ids in ep15_shorts_scheduled.txt); 8 queued in pending_shorts.txt.
 - Worker restart mid-run: checked getScheduledPosts after the last post — no duplicates.
 - Left for Ep16 task: Dec 10 18:20/22:20, Dec 11 10:20/14:20/16:20/18:20/22:20, Dec 12 except 12:20.
+
+## Dec 9 (19:43 CT daily check)
+- Next 72 h: no failed posts (Dec 8-9 all published); TikTok posts carry the trust line, isAigc off. All gates for posts through Dec 11 PASS (s85, s86, s124, s143, s148, Ep16 episode). SpaceX Shorts on Dec 10 don't mention the Dec 9 hearing.
+- Filled Dec 11 10:20 with s100_10m_training (Ep11; Saronic hiring/2028 re-checked Dec 9, no change) — variety OK; caption question added by hand (Ep11 builder predates QUESTIONS).
+- Ep17 (Dec 11, Starbase hearing outcome): hearing was in progress at check time, no coverage yet. Reminder set for Dec 10 08:30 CT (trig_01SnywiN1UtRJCCqaezaB5H1) to report the outcome and build Ep17; swap with Ep18 if unreported by noon.
+- Ep18 (Dec 12) built tonight: Hidalgo County building news, first episode under the owner's Dec 10 close-up/no-reuse rule. Dropped an unverified detail (Marmon county tax break up to $2.1M: only in a homepage teaser). Scheduled Dec 12 17:00 + Story; Shorts task Dec 12 17:30.
+- Comments: vidIQ still not connected with owner access / no credits; viewer questions from TikTok (desal, industrial demand) answered with owner-pasted replies and logged as story leads.
+- New tools: pipeline/commons_fetch.py (Commons search/download with credits), pipeline/locator_pins.py (county locator map), visual_check "same_as" ledger entries (stills count against their clip).
