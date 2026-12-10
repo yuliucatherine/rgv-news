@@ -135,3 +135,8 @@
 - Dec 9 Starbase hearing outcome reported (KRGV, Dec 9 8:24 PM): city approved the tax abatement + economic development agreement. Ep17 researched, recorded, built (close-ups + locator, no Ep10 assets), gated, on R2, scheduled Dec 11 17:00 + Story; Shorts task Dec 11 17:30. No swap with Ep18 needed (Ep18 stays Dec 12).
 - Not used: vote count/abatement terms (not reported), Public Citizen claim of a fuel-cell permit approval (unconfirmed; page blocked), "former landfill" (city X post only).
 - Ep10 s89 (city tax decision pending) now on HOLD: outdated after the Dec 9 vote. No other scheduled/parked post mentions the hearing.
+
+## Dec 10 — TikTok-native test started (owner: "Sure" to platform-specific videos, TikTok first)
+- 5 TikTok-only cuts with their own scripts (15 new lines, claims rows, gate PASS, headline check PASS), full-screen, series tag; on R2 tiktok/2026-12-10/ (ETag verified); scheduled TikTok-only: Dec 11 18:20 #1, 22:20 YOU ASKED (desal), Dec 12 18:20 #2, 22:20 #3, Dec 13 18:20 #4.
+- post_rules now drops TikTok from regular Shorts in those slots (publish/tiktok_cuts.json register). headline_check reads the cuts file.
+- Daily task updated (step 3b) to keep TikTok slots filled with cuts through Dec 24; week-1 review scheduled Dec 17 10:00 CT.
