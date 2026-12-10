@@ -1,0 +1,53 @@
+{
+ "autoPublish": true,
+ "descendants": [],
+ "draft": false,
+ "firstCommentText": "",
+ "hasNotReadNotes": false,
+ "media": [
+  "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/episodes/2026-12-10/episode17.mp4"
+ ],
+ "videoThumbnailUrl": "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/episodes/2026-12-10/episode17_thumb.jpg",
+ "mediaAltText": [],
+ "providers": [
+  {
+   "network": "facebook"
+  },
+  {
+   "network": "youtube"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2026-12-11T17:00:00",
+  "timezone": "America/Chicago"
+ },
+ "shortener": false,
+ "smartLinkData": {
+  "ids": []
+ },
+ "text": "AI narrator voice. Real reporting: every number is checked against the public records and news reports listed below.\n\nOn Dec. 9, 2026, the Starbase City Commission approved a tax abatement agreement and an economic development agreement with SpaceX for a gas-fired power plant and super-compute facility on about 444 acres between Boca Chica Boulevard and the Port of Brownsville, 22 days after Cameron County commissioners voted not to take up the company's county tax break request. Under the abatement agreement, SpaceX committed to invest at least $5 billion and create at least 100 full-time jobs by Dec. 31, 2030, with hiring preference for Cameron County residents; city officials estimate a $24 billion investment. The agreements set 26 fixed payments to the city totaling more than $556 million through 2051. The commission also adopted a non-binding resolution saying it intends to eliminate city property taxes in fiscal year 2027; county and school district taxes are not affected. KRGV's report did not include the vote count or the abatement's size or length. We cover both sides (Mayor Bobby Peden's statement; critics' concerns about a commission where two of three members work for SpaceX, per Newsweek), what's still pending (a fuel-cell air permit application, possible Boca Chica State Park land, state policy after the new governor takes office) and what it means if you live, work, build or invest near Boca Chica.\n\nCHAPTERS\n0:00 Cold open: Starbase says yes, the county said no\n0:26 Part 1: What Starbase approved\n1:15 Part 2: The property tax promise\n1:38 Part 3: The other side\n2:03 Part 4: Still pending\n2:46 Part 5: What it means for residents, workers and investors\n\nSOURCES\n- KRGV (Dec 9, 2026): Starbase commissioners approve tax break agreement with SpaceX, signal plan to eliminate city property taxes\n- MyRGV (Nov 17, 2026): Cameron County commissioners' 3-2 vote on SpaceX's county abatement request\n- MyRGV (Nov 18, 2026): SpaceX received data center permit a day before tax break rejection (35 turbines, ~750 MW)\n- Power Magazine; Bloomberg via Data Center Dynamics (Nov 30, 2026): SpaceX's Nov 13 fuel-cell air permit application\n- Newsweek (Nov 2026): SpaceX seeks tax break from Texas city, led by SpaceX executives\n- Rio Grande Guardian (Nov 2026): Residents pressure commissioners on tax abatement for SpaceX's data center project\n- ABC13; KSAT / Texas Tribune (Nov 4, 2026): Governor-elect Gina Hinojosa's data center pledge\n- Texas Tribune via KBTX (Nov 13, 2026): SpaceX confirms talks to buy Boca Chica State Park land\n- SpaceX's Cameron County tax application via MyRGV (Nov 2026): peak construction estimate\n\nVISUALS\nPhotos (Wikimedia Commons):\n- Starbase sign on State Highway 4 (2023): Jenny Hautmann, CC BY-SA 4.0\n- Starbase build site entrance (2021): Alexander Hatley from Spring, Texas, USA, CC BY 2.0\n- Starbase, Boca Chica (2021): Alexander Hatley from Spring, Texas, USA, CC BY 2.0\nClose-up maps by RGV News over USGS The National Map imagery (public domain) with U.S. Census TIGER/Line street names; pins mark roads and intersections, not the project site or the hearing site. County map from U.S. Census Bureau boundaries and TIGER/Line data.\n\nMUSIC\n\"Unanswered Questions\", \"Deliberate Thought\", \"Rising Tide\", \"I Can Feel it Coming\" and \"Dreamer\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\n\nNarration is AI-generated (ElevenLabs) from a script researched and fact-checked against the sources above. This video is for information only and is not financial or investment advice.\n\n#Starbase #SpaceX #CameronCounty #Brownsville #RioGrandeValley #DataCenter #PropertyTax #Texas\n",
+ "facebookData": {
+  "type": "POST",
+  "title": "Starbase Approves SpaceX Tax Deal: $556M+ in Payments, 100+ Jobs, and What's Still Pending"
+ },
+ "youtubeData": {
+  "title": "Starbase Approves SpaceX Tax Deal: $556M+ in Payments, 100+ Jobs, and What's Still Pending",
+  "type": "video",
+  "privacy": "public",
+  "tags": [
+   "Starbase",
+   "SpaceX",
+   "tax abatement",
+   "Cameron County",
+   "Brownsville",
+   "Boca Chica",
+   "data center",
+   "property tax",
+   "Rio Grande Valley",
+   "Texas"
+  ],
+  "category": "NEWS_POLITICS",
+  "madeForKids": false,
+  "isAiGeneratedContent": true
+ }
+}

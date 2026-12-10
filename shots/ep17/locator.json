@@ -1,0 +1,5 @@
+{"county_fips": "48061", "out": "demo/ep17/v_locator.mp4", "seconds": 20, "fps": 30, "size": [1920, 1080],
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip", "water": "data/geo/tl_2023_48061_areawater.zip",
+ "title": "CAMERON COUNTY · SPACEX TAX DECISIONS",
+ "pins": [["Brownsville", -97.4975, 25.9017, "County: declined, Nov 17"], ["Starbase", -97.1568, 25.9981, "City: approved, Dec 9"]],
+ "palette": "sand"}

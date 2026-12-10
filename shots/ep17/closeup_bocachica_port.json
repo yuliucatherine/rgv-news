@@ -1,0 +1,2 @@
+{"center": [-97.41235, 25.95097], "out": "demo/ep17/v_closeup_bocachica_port.mp4", "start_m": 6500, "end_m": 1000, "seconds": 13, "fps": 30, "size": [1920, 1080],
+ "pin": "Boca Chica Blvd at the road to the Port of Brownsville", "roads": "zip://data/geo/tl_2023_48061_roads.zip", "label_below_m": 2600, "max_labels": 6, "drift_deg": -5, "grade": "mono"}

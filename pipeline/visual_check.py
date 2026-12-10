@@ -120,16 +120,18 @@ def check(ep):
         for p in hook:
             if kind(p, ledger) in ("wide", "topdown"): fails.append(f"{sn}: hook on a {kind(p, ledger)} shot ({p}); open close or on a ground photo")
     # Blender style variety vs the previous 2 episodes
-    styles = {ledger[p]["style"] for p in set(mine) if p in ledger and ledger[p].get("style")}
+    REQUIRED = {"closeup_zoom"}   # mandated every episode (Dec 10 rule): vary its grade/pins instead
+    def sig(e): return (e["style"], e.get("palette") or e.get("grade") or "") if e.get("style") not in REQUIRED else None
+    styles = {sig(ledger[p]) for p in set(mine) if p in ledger and ledger[p].get("style")} - {None}
     recent = sorted((d for d in glob.glob(os.path.join(ROOT, "episodes", "*")) if os.path.isdir(d) and os.path.abspath(d) != ep),
                     key=lambda d: os.path.getmtime(os.path.join(d, "timeline.json")) if os.path.exists(os.path.join(d, "timeline.json")) else 0)[-2:]
     for d in recent:
         try:
-            ost = {ledger[p]["style"] for p in assets(json.load(open(os.path.join(d, "timeline.json"))).get("blocks", []))
-                   if p in ledger and ledger[p].get("style")}
+            ost = {sig(ledger[p]) for p in assets(json.load(open(os.path.join(d, "timeline.json"))).get("blocks", []))
+                   if p in ledger and ledger[p].get("style")} - {None}
         except Exception:
             continue
-        for s in styles & ost: warns.append(f"style '{s}' also used in {os.path.basename(d)}; pick another for variety")
+        for s in styles & ost: warns.append(f"style '{s[0]} ({s[1]})' also used in {os.path.basename(d)}; pick another for variety")
     if not strict:
         warns = [f"(legacy, report only) {f}" for f in fails] + warns; fails = []
     return fails, warns, K

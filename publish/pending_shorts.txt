@@ -23,7 +23,7 @@
 s81_not_launch_site | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n00, n03
 s87_brownsville_444 | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n03, n04
 s88_permit_hold | ep10 2026-12-starbase-datacenter | Dec 8-12 | open slot | re-check n07, n07b (fuel-cell permit status)
-s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | Dec 10+ | open slot | re-check n11 after the Dec 9 hearing outcome
+s89_13_8b_taxable | ep10 2026-12-starbase-datacenter | HOLD | Dec 9 outcome: Starbase APPROVED (KRGV); s89 narration treats the city decision as pending -> don't post; Ep17 Shorts replace it
 # Ep11 remaining Shorts (Dec 5: only 3 Dec 8 slots used; Dec 6-7 were full). Ep11 URL https://www.youtube.com/watch?v=2YoSrUBYVK4
 #   Payloads: python3 publish/make_ep11_shorts.py <url> <slots.json>. Claims re-checked Dec 5 (valid through Dec 8). Supply now exceeds 6 slots/day:
 #   pick the most resident-relevant (local jobs, training, ship size) and drop the rest rather than stacking. Checklist ones (s103) off TikTok.

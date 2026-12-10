@@ -1,0 +1,2 @@
+{"center": [-97.49545, 25.90487], "out": "demo/ep17/v_closeup_brownsville.mp4", "start_m": 6000, "end_m": 950, "seconds": 10, "fps": 30, "size": [1920, 1080],
+ "pin": "E Monroe St & E 11th St, Brownsville", "roads": "zip://data/geo/tl_2023_48061_roads.zip", "label_below_m": 2500, "max_labels": 6, "drift_deg": 4, "grade": "day"}

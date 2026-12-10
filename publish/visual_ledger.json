@@ -88,5 +88,49 @@
  "demo/ep18/locator/": {
   "same_as": "demo/ep18/v_locator.mp4",
   "episode": "2026-12-hidalgo-factories"
+ },
+ "demo/ep17/v_closeup_bocachica_port.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-starbase-hearing",
+  "config": "shots/ep17/closeup_bocachica_port.json"
+ },
+ "demo/ep17/closeup_bocachica_port/": {
+  "same_as": "demo/ep17/v_closeup_bocachica_port.mp4",
+  "episode": "2026-12-starbase-hearing"
+ },
+ "demo/ep17/v_closeup_starbase_sh4.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-starbase-hearing",
+  "config": "shots/ep17/closeup_starbase_sh4.json"
+ },
+ "demo/ep17/closeup_starbase_sh4/": {
+  "same_as": "demo/ep17/v_closeup_starbase_sh4.mp4",
+  "episode": "2026-12-starbase-hearing"
+ },
+ "demo/ep17/v_closeup_brownsville.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-starbase-hearing",
+  "config": "shots/ep17/closeup_brownsville.json"
+ },
+ "demo/ep17/closeup_brownsville/": {
+  "same_as": "demo/ep17/v_closeup_brownsville.mp4",
+  "episode": "2026-12-starbase-hearing"
+ },
+ "demo/ep17/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "sand",
+  "episode": "2026-12-starbase-hearing",
+  "config": "shots/ep17/locator.json"
+ },
+ "demo/ep17/locator/": {
+  "same_as": "demo/ep17/v_locator.mp4",
+  "episode": "2026-12-starbase-hearing"
  }
 }

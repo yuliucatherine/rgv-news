@@ -1,0 +1,2 @@
+{"center": [-97.1568, 25.9981], "out": "demo/ep17/v_closeup_starbase_sh4.mp4", "start_m": 7000, "end_m": 1100, "seconds": 14, "fps": 30, "size": [1920, 1080],
+ "pin": "State Highway 4, Starbase", "roads": "zip://data/geo/tl_2023_48061_roads.zip", "label_below_m": 3000, "max_labels": 4, "drift_deg": 6, "grade": "dusk"}

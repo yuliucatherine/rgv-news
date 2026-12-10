@@ -1,0 +1,8 @@
+ACCURACY GATE episodes/2026-12-starbase-hearing  post date 2026-12-11  PASS
+
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n00: status-word ['approved']
+  n01: status-word ['approved', 'pending']
+  n09: superlative ['only']
+  n12: status-word ['plans to']

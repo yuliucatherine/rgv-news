@@ -130,3 +130,8 @@
 - Ep18 (Dec 12) built tonight: Hidalgo County building news, first episode under the owner's Dec 10 close-up/no-reuse rule. Dropped an unverified detail (Marmon county tax break up to $2.1M: only in a homepage teaser). Scheduled Dec 12 17:00 + Story; Shorts task Dec 12 17:30.
 - Comments: vidIQ still not connected with owner access / no credits; viewer questions from TikTok (desal, industrial demand) answered with owner-pasted replies and logged as story leads.
 - New tools: pipeline/commons_fetch.py (Commons search/download with credits), pipeline/locator_pins.py (county locator map), visual_check "same_as" ledger entries (stills count against their clip).
+
+## Dec 10 (morning) — Ep17 built
+- Dec 9 Starbase hearing outcome reported (KRGV, Dec 9 8:24 PM): city approved the tax abatement + economic development agreement. Ep17 researched, recorded, built (close-ups + locator, no Ep10 assets), gated, on R2, scheduled Dec 11 17:00 + Story; Shorts task Dec 11 17:30. No swap with Ep18 needed (Ep18 stays Dec 12).
+- Not used: vote count/abatement terms (not reported), Public Citizen claim of a fuel-cell permit approval (unconfirmed; page blocked), "former landfill" (city X post only).
+- Ep10 s89 (city tax decision pending) now on HOLD: outdated after the Dec 9 vote. No other scheduled/parked post mentions the hearing.
