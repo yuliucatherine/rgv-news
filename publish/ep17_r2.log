@@ -7,3 +7,16 @@ R2_OK covers/2026-12-10/s167_starbase_approved.jpg
 SHORT_OK s168_payments_556m
 R2_OK shorts/2026-12-10/s168_payments_556m.mp4
 R2_OK covers/2026-12-10/s168_payments_556m.jpg
+SHORT_OK s169_property_tax_zero
+R2_OK shorts/2026-12-10/s169_property_tax_zero.mp4
+R2_OK covers/2026-12-10/s169_property_tax_zero.jpg
+SHORT_OK s170_county_no_city_yes
+R2_OK shorts/2026-12-10/s170_county_no_city_yes.mp4
+R2_OK covers/2026-12-10/s170_county_no_city_yes.jpg
+SHORT_OK s171_jobs_100
+R2_OK shorts/2026-12-10/s171_jobs_100.mp4
+R2_OK covers/2026-12-10/s171_jobs_100.jpg
+SHORT_OK s172_still_pending
+R2_OK shorts/2026-12-10/s172_still_pending.mp4
+R2_OK covers/2026-12-10/s172_still_pending.jpg
+EP17_ALL_DONE
