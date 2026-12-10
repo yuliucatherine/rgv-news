@@ -8,8 +8,19 @@ Owner decisions:
   YouTube (isAiGeneratedContent) and Instagram (isAiGenerated) labels stay on.
 - Dec 8: end captions on a question residents and investors can answer from their own experience
   (questions: optional {short_name: text}).
+- Dec 10 (TikTok test): TikTok-native cuts (publish/make_tiktok_cuts.py) take TikTok slots listed in
+  publish/tiktok_cuts.json; a regular Short scheduled into one of those slots drops TikTok automatically.
 """
+import json, os
 import trust_line
+
+_CUTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "publish", "tiktok_cuts.json")
+
+
+def tiktok_cut_slots():
+    """Slots ('YYYY-MM-DDTHH:MM') already taken by a TikTok-native cut."""
+    try: return {c["date"][:16] for c in json.load(open(_CUTS)).get("cuts", [])}
+    except Exception: return set()
 
 TIKTOK_HOURS = {18, 22}
 IG_HOURS = {12, 18, 22}
@@ -28,6 +39,7 @@ def caption(title, text, question=None):
 
 def apply(out, questions=None):
     questions = questions or {}
+    taken = tiktok_cut_slots()
     for e in out:
         n = e["name"]
         hour = int(e["date"][11:13])
@@ -37,7 +49,7 @@ def apply(out, questions=None):
             if p and p.get("text"): p["text"] = caption(title, p["text"], questions.get(n))
         if soc:
             nets = [x["network"] for x in soc["providers"]]
-            if "tiktok" in nets and (hour not in TIKTOK_HOURS or any(k in n for k in NEVER_TIKTOK)):
+            if "tiktok" in nets and (hour not in TIKTOK_HOURS or any(k in n for k in NEVER_TIKTOK) or e["date"][:16] in taken):
                 nets.remove("tiktok"); soc.pop("tiktokData", None)
             if "instagram" in nets and hour not in IG_HOURS:
                 nets.remove("instagram"); soc.pop("instagramData", None)

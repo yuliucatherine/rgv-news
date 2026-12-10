@@ -135,6 +135,8 @@ def compose_full(cfg, tl, blocks, sub, caps, total, tmp, out, base):
     hook = [l.strip("*") for l in cfg["hook"]]
     dts = [f"drawbox=x={SAFE_L}:y={SAFE_TOP + 8}:w=196:h=52:color=0xF97316@1:t=fill",
            dt(tmp, "RGV NEWS", SAFE_L + 20, SAFE_TOP + 20, 30, "Black", "0x091020")]
+    if cfg.get("series"):   # TikTok test (Dec 10): numbered series tag, e.g. "VALLEY WATCH #3" / "YOU ASKED"
+        dts.append(dt(tmp, cfg["series"], SAFE_L + 216, SAFE_TOP + 20, 30, "Black", "0xF8FAFC", border=4))
     HOOK_T = 3.5
     y = SAFE_TOP + 96
     for line in hook:   # big hook, first seconds only

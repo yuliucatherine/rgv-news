@@ -559,3 +559,22 @@ Enforced by `pipeline/visual_check.py` (runs inside the accuracy gate; hard FAIL
 4. **Log every new map/3D clip in publish/visual_ledger.json** with framing (close/mid/wide) and style; vary the style
    from the previous 2 episodes (close-up zoom, low orbit, road map, night palette, split-screen then/now, animated
    official boundaries, ground photos with slow push-ins).
+
+## TikTok-native test (owner, Dec 10, 2026: "custom videos for the different platforms"; TikTok momentum slowed)
+Diagnosis (Nov 20-Dec 10, 70 TikToks): the median held at ~535 views; what vanished were breakouts (6 videos >5K before
+Dec 2, 1 after). Breakouts were new, local, contested, concrete (trucking bankruptcies 27K; SpaceX tax "to be clear" 24.6K;
+Fluidstack 13K; port deepening 10.5K). Abstract macro (Reynosa vacancy, USMCA) did 57-534.
+The test (2 weeks, Dec 11-24): TikTok's two evening slots get TikTok-only cuts; regular Shorts keep FB / IG / YouTube.
+- Format: full-screen (`"layout": "full"`), 25-35 s, its OWN script (3 lines recorded as tNN in the episode's
+  narration.json, with claims rows): line 1 = the tension in one breath; line 2 = the two sourced facts; line 3 = the
+  catch + a question + "follow for what happens next". Big hook text for 3.5 s, series tag (`"series": "VALLEY WATCH #n"`,
+  or "YOU ASKED" for replies to viewer comments, no handles shown), close-up maps or photos (never a high flyover),
+  `"end_text": "Follow RGV News for the next one"`. Configs: episodes/<ep>/tiktok/*.json; media R2 tiktok/<day>/.
+- Topic pick: new + local + contested + something people drive past. Skip slow macro on TikTok (keep it for YouTube).
+- One "YOU ASKED" reply video a week from real viewer comments (first: desal vs Laguna Madre, Dec 11).
+- Build captions with publish/make_tiktok_cuts.py (writes publish/tiktok_cuts.json = payloads + the slot register);
+  pipeline/post_rules.py drops TikTok from any regular Short in a registered slot. Gate + headline check as usual.
+- Scheduled (first batch): Dec 11 18:20 #1 Starbase $0 city tax; Dec 11 22:20 YOU ASKED desal; Dec 12 18:20 #2 Weslaco
+  $33M; Dec 12 22:20 #3 county no / city yes; Dec 13 18:20 #4 Pharr $106M (ids in publish/tiktok_cuts_scheduled.txt).
+- Measure on Dec 17 and Dec 24 (TKPO07 views, TKPO10 shares, TKPO09 comments, TKPO13 full-watch rate) against the
+  ~535 median and the regular-Short TikToks; keep, change or drop the format.

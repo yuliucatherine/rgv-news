@@ -28,3 +28,6 @@ No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LN
 ## Viewer-question leads
 - Dec 9: TikTok viewer (desal Short) asked how the SPI desal plant would affect the Laguna Madre. Sources conflict on where the brine goes: MyRGV Jun 25 2026 says offshore intake and discharge; HyperSinc says Laguna Madre or Gulf, to be settled in review. Answer when RGV Desal files with TCEQ (Short or segment: intake, brine outfall, pipeline route across the Laguna).
 - Dec 9: TikTok viewer (trucking Chapter 11 Short, 923 views) asked whether there are early signs of weaker demand for RGV industrial/logistics space. Checked: Reynosa side softer (DATOZ Q1 2026 10.4%, highest since 2016; Solili Q3 negative net absorption); no current sourced McAllen-side vacancy figure found (latest solid CBRE ~1.3% is 2023). Candidate segment once a Q4 2026 CBRE/Colliers/NAI McAllen industrial report is out: "Is Valley warehouse demand cooling?" (residents + investors angle).
+
+## TikTok-native test (Dec 11-24)
+- First batch scheduled Dec 10: TT1 Starbase $0 city tax (Dec 11 18:20), YOU ASKED desal vs Laguna Madre (Dec 11 22:20), TT3 Weslaco $33M (Dec 12 18:20), TT2 county no/city yes (Dec 12 22:20), TT4 Pharr $106M (Dec 13 18:20). Next batch: from Ep19+ and the strongest queued stories; one YOU ASKED a week.

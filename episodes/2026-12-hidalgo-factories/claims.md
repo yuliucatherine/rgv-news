@@ -47,3 +47,12 @@ Researched Dec 9 (see research.md). Neutral: plans called plans; company and cit
 | h04 | 'just named' | time-word | RGV Business Journal, Dec 2, 2026 (Treasury/IRS designation) | 2026-12-09 |
 | h05 | as n00-n01 | status-word | as n00 | 2026-12-09 |
 | h06 | as n04 ("up to three hundred construction jobs" = 250-300) | fact | KRGV, Jul 2026; Mission EDC (Jul 29, 2026); MarkLines (Jul 28, 2026) | 2026-12-09 |
+| t07 | as n08 (TWDB $33M, Dec 3; plant nearing its limits per RGV Business Journal); "This Valley city" = Weslaco | fact | RGV Business Journal, Dec 4, 2026 | 2026-12-10 |
+| t07 | 'just stepped in' (Dec 3, 2026) / 'nearing its limits' | time-word | RGV Business Journal, Dec 4, 2026 | 2026-12-10 |
+| t08 | as n09 ($23M at 1.4%-2.8%, 30-year; $10M principal forgiveness) | fact | RGV Business Journal, Dec 4, 2026 | 2026-12-10 |
+| t09 | as n10 (~43,000 residents; no construction timeline found) | status-word | RGV Business Journal, Dec 4, 2026; searches Dec 9, 2026 | 2026-12-10 |
+| t10 | as n05 (Marmon = Berkshire Hathaway company; plans $106M plant near the Pharr-Reynosa bridge) | fact | RGV Business Journal, Dec 8, 2026 | 2026-12-10 |
+| t10 | 'plans' | status-word | RGV Business Journal, Dec 8, 2026 | 2026-12-10 |
+| t11 | as n06 (commercial kitchen equipment; 200+ employees in Reynosa; just west of U.S. 281) | fact | RGV Business Journal, Dec 8, 2026 | 2026-12-10 |
+| t12 | as n07 (no construction start found; a plan) | status-word | RGV Business Journal, Dec 8, 2026; searches Dec 9, 2026 | 2026-12-10 |
+| t11 | 'planned site' (plan, not under construction) | status-word | RGV Business Journal, Dec 8, 2026 | 2026-12-10 |

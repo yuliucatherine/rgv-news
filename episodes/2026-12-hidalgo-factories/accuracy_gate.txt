@@ -1,17 +1,5 @@
-ACCURACY GATE episodes/2026-12-hidalgo-factories  post date 2026-12-12  PASS
+ACCURACY GATE episodes/2026-12-hidalgo-factories  post date 2026-12-13  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n00: superlative ['first']
-  n01: status-word ['approved', 'planned']
-  n01: superlative ['only']
-  n02: status-word ['broke ground', 'planned']
-  n03: superlative ['first']
-  n04: superlative ['first']
-  n07: status-word ['under construction']
-  n07: time-word ['now']
-  n08: status-word ['approved']
-  n12: superlative ['biggest', 'first']
-  n13: forecast ['projected']
-  n15: status-word ['approved']
-  n15: capacity ['capacity']
+  t11: status-word ['planned']

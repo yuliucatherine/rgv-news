@@ -132,5 +132,12 @@
  "demo/ep17/locator/": {
   "same_as": "demo/ep17/v_locator.mp4",
   "episode": "2026-12-starbase-hearing"
+ },
+ "demo/tiktok/v_closeup_spi_causeway.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-spi-coast",
+  "config": "shots/tiktok/closeup_spi_causeway.json"
  }
 }

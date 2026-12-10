@@ -60,6 +60,7 @@ def short_texts(cfg):
 
 def payload_items(path):
     d = json.load(open(path))
+    if isinstance(d, dict) and isinstance(d.get("cuts"), list): return d["cuts"]   # publish/tiktok_cuts.json
     return d if isinstance(d, list) else [d]
 
 

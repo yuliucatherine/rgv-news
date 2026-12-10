@@ -50,3 +50,10 @@ Re-checked Dec 6, 2026 (searches, for Shorts posting Dec 8): RGV Desal TCEQ fili
 | h11 | (advice) near-term vs years away | opinion | as n13 | - |
 | h12 | (framing) | none | - | - |
 | hook:s106_str_rules | KRGV: the ordinance "was approved on Wednesday, February 4"; caption says "the ordinance South Padre Island approved in February" -> approved = council adoption of the ordinance, as reported; says no more than KRGV | headline-ok | KRGV, "South Padre Island rental owners face license suspension for guest violations under new ordinance" (Feb 2026) | 2026-12-04 |
+| t13 | Viewer question (TikTok comment, Dec 9) about RGV Desal's planned ~$1B SPI plant and the Laguna Madre | fact | RGV Business Journal, Jun 24, 2026 ($1B, SPI) | 2026-12-10 |
+| t14 | Developers: intake and discharge both offshore (MyRGV, Jun 25, 2026); other coverage: brine to the Laguna Madre or the Gulf, details settled in environmental review (HyperSinc); effect unknown | fact | MyRGV, Jun 25, 2026; HyperSinc (2026); searches Dec 9-10, 2026 | 2026-12-10 |
+| t14 | 'nobody knows yet' (no permit or environmental review published) | status-word | as above | 2026-12-10 |
+| t15 | RGV Desal TCEQ permit applications: preparing to file (KRGV; Border Report Jun 2026: "a couple months away"); no filing reported as of Dec 10, 2026; permits would set discharge limits | status-word | KRGV; Border Report via CBS42 (Jun 2026); MyRGV Aug 11, 2026; searches Dec 10, 2026 | 2026-12-10 |
+| t15 | 'yet' / 'when they're filed' | time-word | as above | 2026-12-10 |
+| t13 | 'planned' (RGV Desal plant: proposed, permits not yet filed) | status-word | RGV Business Journal, Jun 24, 2026; KRGV; searches Dec 10, 2026 | 2026-12-10 |
+| t14 | 'will be settled in environmental review' (attributed to other coverage) / 'would be offshore' (developers' plan) | forecast | MyRGV, Jun 25, 2026; HyperSinc (2026) | 2026-12-10 |

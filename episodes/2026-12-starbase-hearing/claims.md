@@ -37,3 +37,12 @@ Not used: vote count / abatement % / term / value (not reported by KRGV; one tra
 | h05 | as n03 | fact | KRGV, Dec 9, 2026 (Starbase commissioners approve tax break agreement with SpaceX) | 2026-12-10 |
 | h06 | as n10-n12, n15 | status-word | as n10-n12 | 2026-12-10 |
 | n16 | (closing) no factual claim; sources in description | opinion | - | - |
+| t01 | Starbase non-binding resolution: intends to eliminate city property taxes FY2027 ("said it intends"); mayor: SpaceX agreements are "a path to a city tax bill of zero"; city payments come from the SpaceX agreements ("leans on payments from SpaceX") | fact | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t01 | 'just said it intends' (Dec 9) | time-word | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t02 | as n00, n04 (Dec 9 approval; 26 fixed payments, $556M+ through 2051) | fact | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t02 | 'On December ninth' | time-word | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t03 | as n06 (non-binding; county and school taxes not affected) | status-word | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t04 | as n00 (county Nov 17; city Dec 9; 22 days) | fact | KRGV, Dec 9, 2026; MyRGV, Nov 17, 2026 | 2026-12-10 |
+| t05 | as n08, n09 + mayor quote "generational investment, with guaranteed payments to the city" | fact | Texas Tax Code Ch. 312; Newsweek (Nov 2026); KRGV, Dec 9, 2026 | 2026-12-10 |
+| t06 | (closing question) no factual claim | opinion | - | - |
+| t02 | 'approved' (Dec 9 vote) | status-word | KRGV, Dec 9, 2026 | 2026-12-10 |

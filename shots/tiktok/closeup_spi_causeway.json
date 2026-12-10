@@ -1,0 +1,2 @@
+{"center": [-97.1649, 26.0853], "out": "demo/tiktok/v_closeup_spi_causeway.mp4", "start_m": 7000, "end_m": 1000, "seconds": 13, "fps": 30, "size": [1920, 1080],
+ "pin": "Queen Isabella Causeway at Padre Blvd, South Padre Island", "roads": "zip://data/geo/tl_2023_48061_roads.zip", "label_below_m": 2600, "max_labels": 5, "drift_deg": -6, "grade": "day"}

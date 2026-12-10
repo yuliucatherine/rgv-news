@@ -1,0 +1,53 @@
+"""TikTok-native cuts (owner Dec 10, 2026: "try different videos for different platforms"; TikTok test, 2 weeks).
+Full-screen, tension-first, ~25-35 s, numbered "VALLEY WATCH" series + "YOU ASKED" reply videos, posted to TikTok only
+in the evening TikTok slots (18:20 / 22:20 CT). Regular Shorts keep FB / IG / YouTube; post_rules drops TikTok from any
+regular Short scheduled into a slot listed here (publish/tiktok_cuts.json).
+
+Usage: python3 publish/make_tiktok_cuts.py   -> writes publish/tiktok_cuts.json (payloads + slot register), runs headline check
+Media on R2: tiktok/<DAY>/<name>.mp4 (upload with pipeline/r2_upload.py and verify the ETag first).
+"""
+import json, os, subprocess, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
+import trust_line
+
+R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = "2026-12-10"
+TAIL = "Narration is AI-generated. Not financial advice."
+YT = "Full breakdown on our YouTube channel: search RGV News."
+MUS = 'Music: "{}" by Kevin MacLeod (incompetech.com), CC BY 4.0.'
+CUTS = [
+ ("tt1_zero_city_tax", "2026-12-11T18:20:00", "Starbase says it intends to take its city property tax to zero",
+  "On Dec. 9, Starbase approved a tax abatement and an economic development agreement with SpaceX: 26 fixed payments to the city, more than $556 million through 2051. The city also passed a non-binding resolution saying it intends to eliminate its property tax in fiscal 2027. County and school taxes don't change.",
+  "Would you make that trade? Tell us below.", "Source: KRGV (Dec 9, 2026).", "Deliberate Thought",
+  "#Starbase #SpaceX #PropertyTax #RioGrandeValley #Texas"),
+ ("tt5_desal_laguna", "2026-12-11T22:20:00", "You asked: will the South Padre desal plant hurt the Laguna Madre?",
+  "Honest answer: nobody knows yet. RGV Desal's developers say the seawater intake and brine discharge would both be offshore (MyRGV, Jun 2026); other coverage says the outfall will be settled in environmental review. We haven't seen the state permit applications filed yet, and those permits will set the discharge limits.",
+  "What should we look into next? Tell us below.", "Sources: MyRGV (Jun 25, 2026); KRGV; Border Report (Jun 2026).", "Unanswered Questions",
+  "#SouthPadreIsland #LagunaMadre #Desalination #Water #Texas"),
+ ("tt3_weslaco_sewer", "2026-12-12T18:20:00", "Weslaco's sewer plant is nearing its limits. The state just stepped in with $33M",
+  "The Texas Water Development Board approved $33 million for Weslaco's wastewater plant: a 30-year loan of $23 million at 1.4% to 2.8% interest, plus $10 million the city won't have to repay. About 43,000 people live in Weslaco. No construction date yet.",
+  "Seen Weslaco grow? Tell us below.", "Source: RGV Business Journal (Dec 4, 2026), Texas Water Development Board.", "Rising Tide",
+  "#Weslaco #Water #Infrastructure #RioGrandeValley #Texas"),
+ ("tt2_county_no_city_yes", "2026-12-12T22:20:00", "Cameron County said no to SpaceX's tax break. 22 days later, Starbase said yes",
+  "In Texas, each taxing unit decides its own abatement. Cameron County commissioners declined SpaceX's county request on Nov. 17; the city of Starbase approved its own agreements on Dec. 9. Newsweek reported that two of the city's three commissioners work for SpaceX; the mayor calls the deal a generational investment with guaranteed payments.",
+  "Who should decide tax breaks like this? Tell us below.", "Sources: KRGV (Dec 9, 2026); MyRGV (Nov 17, 2026); Newsweek (Nov 2026).", "I Can Feel it Coming",
+  "#Starbase #CameronCounty #SpaceX #RioGrandeValley #Texas"),
+ ("tt4_pharr_106m", "2026-12-13T18:20:00", "A Berkshire Hathaway company plans a $106M factory near the Pharr bridge",
+  "Marmon Foodservice Technologies, which makes commercial kitchen equipment and already employs 200+ people in Reynosa, plans a $106 million manufacturing site just west of U.S. 281 near the Pharr-Reynosa bridge, the RGV Business Journal reports. No construction date yet: it's a plan, not a project.",
+  "Should the Valley chase more factories? Tell us below.", "Source: RGV Business Journal (Dec 8, 2026).", "Crusade - Heavy Industry",
+  "#Pharr #Manufacturing #Jobs #RioGrandeValley #Texas"),
+]
+out = []
+for n, when, title, body, q, src, track, tags in CUTS:
+    assert len(title) <= 100, title
+    text = (f"{title}\n\n{trust_line.TRUST_SHORT}\n\n{body}\n\n{q}\n\n{YT}\n\n"
+            f"{src} Close-up maps over USGS imagery with Census street names. {MUS.format(track)} {TAIL}\n\n{tags}")
+    p = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
+         "media": [f"{R2}/tiktok/{DAY}/{n}.mp4"], "mediaAltText": [],
+         "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,
+         "smartLinkData": {"ids": []}, "text": text, "providers": [{"network": "tiktok"}],
+         "tiktokData": {"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": False}}
+    out.append({"name": n, "date": when, "social": p})
+json.dump({"cuts": out}, open("publish/tiktok_cuts.json", "w"), indent=1, ensure_ascii=False)
+print(len(out), "cuts", max(len(c["social"]["text"]) for c in out), "max chars")
+r = subprocess.run([sys.executable, "pipeline/headline_check.py", "--payload", "publish/tiktok_cuts.json"])
+sys.exit(r.returncode)
