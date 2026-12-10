@@ -137,6 +137,12 @@ def main():
     from collections import Counter as _C
     for v, n in _C(_vids(tl.get("blocks", []))).items():
         if n > 3: warns.append(f"animation used {n} times in this episode: {v} (max 3; vary the visuals)")
+    # Visual variety (owner, Dec 10, 2026): close street-level maps, at most one high flyover, nothing reused much
+    if not _one:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import visual_check as _vc
+        _vf, _vw, _vk = _vc.check(ep)
+        fails += [f"visual: {x}" for x in _vf]; warns += [f"visual: {x}" for x in _vw]
     # Layout rule (Nov 30, 2026): big kinetic words may only sit over a photo or video, never over a text card
     for k, b in enumerate(tl.get("blocks", [])):
         if _kin_keep is not None: break   # --short: shorts_from_episode.py drops kinetic text, so nothing can overlap

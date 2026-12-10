@@ -1,0 +1,4 @@
+{"center": [-98.1633, 26.3017], "out": "demo/test/v_closeup_edinburg.mp4",
+ "start_m": 5000, "end_m": 650, "seconds": 3, "fps": 30, "size": [1920, 1080],
+ "pin": "Edinburg City Hall area", "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2400, "max_labels": 6, "drift_deg": 6, "grade": "day"}

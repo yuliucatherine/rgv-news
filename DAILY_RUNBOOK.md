@@ -542,3 +542,20 @@ cards. From Ep16 on:
    as the narrator reaches each row). Aim for no more than 3 plain navy cards per episode. Short hooks use a ground
    photo or a Blender clip, not a satellite still.
 First used on Ep16 (episodes/2026-12-edinburg-growth/make_timeline.py; v1 kept as make_timeline_v1.py).
+
+## Close-up maps and no heavy reuse (owner, Dec 10, 2026: "use closer, more zoomed in maps instead of like always the high flyover. try to be more creative and don't reuse anything too much")
+Enforced by `pipeline/visual_check.py` (runs inside the accuracy gate; hard FAIL from Ep17 on, report-only for older episodes).
+1. **At least 2 close, street-level maps per episode** (view about 1 km across or less: roofs, cars, street names).
+   - `python3 pipeline/closeup_zoom.py <config.json>`: a drop-in zoom over real USGS aerials (~0.6 m/px, nested so it
+     stays sharp) from ~5 km to ~650 m, with real street names (Census TIGER/Line) and a pin. Vary `grade` (day/dusk/mono),
+     `drift_deg`, start/end widths and the pin between shots. Example: shots/test/closeup_edinburg.json.
+     TIGER roads exist for Hidalgo (data/tiger_48215); fetch the county's tl_2024_<fips>_roads for others (Cameron 48061).
+   - Or a low Blender orbit: radius <= ~600 m, low height, texture_hi from aerial_fetch.py for a ~1.5 km box.
+   - Pin text says only what sources support ("Pictured: area around ..."); never pin an unconfirmed project site.
+2. **At most 1 wide/high flyover per episode**, and never as a Short's first shot. Short hooks open close, on a
+   ground photo, or on a card, never on a top-down still or a high flyover.
+3. **Reuse limits:** no picture or clip from another episode (photos too, not just animations); the same picture or
+   clip at most 2 times in an episode (Blender stills count against their clip); at most 2 top-down satellite stills.
+4. **Log every new map/3D clip in publish/visual_ledger.json** with framing (close/mid/wide) and style; vary the style
+   from the previous 2 episodes (close-up zoom, low orbit, road map, night palette, split-screen then/now, animated
+   official boundaries, ground photos with slow push-ins).

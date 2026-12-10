@@ -1,0 +1,27 @@
+{
+ "demo/ep16v2/v_roadmap_s.mp4": {
+  "framing": "wide",
+  "style": "road_map",
+  "episode": "2026-12-edinburg-growth"
+ },
+ "demo/ep16v2/roadmap/": {
+  "framing": "wide",
+  "style": "road_map",
+  "episode": "2026-12-edinburg-growth"
+ },
+ "demo/ep16v2/v_utrgv_s.mp4": {
+  "framing": "mid",
+  "style": "morning_orbit",
+  "episode": "2026-12-edinburg-growth"
+ },
+ "demo/ep16v2/utrgv/": {
+  "framing": "mid",
+  "style": "morning_orbit",
+  "episode": "2026-12-edinburg-growth"
+ },
+ "demo/ep15/v_mcallen_north_s.mp4": {
+  "framing": "wide",
+  "style": "golden_flyover",
+  "episode": "2026-12-mcallen-health"
+ }
+}
