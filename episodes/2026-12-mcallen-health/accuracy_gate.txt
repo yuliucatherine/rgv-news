@@ -1,7 +1,7 @@
-ACCURACY GATE episodes/2026-12-mcallen-health  post date 2026-12-12  PASS
+ACCURACY GATE episodes/2026-12-mcallen-health  post date 2026-12-11  PASS
 
+WARN n12 repeats much of the hook h08 (8 shared phrases, e.g. 'about two hundred twelve'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  h04: status-word ['proposed']
-  n10: superlative ['biggest']
-  n11: time-word ['now']
+  n12: time-word ['Now']
+  n13: superlative ['first']
