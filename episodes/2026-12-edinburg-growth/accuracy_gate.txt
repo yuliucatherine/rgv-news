@@ -1,29 +1,5 @@
-ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-10  PASS
+ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-12  PASS
 
-WARN visual: (legacy, report only) 2 wide/high flyover shots (max 1): use a close-up zoom or low orbit instead
-WARN visual: (legacy, report only) 0 close street-level maps (need 2+): pipeline/closeup_zoom.py or a low orbit (<= ~1 km view)
-WARN visual: (legacy, report only) used 3 times in the episode (max 2): demo/ep16v2/v_roadmap_s.mp4
-WARN visual: (legacy, report only) used 7 times in the episode (max 2): demo/ep16v2/roadmap/
-WARN visual: (legacy, report only) used 3 times in the episode (max 2): demo/ep16v2/v_utrgv_s.mp4
-WARN visual: (legacy, report only) used 3 times in the episode (max 2): assets/photos/ep16/ground/g_city_hall.jpg
-WARN visual: (legacy, report only) s154_retail_2b: hook on a wide shot (demo/ep16v2/v_roadmap_s.mp4); open close or on a ground photo
-WARN visual: (legacy, report only) s158_127_subdivisions: hook on a wide shot (demo/ep16v2/v_roadmap_s.mp4); open close or on a ground photo
+WARN n08 repeats much of the hook h05 (10 shared phrases, e.g. 'a biomedical research center'): cut unless it adds new facts
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n01: time-word ['now']
-  n01: superlative ['first']
-  n02: status-word ['planned']
-  n03: forecast ['expects']
-  n03: superlative ['first']
-  n05: superlative ['first']
-  n06: status-word ['proposed']
-  n06: time-word ['Now', 'this year']
-  n07: status-word ['planned', 'under construction']
-  n09: time-word ['Now']
-  n11: status-word ['planned']
-  n12: status-word ['proposed']
-  n12: capacity ['capacity']
-  n13: status-word ['planned']
-  n13: time-word ['today']
-  n14: capacity ['capacity']
-  n16: superlative ['only']
