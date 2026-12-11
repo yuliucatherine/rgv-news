@@ -149,3 +149,4 @@
 - Comments: vidIQ has 0 credits (resets Dec 18) and canReply is false; skipped.
 - Ep19 (Dec 13) produced: Starr County Loop 195 + Union WSC water. Researched, claims, 26 lines recorded (James), 4 close-ups + 1 locator + 3 Commons photos, built (4.3 min), QC'd (2 cards fixed), gate PASS, on R2. Scheduled: episode 463359736 (Dec 13 17:00), Story 463377672 (17:10), TikTok VALLEY WATCH #5 463340462 (Dec 13 22:20). Shorts s173-s178 rendering; Shorts task trig_018K4Q2PCLW6C9C8nXv35ggE (Dec 13 17:30).
 - Blocked hosts (not worked around): rd.usda.gov, tdlr.texas.gov, ftp.dot.state.tx.us, constructionequipmentguide.com, rgcedc.com (USDA figures cited from search quotes, labeled as such in claims.md).
+- Ep19 Shorts s173-s178 rendered, QC'd, on R2 shorts/2026-12-10 + covers (12 R2_OK, publish/ep19_shorts_r2.log).
