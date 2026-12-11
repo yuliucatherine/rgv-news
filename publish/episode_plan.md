@@ -32,3 +32,6 @@ No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LN
 
 ## TikTok-native test (Dec 11-24)
 - First batch scheduled Dec 10: TT1 Starbase $0 city tax (Dec 11 18:20), YOU ASKED desal vs Laguna Madre (Dec 11 22:20), TT3 Weslaco $33M (Dec 12 18:20), TT2 county no/city yes (Dec 12 22:20), TT4 Pharr $106M (Dec 13 18:20). Next batch: from Ep19+ and the strongest queued stories; one YOU ASKED a week.
+
+## Format change from Ep20 (owner Dec 10)
+Episodes are built as self-contained chunks, each opening on its own hook line, so every chunk can be cut as a Short with a natural start (DAILY_RUNBOOK.md "Chunked episodes"). Separate hNN hooks only where needed.

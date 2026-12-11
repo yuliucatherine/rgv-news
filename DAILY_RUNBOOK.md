@@ -578,3 +578,22 @@ The test (2 weeks, Dec 11-24): TikTok's two evening slots get TikTok-only cuts; 
   $33M; Dec 12 22:20 #3 county no / city yes; Dec 13 18:20 #4 Pharr $106M (ids in publish/tiktok_cuts_scheduled.txt).
 - Measure on Dec 17 and Dec 24 (TKPO07 views, TKPO10 shares, TKPO09 comments, TKPO13 full-watch rate) against the
   ~535 median and the regular-Short TikToks; keep, change or drop the format.
+
+## Chunked episodes: every section opens on its own hook (owner, Dec 10, 2026; starts with Ep20, Dec 14)
+Owner asked to build the long videos as chunks so each one splits cleanly into a Short with its own opening hook.
+- Write each Part as a SELF-CONTAINED chunk of ~30-50 s (2-4 narration lines). It must make sense to someone who
+  saw nothing before it.
+- The FIRST line of every chunk is a tension line that works both inside the episode and as a Short hook: place +
+  number + the catch, one breath, no hype ("Phase two was expected to go out for bids this fall. We couldn't find a
+  contract."). Not "you won't believe" clickbait; the long video must still flow.
+- No back-references inside a chunk ("as we said", "that plant", "it"): re-name the place/thing and the key number
+  in a short phrase.
+- The LAST line of every chunk ends on a clean, complete thought (a Short can end there), ideally the open question.
+- Mark chunks in narration.json with "chunk": "<short_name>" on each line; a Short config is then just its chunk's
+  blocks (first block = the hook line, opening on a close-up or ground photo; never a wide shot or top-down still).
+- Separate hNN hook recordings only where a chunk's opener isn't strong enough (target 0-2 per episode, plus the
+  cold open). TikTok-native tNN lines stay separate (different format).
+- Claims: the chunk's hook line is an episode line, so its claims rows double as the Short's. headline_check still
+  runs on every Short title.
+- Episode length stays ~4-5 min (6-8 chunks incl. cold open and watch list); the cold open is the episode's hook and
+  the "what it means" + watch list chunks can be Shorts too.
