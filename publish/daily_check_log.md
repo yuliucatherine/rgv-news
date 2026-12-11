@@ -141,3 +141,11 @@
 - post_rules now drops TikTok from regular Shorts in those slots (publish/tiktok_cuts.json register). headline_check reads the cuts file.
 - Daily task updated (step 3b) to keep TikTok slots filled with cuts through Dec 24; week-1 review scheduled Dec 17 10:00 CT.
 - Dec 10 17:30 Ep16 Shorts task: Ep16 live (YT HFjItqkfdwM). Scheduled s155 Dec 10 18:20 (FB/IG/TT 463201595, YT 463201845), s160 Dec 11 14:20 (FB 463202857, YT 463203142), s157 Dec 12 10:20 (FB 463203452, YT 463203704). Claims re-checked Dec 10 (no changes); added status-word rows h01/h08. Variety OK. s153/s156 (campus orbit), s154/s158 (high flyover hook), s159 queued.
+
+## Dec 10 evening daily check (19:43 CT task)
+- Next 72 h checked: no failed posts; every TikTok post isAigc off with the trust line in the first two paragraphs. Gates PASS for all posts in the next 48 h (Shorts s100, s148, s144, s160, s157; Ep17 and Ep18; TikTok cuts tt1, tt5, tt3, tt2, tt4).
+- Variety FAIL fixed: s157 (UTRGV biomedical center; counted as health_jobs) sat right before s144 (hospital, Dec 12 12:20); moved to Dec 13 10:20 (FB 463311351, YT 463311563). Logged in publish/moves_2026-12-10.txt.
+- Filled slots: s147 Palmview ER (Ep15), Dec 10 22:20 (FB/IG/TT 463311830, YT 463312079); s107 SPI hotel tax (Ep12), Dec 11 16:20 (FB 463312503, YT 463312682). Added QUESTIONS to make_ep12_shorts.py (s107 had no caption question).
+- Comments: vidIQ has 0 credits (resets Dec 18) and canReply is false; skipped.
+- Ep19 (Dec 13) produced: Starr County Loop 195 + Union WSC water. Researched, claims, 26 lines recorded (James), 4 close-ups + 1 locator + 3 Commons photos, built (4.3 min), QC'd (2 cards fixed), gate PASS, on R2. Scheduled: episode 463359736 (Dec 13 17:00), Story 463377672 (17:10), TikTok VALLEY WATCH #5 463340462 (Dec 13 22:20). Shorts s173-s178 rendering; Shorts task trig_018K4Q2PCLW6C9C8nXv35ggE (Dec 13 17:30).
+- Blocked hosts (not worked around): rd.usda.gov, tdlr.texas.gov, ftp.dot.state.tx.us, constructionequipmentguide.com, rgcedc.com (USDA figures cited from search quotes, labeled as such in claims.md).
