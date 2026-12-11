@@ -139,5 +139,60 @@
   "grade": "day",
   "episode": "2026-12-spi-coast",
   "config": "shots/tiktok/closeup_spi_causeway.json"
+ },
+ "demo/ep19/v_closeup_rgc_fm755.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-starr-loop195",
+  "config": "shots/ep19/closeup_rgc_fm755.json"
+ },
+ "demo/ep19/closeup_rgc_fm755/": {
+  "same_as": "demo/ep19/v_closeup_rgc_fm755.mp4",
+  "episode": "2026-12-starr-loop195"
+ },
+ "demo/ep19/v_closeup_fm3167.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-starr-loop195",
+  "config": "shots/ep19/closeup_fm3167.json"
+ },
+ "demo/ep19/closeup_fm3167/": {
+  "same_as": "demo/ep19/v_closeup_fm3167.mp4",
+  "episode": "2026-12-starr-loop195"
+ },
+ "demo/ep19/v_closeup_roma_lomablanca.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-starr-loop195",
+  "config": "shots/ep19/closeup_roma_lomablanca.json"
+ },
+ "demo/ep19/closeup_roma_lomablanca/": {
+  "same_as": "demo/ep19/v_closeup_roma_lomablanca.mp4",
+  "episode": "2026-12-starr-loop195"
+ },
+ "demo/ep19/v_closeup_fm1430.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-starr-loop195",
+  "config": "shots/ep19/closeup_fm1430.json"
+ },
+ "demo/ep19/closeup_fm1430/": {
+  "same_as": "demo/ep19/v_closeup_fm1430.mp4",
+  "episode": "2026-12-starr-loop195"
+ },
+ "demo/ep19/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "sand",
+  "episode": "2026-12-starr-loop195",
+  "config": "shots/ep19/locator.json"
+ },
+ "demo/ep19/locator/": {
+  "same_as": "demo/ep19/v_locator.mp4",
+  "episode": "2026-12-starr-loop195"
  }
 }

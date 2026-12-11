@@ -1,4 +1,4 @@
-ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-12  PASS
+ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-13  PASS
 
 WARN n08 repeats much of the hook h05 (10 shared phrases, e.g. 'a biomedical research center'): cut unless it adds new facts
 

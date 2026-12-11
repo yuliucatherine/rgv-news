@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.7446,
+  26.3443
+ ],
+ "out": "demo/ep19/v_closeup_fm1430.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "FM 1430 at U.S. 83, southeast of Rio Grande City",
+ "roads": "zip://data/geo/tl_2023_48427_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": -4,
+ "grade": "day"
+}

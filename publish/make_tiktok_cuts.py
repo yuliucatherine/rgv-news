@@ -35,6 +35,11 @@ CUTS = [
   "Marmon Foodservice Technologies, which makes commercial kitchen equipment and already employs 200+ people in Reynosa, plans a $106 million manufacturing site just west of U.S. 281 near the Pharr-Reynosa bridge, the RGV Business Journal reports. No construction date yet: it's a plan, not a project.",
   "Should the Valley chase more factories? Tell us below.", "Source: RGV Business Journal (Dec 8, 2026).", "Crusade - Heavy Industry",
   "#Pharr #Manufacturing #Jobs #RioGrandeValley #Texas"),
+ ("tt6_loop195_20yrs", "2026-12-13T22:20:00", "20 years of talk: Starr County's U.S. 83 bypass is being built, one phase of three",
+  "State Loop 195 is TxDOT's planned 17-mile, four-lane relief route from Rio Grande City to Roma, estimated at about $240 million. Phase 1, a $62 million stretch from FM 755 to FM 3167, was 38% complete as of July 1, 2026. Phase 2 was expected to go out for bids in late 2026; Phase 3 is tentatively set for February 2028.",
+  "Live in Rio Grande City or Roma? Will it help your commute? Tell us below.",
+  "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026).", "Rising Tide",
+  "#StarrCounty #Loop195 #RioGrandeCity #Roma #Texas"),
 ]
 out = []
 for n, when, title, body, q, src, track, tags in CUTS:

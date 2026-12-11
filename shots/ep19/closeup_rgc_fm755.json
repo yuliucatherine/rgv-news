@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.8146,
+  26.3781
+ ],
+ "out": "demo/ep19/v_closeup_rgc_fm755.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "FM 755 at U.S. 83, Rio Grande City",
+ "roads": "zip://data/geo/tl_2023_48427_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 5,
+ "grade": "day"
+}

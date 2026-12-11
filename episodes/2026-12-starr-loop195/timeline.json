@@ -1,0 +1,619 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep19/episode19.mp4",
+ "audio_dir": "episodes/2026-12-starr-loop195/audio",
+ "narration_json": "episodes/2026-12-starr-loop195/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 0,
+    "offset": 25
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 1,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 2,
+    "offset": 10
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 4,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 5,
+    "offset": 70
+   },
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 6,
+    "offset": 35
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "n00",
+   "visuals": [
+    {
+     "video": "demo/ep19/v_closeup_rgc_fm755.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: Starr County's new highway",
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "BUILT, BIDDING OR STUDY?",
+      "items": [
+       "Under construction: Phase 1 ($62M)",
+       "Waiting on a contract: Phase 2",
+       "Bids tentatively Feb 2028: Phase 3",
+       "A study: extension to Edinburg"
+      ],
+      "accent": "teal",
+      "bg": "assets/photos/ep19/ground/g_rgc_courthouse.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.45
+      ],
+      "footer": "Rio Grande City · Photo: montezano, CC BY-SA 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT; KRGV; USDA; Census Bureau",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "A BYPASS FOR U.S. 83",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: What's being built",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n02",
+   "visuals": [
+    {
+     "image": "assets/photos/ep19/ground/g_rgc_courthouse.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.6,
+      0.48
+     ],
+     "credit": "Rio Grande City · Photo: montezano, CC BY-SA 3.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n03",
+   "visuals": [
+    {
+     "video": "demo/ep19/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n04",
+   "visuals": [
+    {
+     "video": "demo/ep19/v_closeup_fm3167.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Phase 1 progress, per TxDOT (July 1, 2026)",
+      "big": "38%",
+      "lines": [
+       "complete",
+       "Los Olmos Bridge: ~0.7 mile long",
+       "Four lanes, divided"
+      ],
+      "accent": "orange",
+      "bg": "demo/ep19/closeup_fm3167/f0060.png",
+      "bg_mode": "side",
+      "footer": "FM 3167 at U.S. 83 · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Jul 1, 2026), TxDOT",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "WHAT'S STILL AHEAD",
+      "accent": "orange",
+      "bg": "assets/photos/ep19/ground/g_roma_plaza.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Roma · Photo: ALAN SCHMIERER, CC0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Phases 2 and 3",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n06",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "STATE LOOP 195: THE SCHEDULE",
+      "points": [
+       [
+        "Dec 2025",
+        "Phase 1 kicked off ($62M)"
+       ],
+       [
+        "Late 2026",
+        "Phase 2: bids expected"
+       ],
+       [
+        "Feb 2028",
+        "Phase 3: bids (tentative)"
+       ]
+      ],
+      "accent": "teal",
+      "bg": "demo/ep19/locator/f0300.png",
+      "bg_mode": "full",
+      "footer": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n07",
+   "visuals": [
+    {
+     "video": "demo/ep19/v_closeup_roma_lomablanca.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "A ROAD TO EDINBURG?",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The Edinburg extension study",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n08",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "LOOP 195 EXTENSION: WHERE IT STANDS",
+      "items": [
+       "TxDOT feasibility study: Rio Grande City to Edinburg",
+       "Public meetings: Dec 16-18, 2025",
+       "Not a funded route",
+       "Findings: none published that we found"
+      ],
+      "accent": "blue",
+      "bg": "assets/photos/ep19/ground/g_roma_a.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Roma · Photo: ALAN SCHMIERER, CC0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2025): TxDOT feasibility study",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "WATER: A NEW RIVER INTAKE",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Union Water Supply's new intake",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n09",
+   "visuals": [
+    {
+     "video": "demo/ep19/v_closeup_fm1430.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA Rural Development (Oct 29, 2026); Bureau of Reclamation (2023 application)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n10",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "USDA MONEY FOR UNION WATER SUPPLY",
+      "rows": [
+       [
+        "Emergency grant: new river intake",
+        0.781,
+        "$781K"
+       ],
+       [
+        "Loan: plant and lines",
+        8.541,
+        "$8.5M"
+       ],
+       [
+        "Grant: plant and lines",
+        20.404,
+        "$20.4M"
+       ]
+      ],
+      "accent": "teal",
+      "note": "USDA Rural Development, Oct 29, 2026 · construction schedule: not found",
+      "bg": "demo/ep19/closeup_fm1430/f0060.png",
+      "bg_mode": "side",
+      "footer": "FM 1430 at U.S. 83 · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA Rural Development (Oct 29, 2026); Bureau of Reclamation (2023 application)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "STARR COUNTY BY THE NUMBERS",
+      "accent": "orange",
+      "bg": "assets/photos/ep19/ground/g_roma_a.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Roma · Photo: ALAN SCHMIERER, CC0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: Starr County by the numbers",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n11",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Starr County (Census estimate, 2025)",
+      "big": "~66,300",
+      "lines": [
+       "residents, roughly flat since 2020 (65,920)",
+       "Median household income: $37,639",
+       "Below the poverty line: 35.4%"
+      ],
+      "accent": "blue",
+      "bg": "assets/photos/ep19/ground/g_roma_plaza.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Roma · Photo: ALAN SCHMIERER, CC0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Census Bureau QuickFacts (2025 estimate; ACS 2020-2024)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 6",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 6",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 6: What it means for residents, builders and lenders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "n12",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LIVE ALONG U.S. 83",
+      "items": [
+       "Construction around FM 755 and FM 3167",
+       "Goal: fewer cars at the signals in town",
+       "Full route needs 2 more phases"
+      ],
+      "accent": "orange",
+      "bg": "demo/ep19/closeup_rgc_fm755/f0060.png",
+      "bg_mode": "side",
+      "footer": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n13",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD OR INVEST",
+      "items": [
+       "Land near a new four-lane road",
+       "Check TxDOT's schematic for access points",
+       "Only Phase 1 is under construction"
+      ],
+      "accent": "blue",
+      "bg": "demo/ep19/closeup_roma_lomablanca/f0060.png",
+      "bg_mode": "side",
+      "footer": "U.S. 83 at Loma Blanca Rd (Roma area) · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n14",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LEND OR INSURE",
+      "items": [
+       "Phase 2: waiting on a contract",
+       "Phase 3: bids penciled in for 2028",
+       "Edinburg extension: a study"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n15",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Union Water Supply customers",
+      "big": "$781K",
+      "lines": [
+       "announced for a new river intake",
+       "Construction schedule: not found yet"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA Rural Development (Oct 29, 2026); Bureau of Reclamation (2023 application)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "n16",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Phase 2 contract award",
+       "Phase 1 finish date",
+       "Edinburg study findings",
+       "Union's construction schedule"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: TxDOT; KRGV; USDA; Census Bureau",
+   "credit_y": 1000
+  }
+ ]
+}

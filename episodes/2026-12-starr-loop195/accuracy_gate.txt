@@ -1,0 +1,17 @@
+ACCURACY GATE episodes/2026-12-starr-loop195  post date 2026-12-13  PASS
+
+WARN visual: style 'locator_pins (sand)' also used in 2026-12-starbase-hearing; pick another for variety
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n00: status-word ['planned', 'under construction']
+  n00: superlative ['first']
+  n01: superlative ['only']
+  n02: time-word ['Today']
+  n05: superlative ['biggest', 'first']
+  n06: forecast ['expected']
+  n07: superlative ['only']
+  n09: superlative ['only']
+  n12: forecast ['expect']
+  n13: status-word ['under construction']
+  n13: forecast ['will be']
+  n13: superlative ['only']

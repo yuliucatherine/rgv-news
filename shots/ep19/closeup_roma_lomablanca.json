@@ -1,0 +1,21 @@
+{
+ "center": [
+  -99.0301,
+  26.4601
+ ],
+ "out": "demo/ep19/v_closeup_roma_lomablanca.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "U.S. 83 at Loma Blanca Rd (Roma area)",
+ "roads": "zip://data/geo/tl_2023_48427_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 4,
+ "grade": "mono"
+}
