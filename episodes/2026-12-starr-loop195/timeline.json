@@ -250,10 +250,7 @@
         "Phase 3: bids (tentative)"
        ]
       ],
-      "accent": "teal",
-      "bg": "demo/ep19/locator/f0300.png",
-      "bg_mode": "full",
-      "footer": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water"
+      "accent": "teal"
      },
      "weight": 1.0
     }
@@ -378,23 +375,23 @@
       "title": "USDA MONEY FOR UNION WATER SUPPLY",
       "rows": [
        [
-        "Emergency grant: new river intake",
+        "Intake grant",
         0.781,
         "$781K"
        ],
        [
-        "Loan: plant and lines",
+        "Loan",
         8.541,
         "$8.5M"
        ],
        [
-        "Grant: plant and lines",
+        "Grant",
         20.404,
         "$20.4M"
        ]
       ],
       "accent": "teal",
-      "note": "USDA Rural Development, Oct 29, 2026 · construction schedule: not found",
+      "note": "Intake grant: new river intake and pumps · Loan + grant: treatment plant and new water lines",
       "bg": "demo/ep19/closeup_fm1430/f0060.png",
       "bg_mode": "side",
       "footer": "FM 1430 at U.S. 83 · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"

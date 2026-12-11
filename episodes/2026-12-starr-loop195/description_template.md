@@ -18,7 +18,7 @@ SOURCES
 VISUALS
 Photos (Wikimedia Commons):
 {photos}
-Close-up maps by RGV News over USGS The National Map imagery (public domain) with U.S. Census TIGER/Line street names; pins mark where FM roads meet U.S. 83 (and U.S. 83 at Loma Blanca Road in Roma), not the Loop 195 alignment, which is not drawn. County map from U.S. Census Bureau boundaries and TIGER/Line data.
+Close-up maps by RGV News over USGS The National Map imagery (public domain) with U.S. Census TIGER/Line street names; pins mark where FM roads meet U.S. 83 (and U.S. 83 at Loma Blanca Road, in the Roma area), not the Loop 195 alignment, which is not drawn. County map from U.S. Census Bureau boundaries and TIGER/Line data.
 
 MUSIC
 {music} by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

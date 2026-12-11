@@ -18,7 +18,8 @@ lines = []
 for p in used:
     c = cred[os.path.splitext(os.path.basename(p))[0]]
     name = c.get("title") or c.get("place") or re.sub(r"\s*\(\d{6,}\)", "", os.path.splitext(c["file"])[0])
-    lines.append(f"- {name}: {c['artist']}, {c['license']}")
+    ln = f"- {name}: {c['artist']}, {c['license']}"
+    if ln not in lines: lines.append(ln)
 NAMES = {"Crusade_Heavy_Industry": "Crusade - Heavy Industry"}
 music = [NAMES.get(os.path.basename(s["track"])[:-4], os.path.basename(s["track"])[:-4].replace("_", " ")) for s in tl["music"]["segments"]]
 mus = ", ".join(f'"{m}"' for m in music[:-1]) + f' and "{music[-1]}"'
