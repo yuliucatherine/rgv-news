@@ -42,7 +42,7 @@ s67_refinery_permit_clock | ep9 2026-12-energy-bets | Dec 10+ | drafts at Dec 22
 #   Topic is spi_coast for variety.py: max 2 a day, never back to back. s106 and s108 share the a_spi_mid photo: keep 2+ days apart.
 s108_new_mayor | ep12 2026-12-spi-coast | Dec 9+ | open slot | re-check any Patel council actions
 
-s105_spi_191m, s107_hot_17, s111_convention, s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |
+s105_spi_191m, s111_convention (gate FAIL Dec 10: re-check first), s112_78_acres, s114_valley_347m, s115_build_spi (never TikTok), s116_growing_paper | ep12 | low priority | only if slots are empty |
 
 NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starbase one), set youtubeData.isAiGeneratedContent TRUE in the same update (owner decision Dec 6: YouTube AI label on for everything).
 
@@ -68,7 +68,7 @@ NOTE (Dec 7): when releasing a parked draft (s67, s68, s79, or the Dec 31 Starba
 
 ## Ep15 (McAllen health & education jobs) — queued Dec 9 (episode live: https://www.youtube.com/watch?v=5BCp79Vf4iw)
 Scheduled: s141 (Dec 9 22:20), s143 (Dec 10 14:20), s148 (Dec 11 12:20), s144 (Dec 12 12:20) — see ep15_shorts_scheduled.txt.
-Queued (all on R2 shorts/ and covers/2026-12-01/, verified): s142_jobs_4500, s145_hospital_license, s146_uh_dhr, s147_palmview_er,
+Queued (all on R2 shorts/ and covers/2026-12-01/, verified): s142_jobs_4500, s145_hospital_license, s146_uh_dhr,
   s149_hospital_27m, s150_nurses, s151_isd_enrollment, s152_built_vs_planned.
 Before posting: re-run accuracy_gate (claims checked Dec 9, valid through Dec 12); s142/s141 jobs figures go stale when TWC November data
   lands (mid-Dec); s152 says "this month" for the A&M start (December only); health_jobs max 2/day; a_mcallen_north reused by s144 Dec 12
@@ -76,9 +76,11 @@ Before posting: re-run accuracy_gate (claims checked Dec 9, valid through Dec 12
 
 ## Ep16 Edinburg growth (YouTube https://www.youtube.com/watch?v=HFjItqkfdwM; media R2 shorts/2026-12-07, covers/2026-12-07; builder publish/make_ep16_shorts.py <url> <slots> 2026-12-07)
 Scheduled Dec 10: s155 (Dec 10 18:20), s160 (Dec 11 14:20), s157 (Dec 12 10:20). Claims re-checked Dec 10 (valid through Dec 13).
-- s153_lots_1631: queued for Dec 14+ (uses the UTRGV campus orbit, same as s157 on Dec 12; keep 2+ days apart; also not within 2 days of s156)
-- s156_sh68_2029: queued Dec 14+ (campus orbit; not within 2 days of s153 or s157)
+- s153_lots_1631: queued for Dec 16+ (uses the UTRGV campus orbit, same as s157, now Dec 13 10:20; keep 2+ days apart; also not within 2 days of s156)
+- s156_sh68_2029: queued Dec 16+ (campus orbit; not within 2 days of s153 or s157)
 - s154_retail_2b: queued; opens on the high road-map flyover, so re-cut the hook to a ground photo before scheduling
 - s158_127_subdivisions: queued; opens on the high road-map flyover, so re-cut the hook before scheduling
 - s159_build_checklist: queued; never TikTok
 Re-check claims with fresh searches before any post after Dec 13.
+
+Dec 10 daily check: scheduled s147_palmview_er (Ep15) Dec 10 22:20 and s107_hot_17 (Ep12) Dec 11 16:20; moved s157 to Dec 13 10:20 (variety). Ep12 builder now has QUESTIONS.

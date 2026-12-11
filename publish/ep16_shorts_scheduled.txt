@@ -4,3 +4,5 @@ s160_built_vs_planned 2026-12-11T14:20 social(fb) id=463202857 uuid=-86416327554
 s160_built_vs_planned 2026-12-11T14:20 youtube id=463203142 uuid=-1730816039157478713
 s157_utrgv_160m 2026-12-12T10:20 social(fb) id=463203452 uuid=-7043169628108078432
 s157_utrgv_160m 2026-12-12T10:20 youtube id=463203704 uuid=-4069601553610879964
+Dec 10 daily check MOVE (variety: s157 counts as health_jobs, was right before s144 Dec 12 12:20): s157_utrgv_160m social 463203452 -> Dec 13 10:20, new id 463311351
+Dec 10 daily check MOVE: s157_utrgv_160m youtube 463203704 -> Dec 13 10:20, new id 463311563

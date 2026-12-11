@@ -1,0 +1,1 @@
+Dec 10 daily check variety fix: s157 (UTRGV biomedical center; variety topic health_jobs) moved Dec 12 10:20 -> Dec 13 10:20 (FB 463311351, YT 463311563) because it sat right before s144 hospital (Dec 12 12:20).

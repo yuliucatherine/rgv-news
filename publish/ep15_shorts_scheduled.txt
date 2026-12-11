@@ -6,3 +6,5 @@ Dec 9: s148_medicaid_212k 2026-12-11 12:20 social(FB/IG) id 461656203 uuid -5365
 Dec 9: s148_medicaid_212k 2026-12-11 12:20 youtube id 461656515 uuid -3939673556224029772
 Dec 9: s144_hospital_proposed 2026-12-12 12:20 social(FB/IG) id 461657021 uuid -1984779196864049650
 Dec 9: s144_hospital_proposed 2026-12-12 12:20 youtube id 461671882 uuid 1250227862211938928
+Dec 10 daily check: s147_palmview_er 2026-12-10 22:20 social(FB/IG/TT) id 463311830 uuid 7061687423424152096
+Dec 10 daily check: s147_palmview_er 2026-12-10 22:20 youtube id 463312079 uuid 6339265827008498959

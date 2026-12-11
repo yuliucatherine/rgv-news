@@ -78,6 +78,16 @@ for n, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+QUESTIONS = {   # owner Dec 8: caption question before the YouTube link (added Dec 10 for the queued Ep12 Shorts)
+ "s105_spi_191m": "Do you work on the island, or rent there? Are you seeing more visitors this year? Tell us below.",
+ "s107_hot_17": "Rent out or book short-term stays on the island? Did the taxes surprise you? Tell us below.",
+ "s108_new_mayor": "What should South Padre's new mayor fix first? Tell us below.",
+ "s111_convention": "Should South Padre expand its convention center? Tell us below.",
+ "s112_78_acres": "Hotel or townhomes: what would you rather see on the north end? Tell us below.",
+ "s114_valley_347m": "Where do your out-of-town guests stay when they visit the Valley? Tell us below.",
+ "s115_build_spi": "Building on the island? What's the hardest step? Tell us below.",
+ "s116_growing_paper": "Is South Padre growing for year-round residents, or mostly for visitors? Tell us below.",
+}
 out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/ep12_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")
