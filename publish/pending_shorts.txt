@@ -84,3 +84,11 @@ Scheduled Dec 10: s155 (Dec 10 18:20), s160 (Dec 11 14:20), s157 (Dec 12 10:20).
 Re-check claims with fresh searches before any post after Dec 13.
 
 Dec 10 daily check: scheduled s147_palmview_er (Ep15) Dec 10 22:20 and s107_hot_17 (Ep12) Dec 11 16:20; moved s157 to Dec 13 10:20 (variety). Ep12 builder now has QUESTIONS.
+
+## Ep17 Starbase approves SpaceX tax deal (YouTube https://www.youtube.com/watch?v=rPyuVLN-UYQ; R2 shorts/2026-12-10; builder publish/make_ep17_shorts.py <url> <slots> 2026-12-10)
+Scheduled Dec 11: s168 Dec 11 18:20 (FB/IG/YT). Claims valid through Dec 13; re-verify (vote count/abatement terms, TCEQ fuel-cell permit, Boca Chica State Park land, county action, Hinojosa) before any Dec 14+ post.
+- s167_starbase_approved: HOLD: gate FAIL (hook says "data center" over the SH 4 close-up = implies the site; also needs an h01 status-word row). Re-cut the hook on the build-site/sign photo or a card, then re-gate.
+- s169_property_tax_zero: Dec 15+ (body uses the Starbase sign photo, also in TikTok tt2 Dec 12 22:20); TikTok tt1 already covered it.
+- s171_jobs_100: Dec 15+ (hook = Boca Chica port close-up, also in tt2 Dec 12)
+- s170_county_no_city_yes: Dec 15+ (hook = Brownsville close-up = tt2 hook); TikTok tt2 already covers it, low priority
+- s172_still_pending: Dec 15+ (hook = Starbase sign photo, in tt2); re-check every pending item first
