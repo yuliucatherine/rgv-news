@@ -51,3 +51,4 @@ Neutral: TWDB/NADBank/USDA figures attributed; estimates called estimates; plans
 | t02 | 'next year' | time-word | as above | 2026-12-11 |
 | t03 | as r4 | fact | TWDB (read Dec 11, 2026) | 2026-12-11 |
 | t03 | 'still' | status-word | as r4 | 2026-12-11 |
+| hook:tt7_canals_leak | RGV Business Journal (Nov 6, 2026): Hidalgo County ID No. 6 GM Antonio Uresti says districts lose "between 25% and 50%" of pumped water before it reaches customers -> title 'lose up to half the water they pump, one manager says' uses his word 'lose', the upper end of his range, and attributes it | headline-ok | RGV Business Journal, Nov 6, 2026 | 2026-12-11 |

@@ -157,3 +157,6 @@
 - Filled: s151 McAllen ISD (Ep15) Dec 11 22:20 (FB/IG 464746959, YT 464747086; Ep15 jobs-data rows re-checked Dec 11: TWC November data not out yet); s123 trucking visas (Ep13) Dec 12 10:20 (FB 464747283, YT 464747440). Added QUESTIONS to make_ep13_shorts.py. Variety OK.
 - Left open: Dec 12 14:20/16:20 (no queued Short passes the gate + 2-day visual rule without re-checks); Ep18/Ep19 tasks fill evenings.
 - Comments skipped: vidIQ account has no YouTube channel linked.
+- Ep20 (Dec 14) produced in the new chunked format: Valley water + citrus. 22 lines recorded, 4 close-ups (Donna/Harlingen/Mission canal crossings, FM 2098 by Falcon) + locator + USDA photos, built 3.4 min, QC'd, gate PASS, on R2. Scheduled episode 464761858, Story 464761983, TikTok VALLEY WATCH #6 464769841 (Dec 14 18:20). Shorts s179-s183 on R2; Shorts task trig_01FY9y4NSRn4RMGpAv1B3eD9.
+- Fix: pipeline/headline_check.py now finds claims for TikTok cuts (episodes/*/tiktok/); it had only searched shorts/.
+- Blocked hosts (not worked around): citrusindustry.net, freshplaza.com, federalregister.gov, gilmermirror.com, newschannel6now.com; citrus figures via search quotes, labeled in claims.md.

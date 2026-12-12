@@ -31,7 +31,8 @@ STRONG_RE = re.compile(r"\b(" + STRONG + r")\b", re.I)
 
 
 def ep_of_short(name):
-    hits = glob.glob(os.path.join(ROOT, "episodes", "*", "shorts", name + ".json"))
+    hits = (glob.glob(os.path.join(ROOT, "episodes", "*", "shorts", name + ".json"))
+            or glob.glob(os.path.join(ROOT, "episodes", "*", "tiktok", name + ".json")))   # TikTok-native cuts (Dec 11 fix)
     return (os.path.dirname(os.path.dirname(hits[0])), hits[0]) if hits else (None, None)
 
 

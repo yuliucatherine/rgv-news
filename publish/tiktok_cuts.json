@@ -203,6 +203,40 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt7_canals_leak",
+   "date": "2026-12-14T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt7_canals_leak.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-14T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Valley irrigation canals lose up to half the water they pump, one manager says\n\nAI narrator voice. Every number is sourced below.\n\nOne Valley irrigation district manager says canals lose between 25% and 50% of the water they pump. A $164 million package is lined up for 12 canal projects; the development bank expects to start paying out next year, and construction takes about two and a half years. Falcon Reservoir is 24% full, up from 15.6% a year ago.\n\nFarm or garden in the Valley? How much water reaches you? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: RGV Business Journal (Nov 6, 2026); Texas Water Development Board (Dec 11, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Inspired\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Irrigation #Water #Farming #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Valley irrigation canals lose up to half the water they pump, one manager says",
+     "isAigc": false
+    }
+   }
   }
  ]
 }
