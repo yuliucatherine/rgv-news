@@ -40,6 +40,11 @@ CUTS = [
   "Live in Rio Grande City or Roma? Will it help your commute? Tell us below.",
   "Sources: TxDOT via Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026).", "Rising Tide",
   "#StarrCounty #Loop195 #RioGrandeCity #Roma #Texas"),
+ ("tt7_canals_leak", "2026-12-14T18:20:00", "Up to half the water in some Valley irrigation canals never reaches a farm",
+  "One Valley irrigation district manager says canals lose between 25% and 50% of the water they pump. A $164 million package is lined up for 12 canal projects; the development bank expects to start paying out next year, and construction takes about two and a half years. Falcon Reservoir is 24% full, up from 15.6% a year ago.",
+  "Farm or garden in the Valley? How much water reaches you? Tell us below.",
+  "Sources: RGV Business Journal (Nov 6, 2026); Texas Water Development Board (Dec 11, 2026).", "Inspired",
+  "#Irrigation #Water #Farming #RioGrandeValley #Texas"),
 ]
 out = []
 for n, when, title, body, q, src, track, tags in CUTS:

@@ -1,0 +1,34 @@
+{
+ "county_fips": "48061",
+ "out": "demo/ep20/v_locator.mp4",
+ "seconds": 20,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "water": "data/geo/tl_2023_48061_areawater.zip",
+ "title": "CAMERON COUNTY \u00b7 WATER",
+ "pins": [
+  [
+   "Harlingen",
+   -97.6961,
+   26.1906,
+   "Harlingen Irrigation District"
+  ],
+  [
+   "La Feria",
+   -97.8239,
+   26.1598,
+   "La Feria Irrigation District"
+  ],
+  [
+   "Brownsville",
+   -97.4975,
+   25.9017,
+   "Drought Stage 1 since August"
+  ]
+ ],
+ "palette": "navy"
+}

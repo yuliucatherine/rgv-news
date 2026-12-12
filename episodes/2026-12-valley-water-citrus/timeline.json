@@ -1,0 +1,646 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep20/episode20.mp4",
+ "audio_dir": "episodes/2026-12-valley-water-citrus/audio",
+ "narration_json": "episodes/2026-12-valley-water-citrus/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 0,
+    "offset": 35
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 1,
+    "offset": 80
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 2,
+    "offset": 120
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 3,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 4,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 5,
+    "offset": 30
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_closeup_donna_canal.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: more water, leaky canals",
+   "credit": "Imagery: USGS The National Map · Streets and canals: U.S. Census TIGER/Line",
+   "credit_y": 1000
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "VALLEY WATER CHECK",
+      "items": [
+       "Reservoirs: fuller than a year ago",
+       "Canals: $164M lined up to cut losses",
+       "Citrus: a slow start, a bigger crop",
+       "What it means for you"
+      ],
+      "accent": "teal",
+      "bg": "assets/photos/ep20/ground/g_grove_aerial.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Citrus grove, Edinburg area (Dec 2025) · Photo: USDA, public domain"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TWDB; RGV Business Journal; USDA",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE RESERVOIRS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Falcon and Amistad",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "r1",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_closeup_falcon_fm2098.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Water Development Board, Water Data for Texas (Dec 11, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "r2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "RESERVOIRS, PERCENT FULL (TWDB)",
+      "rows": [
+       [
+        "Falcon, Dec 2025",
+        15.6,
+        "15.6%"
+       ],
+       [
+        "Falcon, Dec 2026",
+        24.2,
+        "24.2%"
+       ],
+       [
+        "Amistad, Dec 2025",
+        35.4,
+        "35.4%"
+       ],
+       [
+        "Amistad, Dec 2026",
+        54.4,
+        "54.4%"
+       ]
+      ],
+      "accent": "blue",
+      "note": "Texas Water Development Board, Dec 11 each year (conservation storage)"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Water Development Board, Water Data for Texas (Dec 11, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "r3",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Water Development Board (Dec 11, 2026); RGV Business Journal (Aug 9, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "r4",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Falcon Reservoir, Dec 11, 2026",
+      "big": "~76%",
+      "lines": [
+       "empty (24.2% full)",
+       "Better than a year ago (15.6%)"
+      ],
+      "accent": "blue",
+      "bg": "demo/ep20/closeup_falcon_fm2098/f0060.png",
+      "bg_mode": "side",
+      "footer": "FM 2098 by Falcon Reservoir · Imagery: USGS The National Map · Streets and canals: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Water Development Board, Water Data for Texas (Dec 11, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "LEAKY CANALS, $164M",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The $164M canal fix",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "k1",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_closeup_harlingen_canal.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "$164M FOR 12 IRRIGATION PROJECTS",
+      "rows": [
+       [
+        "NADBank (grants + loans)",
+        76,
+        "$76M"
+       ],
+       [
+        "State grants",
+        70,
+        "$70M"
+       ],
+       [
+        "Federal grants",
+        18,
+        "~$18M"
+       ]
+      ],
+      "accent": "teal",
+      "note": "Irrigation districts named include Harlingen, La Feria, Donna, Delta Lake and United"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "NADBank general manager's estimate",
+      "big": "~44,000",
+      "lines": [
+       "acre-feet of water saved a year",
+       "“enough for 300,000 more residents”"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep20/closeup_harlingen_canal/f0060.png",
+      "bg_mode": "side",
+      "footer": "Harlingen Main Canal at W Tyler Ave · Imagery: USGS The National Map · Streets and canals: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "STILL PLANNING",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: When the savings could arrive",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "p1",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_closeup_donna_canal.mp4",
+     "ss": 9.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "p2",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "HIDALGO COUNTY IRRIGATION DISTRICT NO. 6",
+      "points": [
+       [
+        "$30M",
+        "lined up, incl. a $17M loan"
+       ],
+       [
+        "Nov 2026",
+        "planning phase"
+       ],
+       [
+        "~2.5 years",
+        "construction, once started"
+       ]
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "p3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHEN THE SAVINGS COULD ARRIVE",
+      "items": [
+       "2027: NADBank expects to start paying out",
+       "Then about 2.5 years of construction",
+       "Not this season"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "A SLOW CITRUS START",
+      "accent": "orange",
+      "bg": "assets/photos/ep20/ground/g_grove_aerial.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.4
+      ],
+      "footer": "Citrus grove, Edinburg area (Dec 2025) · Photo: USDA, public domain"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: The citrus harvest",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "f1",
+   "visuals": [
+    {
+     "video": "demo/ep20/v_closeup_mission_canal.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA NASS (Oct 9, 2026) via Citrus Industry; Texas A&M AgriLife; FreshPlaza (2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "TEXAS CITRUS: USDA FIRST FORECAST",
+      "rows": [
+       [
+        "Grapefruit, last season",
+        2.1,
+        "2.1M boxes"
+       ],
+       [
+        "Grapefruit, 2026-27",
+        2.4,
+        "2.4M boxes"
+       ],
+       [
+        "Oranges, last season",
+        1.09,
+        "1.09M"
+       ],
+       [
+        "Oranges, 2026-27",
+        1.2,
+        "1.2M"
+       ]
+      ],
+      "accent": "orange",
+      "note": "USDA NASS, Oct 9, 2026 · fruit sizing slowed by a hot, dry summer",
+      "bg": "assets/photos/ep20/ground/g_citrus_grading.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Citrus packing house, Mission (Feb 2026) · Photo: USDA, public domain"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA NASS (Oct 9, 2026) via Citrus Industry; Texas A&M AgriLife; FreshPlaza (2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Fresh citrus shipped by Oct 24",
+      "big": "80,445",
+      "lines": [
+       "40-lb cartons (219,613 a year earlier)",
+       "Next USDA forecast: Jan 12"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: USDA NASS (Oct 9, 2026) via Citrus Industry; Texas A&M AgriLife; FreshPlaza (2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for residents, farmers and builders",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep20/ground/g_citrus_grading.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.45
+     ],
+     "credit": "Citrus packing house, Mission (Feb 2026) · Photo: USDA, public domain"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Citrus packing house, Mission (Feb 2026) · Photo: USDA, public domain",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LIVE OR FARM",
+      "items": [
+       "Brownsville: still voluntary, outdoor watering 2x a week",
+       "Farm allotments: set by your irrigation district",
+       "Ask your district about this season"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep20/closeup_mission_canal/f0060.png",
+      "bg_mode": "side",
+      "footer": "Mission Main Canal at FM 495 · Imagery: USGS The National Map · Streets and canals: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Water Development Board (Dec 11, 2026); RGV Business Journal (Aug 9, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU BUILD OR LEND",
+      "items": [
+       "Water supply comes with every subdivision",
+       "Canal savings: an estimate",
+       "Money: not paid out yet"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Nov 6, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Falcon and Amistad levels",
+       "First canal construction contracts (2027)",
+       "USDA citrus forecast, Jan 12"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: TWDB; RGV Business Journal; USDA",
+   "credit_y": 1000
+  }
+ ]
+}

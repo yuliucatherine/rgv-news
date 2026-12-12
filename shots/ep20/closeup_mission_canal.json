@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.33921,
+  26.23183
+ ],
+ "out": "demo/ep20/v_closeup_mission_canal.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Mission Main Canal at FM 495",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 6,
+ "grade": "day"
+}

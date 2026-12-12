@@ -194,5 +194,68 @@
  "demo/ep19/locator/": {
   "same_as": "demo/ep19/v_locator.mp4",
   "episode": "2026-12-starr-loop195"
+ },
+ "demo/ep20/v_closeup_donna_canal.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/closeup_donna_canal.json"
+ },
+ "demo/ep20/closeup_donna_canal/": {
+  "same_as": "demo/ep20/v_closeup_donna_canal.mp4",
+  "episode": "2026-12-valley-water-citrus"
+ },
+ "demo/ep20/v_closeup_harlingen_canal.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/closeup_harlingen_canal.json"
+ },
+ "demo/ep20/closeup_harlingen_canal/": {
+  "same_as": "demo/ep20/v_closeup_harlingen_canal.mp4",
+  "episode": "2026-12-valley-water-citrus"
+ },
+ "demo/ep20/v_closeup_mission_canal.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/closeup_mission_canal.json"
+ },
+ "demo/ep20/closeup_mission_canal/": {
+  "same_as": "demo/ep20/v_closeup_mission_canal.mp4",
+  "episode": "2026-12-valley-water-citrus"
+ },
+ "demo/ep20/v_closeup_falcon_fm2098.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/closeup_falcon_fm2098.json"
+ },
+ "demo/ep20/closeup_falcon_fm2098/": {
+  "same_as": "demo/ep20/v_closeup_falcon_fm2098.mp4",
+  "episode": "2026-12-valley-water-citrus"
+ },
+ "demo/ep20/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "navy",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/locator.json"
+ },
+ "demo/ep20/locator/": {
+  "same_as": "demo/ep20/v_locator.mp4",
+  "episode": "2026-12-valley-water-citrus"
+ },
+ "demo/ep20/v_closeup_donna_canal_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-water-citrus",
+  "config": "shots/ep20/closeup_donna_canal_tt.json",
+  "note": "TikTok cut only (short pin label for 9:16)"
  }
 }

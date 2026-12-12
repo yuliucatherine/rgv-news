@@ -1,0 +1,21 @@
+{
+ "center": [
+  -99.13748,
+  26.55545
+ ],
+ "out": "demo/ep20/v_closeup_falcon_fm2098.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "FM 2098 by Falcon Reservoir",
+ "roads": "zip://data/geo/tl_2023_48427_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": -4,
+ "grade": "day"
+}

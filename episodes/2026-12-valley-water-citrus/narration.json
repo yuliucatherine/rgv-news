@@ -1,0 +1,134 @@
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "The Rio Grande Valley's two big reservoirs hold far more water than a year ago. But one irrigation manager says the canals lose between a quarter and half of the water they pump before it reaches a farm."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's how full the reservoirs are, what a hundred sixty-four million dollars is meant to fix, why this citrus harvest started slow, and what it means if you live, farm, build or lend in the Valley."
+ },
+ {
+  "id": "r1",
+  "script_id": "R1",
+  "chunk": "s179_reservoirs_up",
+  "text": "Falcon Reservoir is twenty-four percent full. A year ago, it was under sixteen."
+ },
+ {
+  "id": "r2",
+  "script_id": "R2",
+  "chunk": "s179_reservoirs_up",
+  "text": "That's from the Texas Water Development Board on December eleventh. Upstream, Amistad Reservoir is about fifty-four percent full, up from about thirty-five percent a year ago."
+ },
+ {
+  "id": "r3",
+  "script_id": "R3",
+  "chunk": "s179_reservoirs_up",
+  "text": "In August, Brownsville's utility eased the city from drought stage two to stage one, after nearly three years. Under stage one, saving water is voluntary, and outdoor watering is asked to stay at twice a week."
+ },
+ {
+  "id": "r4",
+  "script_id": "R4",
+  "chunk": "s179_reservoirs_up",
+  "text": "Better than last year. But Falcon is still about three-quarters empty."
+ },
+ {
+  "id": "k1",
+  "script_id": "K1",
+  "chunk": "s180_canals_leak",
+  "text": "Valley irrigation canals lose between a quarter and half of the water they pump, according to one district manager."
+ },
+ {
+  "id": "k2",
+  "script_id": "K2",
+  "chunk": "s180_canals_leak",
+  "text": "Now a hundred sixty-four million dollars is lined up to cut those losses: seventy-six million from the North American Development Bank, seventy million from the state, and nearly eighteen million in federal grants, for twelve projects across the Valley's irrigation districts."
+ },
+ {
+  "id": "k3",
+  "script_id": "K3",
+  "chunk": "s180_canals_leak",
+  "text": "The bank's general manager estimates the projects could save about forty-four thousand acre-feet of water a year. Enough, he says, for three hundred thousand more residents."
+ },
+ {
+  "id": "p1",
+  "script_id": "P1",
+  "chunk": "s181_still_planning",
+  "text": "One Valley irrigation district has thirty million dollars lined up to fix its canals. It hasn't started building yet."
+ },
+ {
+  "id": "p2",
+  "script_id": "P2",
+  "chunk": "s181_still_planning",
+  "text": "Hidalgo County Irrigation District Number Six's package includes a seventeen-million-dollar low-interest loan. In November, its general manager said the district was still in the planning phase, and that construction takes about two and a half years."
+ },
+ {
+  "id": "p3",
+  "script_id": "P3",
+  "chunk": "s181_still_planning",
+  "text": "The development bank says it expects to start paying out the money next year. So the water savings are years away, not this season."
+ },
+ {
+  "id": "f1",
+  "script_id": "F1",
+  "chunk": "s182_citrus_slow",
+  "text": "The Valley's citrus harvest started far behind last year: about eighty thousand cartons shipped by late October, compared with about two hundred twenty thousand."
+ },
+ {
+  "id": "f2",
+  "script_id": "F2",
+  "chunk": "s182_citrus_slow",
+  "text": "A hot, dry summer slowed the fruit from sizing up. But there's more of it: USDA's first forecast puts Texas grapefruit at two point four million boxes, up from two point one, and oranges at one point two million, up from about one point one."
+ },
+ {
+  "id": "f3",
+  "script_id": "F3",
+  "chunk": "s182_citrus_slow",
+  "text": "USDA's next citrus forecast is due January twelfth."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s183_what_it_means",
+  "text": "Fuller reservoirs don't mean the Valley's water problem is solved. Here's what it means for you."
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s183_what_it_means",
+  "text": "If you live in Brownsville, the city's ask is still voluntary: water outdoors no more than twice a week. If you farm, your allotment depends on your irrigation district, so ask yours what this season looks like."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s183_what_it_means",
+  "text": "If you build or lend, water supply is part of every new subdivision. The canal projects could free up water for more residents, but that's an estimate, and the money hasn't been paid out yet."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "watch",
+  "text": "Our watch list: Falcon and Amistad levels, the first construction contracts for the canal projects next year, and USDA's January citrus forecast. Thanks for watching RGV News."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt7_canals_leak",
+  "text": "Up to half the water pumped into some Valley irrigation canals never reaches a farm, one district manager says."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt7_canals_leak",
+  "text": "A hundred sixty-four million dollars is lined up for twelve canal projects. The money starts flowing next year, and construction takes about two and a half years."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt7_canals_leak",
+  "text": "Falcon Reservoir is still about three-quarters empty. Farm or garden in the Valley? Tell us what you're seeing. Follow for what happens next."
+ }
+]

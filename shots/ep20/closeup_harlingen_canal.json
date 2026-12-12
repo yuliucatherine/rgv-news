@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.71238,
+  26.1896
+ ],
+ "out": "demo/ep20/v_closeup_harlingen_canal.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Harlingen Main Canal at W Tyler Ave",
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": -5,
+ "grade": "dusk"
+}
