@@ -2,4 +2,9 @@ ACCURACY GATE episodes/2026-12-valley-water-citrus  post date 2026-12-14  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t01: capacity ['Up to']
+  k2: capacity ['up to']
+  k2: time-word ['Now']
+  p1: capacity ['up to']
+  p3: forecast ['expects']
+  f2: superlative ['first']
+  w1: superlative ['first']

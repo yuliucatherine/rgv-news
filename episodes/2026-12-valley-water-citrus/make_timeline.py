@@ -82,7 +82,7 @@ B = [
     # 11-14 chunk s181_still_planning
     section("PART 3", "STILL PLANNING", "Part 3: When the savings could arrive"),
     N("p1", [V(CDON, 9.0, None)], credit=S_NB),
-    N("p2", [tl("HIDALGO COUNTY IRRIGATION DISTRICT NO. 6", [["$30M", "lined up, incl. a $17M loan"], ["Nov 2026", "planning phase"],
+    N("p2", [tl("HIDALGO IRRIGATION DISTRICT NO. 6", [["$30M", "lined up, incl. a $17M loan"], ["Nov 2026", "planning phase"],
                                                              ["~2.5 years", "construction, once started"]], accent="orange")], credit=S_NB),
     N("p3", [lst("WHEN THE SAVINGS COULD ARRIVE", ["2027: NADBank expects to start paying out",
                                                    "Then about 2.5 years of construction",
@@ -98,7 +98,7 @@ B = [
                   accent="orange")], credit=S_CI),
     # 19-22 chunk s183_what_it_means
     section("PART 5", "WHAT IT MEANS FOR YOU", "Part 5: What it means for residents, farmers and builders", accent="teal"),
-    N("m1", [GP("g_citrus_grading", zoom=(1.0, 1.14), pan=(0.45, 0.5, 0.55, 0.45))], credit=GC["g_citrus_grading"]["credit"]),
+    N("m1", [GP("g_citrus_grading", zoom=(1.0, 1.14), pan=(0.45, 0.5, 0.55, 0.45))]),
     N("m2", [lst("IF YOU LIVE OR FARM", ["Brownsville: still voluntary, outdoor watering 2x a week",
                                          "Farm allotments: set by your irrigation district",
                                          "Ask your district about this season"], accent="teal",
