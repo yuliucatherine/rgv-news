@@ -597,3 +597,16 @@ Owner asked to build the long videos as chunks so each one splits cleanly into a
   runs on every Short title.
 - Episode length stays ~4-5 min (6-8 chunks incl. cold open and watch list); the cold open is the episode's hook and
   the "what it means" + watch list chunks can be Shorts too.
+
+## Education & health beat (owner, Dec 11, 2026)
+Owner: "post more about UTRGV ... medical institutions ... schools in the RGV."
+- At least 2 of every 7 episodes are education or health: UTRGV (enrollment, School of Medicine, research, campuses,
+  tuition, the $160M biomedical center), school districts (enrollment, budgets and layoffs, closures, bonds, ratings,
+  charters vs. ISDs, teacher pay), and medical institutions (UTRGV School of Medicine and residencies, DHR Health, Valley
+  Baptist, the UH + DHR research center, Texas A&M Health in McAllen, the Harlingen VA clinic, nursing pipeline).
+- Same story twice is still not allowed: each episode needs a new angle vs. Ep15 (health jobs) and Ep16 (UTRGV center).
+- Shorts: when filling open slots, prefer queued education/health Shorts that pass the gate (e.g. Ep15 s146 UH+DHR,
+  s150 nurses, s145 hospital license) and keep variety.py happy (health_jobs max 2/day).
+- Sources: district board agendas/budgets (BoardBook), TEA data (enrollment, ratings), Texas Tribune Schools Explorer,
+  UTRGV newsroom, UT System regents agendas, KRGV/RGV Business Journal/Rio Grande Guardian. Name the agency or district
+  from the primary record; schools: never name or show students.

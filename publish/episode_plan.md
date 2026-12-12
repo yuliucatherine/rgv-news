@@ -36,3 +36,10 @@ No LNG-led episode until there's real news (Rio Grande LNG first cargo, Texas LN
 
 ## Format change from Ep20 (owner Dec 10)
 Episodes are built as self-contained chunks, each opening on its own hook line, so every chunk can be cut as a Short with a natural start (DAILY_RUNBOOK.md "Chunked episodes"). Separate hNN hooks only where needed.
+
+## Education & health beat (owner Dec 11): next episodes
+| Ep | Date | Topic | Status |
+|---|---|---|---|
+| 21 | Tue Dec 15 | UTRGV now: enrollment, School of Medicine, the $160M biomedical center (status update since Ep16), campuses and what the university means for Valley jobs and housing | to research (daily check Dec 12-13) |
+| 22 | Wed Dec 16 | RGV school districts: shrinking enrollment (McAllen ISD ~-20% since 2016; Donna ISD ~15,500 -> ~12,500, two elementaries closed in 2025), budget cuts and layoffs (Rio Grande City Grulla ISD), charters; what it means for families, teachers, homebuyers | to research (check dates of each item first) |
+| 23 | Thu Dec 17 | Training the Valley's doctors: UTRGV School of Medicine and residencies, UH + DHR research center (2027), Texas A&M Health McAllen; doctor and nurse pipeline (new angle vs Ep15 jobs) | to research |
