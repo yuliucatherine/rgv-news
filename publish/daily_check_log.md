@@ -150,3 +150,10 @@
 - Ep19 (Dec 13) produced: Starr County Loop 195 + Union WSC water. Researched, claims, 26 lines recorded (James), 4 close-ups + 1 locator + 3 Commons photos, built (4.3 min), QC'd (2 cards fixed), gate PASS, on R2. Scheduled: episode 463359736 (Dec 13 17:00), Story 463377672 (17:10), TikTok VALLEY WATCH #5 463340462 (Dec 13 22:20). Shorts s173-s178 rendering; Shorts task trig_018K4Q2PCLW6C9C8nXv35ggE (Dec 13 17:30).
 - Blocked hosts (not worked around): rd.usda.gov, tdlr.texas.gov, ftp.dot.state.tx.us, constructionequipmentguide.com, rgcedc.com (USDA figures cited from search quotes, labeled as such in claims.md).
 - Ep19 Shorts s173-s178 rendered, QC'd, on R2 shorts/2026-12-10 + covers (12 R2_OK, publish/ep19_shorts_r2.log).
+
+## Dec 11 evening daily check (19:43 CT task)
+- No failed posts; all Dec 11 posts published. TikTok posts: isAigc off, trust line in place.
+- Gates PASS for every post in the next 48 h (tt5, s144, Ep18 + tt3/tt2, s157, Ep19, tt4). Ep19 (Dec 13) already scheduled with Story and Shorts task.
+- Filled: s151 McAllen ISD (Ep15) Dec 11 22:20 (FB/IG 464746959, YT 464747086; Ep15 jobs-data rows re-checked Dec 11: TWC November data not out yet); s123 trucking visas (Ep13) Dec 12 10:20 (FB 464747283, YT 464747440). Added QUESTIONS to make_ep13_shorts.py. Variety OK.
+- Left open: Dec 12 14:20/16:20 (no queued Short passes the gate + 2-day visual rule without re-checks); Ep18/Ep19 tasks fill evenings.
+- Comments skipped: vidIQ account has no YouTube channel linked.

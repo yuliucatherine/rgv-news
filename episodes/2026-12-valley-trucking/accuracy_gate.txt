@@ -1,5 +1,9 @@
-ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-10  PASS
+ACCURACY GATE episodes/2026-12-valley-trucking  post date 2026-12-12  FAIL
 
-WARN n05 repeats much of the hook h08 (10 shared phrases, e.g. '2025 from sixty two'): cut unless it adds new facts
+FAIL h05: 'as n07' last checked 2026-12-05, needs re-check within 3 days of 2026-12-12
+FAIL n07: 'FMCSA: drivers who fail English proficiency can be placed out of service; Feb 3, 2026 guidance: border-zone drivers cited, not OOS; Apr 16, 2026 revised policy narrowed the exception; Texas DPS: CDL/CLP knowledge tests English-only effective Jun 1, 2026' last checked 2026-12-05, needs re-check within 3 days of 2026-12-12
+FAIL n07: ''since June first' / 'in April'' last checked 2026-12-05, needs re-check within 3 days of 2026-12-12
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n07: time-word ['now']
+  n07: superlative ['first', 'only']

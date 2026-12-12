@@ -78,6 +78,16 @@ for n, title, body, src, track, tags, hashtags in S:
                instagramData={"type": "REEL", "showReelOnFeed": True, "isAiGenerated": True},
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
+QUESTIONS = {   # owner Dec 8: caption question before the YouTube link (added Dec 11 for the queued Ep13 Shorts)
+ "s118_revenue_drop": "Drive, ship or lend in trucking? What are you seeing out there? Tell us below.",
+ "s120_diesel_record": "Truckers: how are fuel prices hitting you this month? Tell us below.",
+ "s121_english_rule": "Drivers: has the English rule changed anything on your routes? Tell us below.",
+ "s123_visas_cabotage": "Drive or dispatch in the Valley? Has this rule changed your loads? Tell us below.",
+ "s125_fewer_trucks": "Seeing fewer trucks on your roads lately? Tell us below.",
+ "s126_yard_lease": "Leasing a truck yard? What terms are you seeing? Tell us below.",
+ "s127_lending_check": "Lenders: what's the first thing you check on a carrier now? Tell us below.",
+ "s128_squeezed_growing": "Is Valley freight getting squeezed or growing where you work? Tell us below.",
+}
 out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
 json.dump(out, open("publish/ep13_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")

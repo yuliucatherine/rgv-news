@@ -1,7 +1,8 @@
-ACCURACY GATE episodes/2026-12-madeira  post date 2026-12-10  FAIL
+ACCURACY GATE episodes/2026-12-madeira  post date 2026-12-12  FAIL
 
-FAIL n05: ''Planned amenities' / 'planned nearby' = developer and Herald plans, not built' last checked 2026-12-06, needs re-check within 3 days of 2026-12-10
+FAIL h09: ''master-planned community' (description of type)' last checked 2026-11-30, needs re-check within 3 days of 2026-12-12
+FAIL n06: ''Now, who pays' (transition, not a date)' last checked 2026-12-08, needs re-check within 3 days of 2026-12-12
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  n03: superlative ['first']
-  n05: status-word ['Planned', 'planned']
+  h09: status-word ['planned']
+  n06: time-word ['Now']

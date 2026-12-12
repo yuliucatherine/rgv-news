@@ -9,3 +9,5 @@ s119_ch11_not_shutdown 2026-12-09 18:20 youtube 458610579 uuid 82563413204882753
 Dec 8 daily check: Dec 10 fill
 s124_bankruptcies_doubled 2026-12-10 12:20 social (FB/IG) 460196484 uuid -3171162536103621341
 s124_bankruptcies_doubled 2026-12-10 12:20 youtube 460197816 uuid 6596252766641800304
+Dec 11 daily check: s123_visas_cabotage 2026-12-12 10:20 social(FB) id 464747283 uuid -6460982338365600512
+Dec 11 daily check: s123_visas_cabotage 2026-12-12 10:20 youtube id 464747440 uuid -8051081664612512849

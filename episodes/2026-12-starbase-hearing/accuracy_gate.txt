@@ -1,7 +1,4 @@
-ACCURACY GATE episodes/2026-12-starbase-hearing  post date 2026-12-13  FAIL
+ACCURACY GATE episodes/2026-12-starbase-hearing  post date 2026-12-12  PASS
 
-FAIL h01: status-word wording ['approved'] but no 'status-word' row in claims.md: "Starbase just approved a tax break for SpaceX's twenty-four-billion-dollar data center project. Here's what's in it."
-FAIL short s167_starbase_approved.json h01: 'data cent|computing|server|four hundred forty-four|444' over a visual showing 'starbase_sh4'
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  h01: time-word ['just approved']

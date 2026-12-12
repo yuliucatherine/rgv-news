@@ -1,0 +1,85 @@
+[
+ {
+  "name": "s151_isd_enrollment",
+  "date": "2026-12-11T22:20:00-06:00",
+  "youtube": {
+   "autoPublish": true,
+   "descendants": [],
+   "draft": false,
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "media": [
+    "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/shorts/2026-12-01/s151_isd_enrollment.mp4"
+   ],
+   "mediaAltText": [],
+   "publicationDate": {
+    "dateTime": "2026-12-11T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "McAllen ISD has about 20% fewer students than in 2016\n\nAI narrator voice. Every number is sourced below.\n\nMcAllen ISD has about 19,400 students, down about 20% since 2016, according to Texas Tribune schools data. Meanwhile, private education and health services added the most McAllen-area jobs over the year through October; that jobs count includes private and charter schools.\n\nParents and teachers: are classes smaller at your school than a few years ago? Tell us below.\n\nWatch the full breakdown on YouTube: https://www.youtube.com/watch?v=5BCp79Vf4iw\n\nSources: Texas Tribune Schools Explorer; RGV Business Journal (Nov 20, 2026), TWC data. Aerials and 3D flyover over USGS imagery (project sites not shown). Music: \"I Can Feel it Coming\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#McAllenISD #Schools #McAllen #Education #Texas",
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "youtubeData": {
+    "title": "McAllen ISD has about 20% fewer students than in 2016",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "McAllen ISD",
+     "schools",
+     "enrollment",
+     "McAllen",
+     "education",
+     "Texas"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false,
+    "isAiGeneratedContent": true
+   }
+  },
+  "social": {
+   "autoPublish": true,
+   "descendants": [],
+   "draft": false,
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "media": [
+    "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/shorts/2026-12-01/s151_isd_enrollment.mp4"
+   ],
+   "mediaAltText": [],
+   "publicationDate": {
+    "dateTime": "2026-12-11T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "McAllen ISD has about 20% fewer students than in 2016\n\nAI narrator voice. Every number is sourced below.\n\nMcAllen ISD has about 19,400 students, down about 20% since 2016, according to Texas Tribune schools data. Meanwhile, private education and health services added the most McAllen-area jobs over the year through October; that jobs count includes private and charter schools.\n\nParents and teachers: are classes smaller at your school than a few years ago? Tell us below.\n\nWatch the full breakdown on YouTube: https://www.youtube.com/watch?v=5BCp79Vf4iw\n\nSources: Texas Tribune Schools Explorer; RGV Business Journal (Nov 20, 2026), TWC data. Aerials and 3D flyover over USGS imagery (project sites not shown). Music: \"I Can Feel it Coming\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#McAllenISD #Schools #McAllen #Education #Texas",
+   "providers": [
+    {
+     "network": "facebook"
+    },
+    {
+     "network": "instagram"
+    }
+   ],
+   "videoThumbnailUrl": "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/covers/2026-12-01/s151_isd_enrollment.jpg",
+   "facebookData": {
+    "type": "REEL",
+    "title": "McAllen ISD has about 20% fewer students than in 2016"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true,
+    "isAiGenerated": true
+   }
+  }
+ }
+]

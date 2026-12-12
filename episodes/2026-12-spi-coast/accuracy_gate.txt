@@ -2,3 +2,5 @@ ACCURACY GATE episodes/2026-12-spi-coast  post date 2026-12-11  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  t13: status-word ['planned']
+  t14: forecast ['will be']

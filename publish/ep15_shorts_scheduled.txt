@@ -8,3 +8,5 @@ Dec 9: s144_hospital_proposed 2026-12-12 12:20 social(FB/IG) id 461657021 uuid -
 Dec 9: s144_hospital_proposed 2026-12-12 12:20 youtube id 461671882 uuid 1250227862211938928
 Dec 10 daily check: s147_palmview_er 2026-12-10 22:20 social(FB/IG/TT) id 463311830 uuid 7061687423424152096
 Dec 10 daily check: s147_palmview_er 2026-12-10 22:20 youtube id 463312079 uuid 6339265827008498959
+Dec 11 daily check: s151_isd_enrollment 2026-12-11 22:20 social(FB/IG) id 464746959 uuid -7996694764060586903
+Dec 11 daily check: s151_isd_enrollment 2026-12-11 22:20 youtube id 464747086 uuid 8923475066446367307
