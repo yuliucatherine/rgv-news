@@ -2,4 +2,5 @@ ACCURACY GATE episodes/2026-12-hidalgo-factories  post date 2026-12-13  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t11: status-word ['planned']
+  n07: status-word ['under construction']
+  n07: time-word ['now']

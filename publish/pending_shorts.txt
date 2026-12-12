@@ -92,3 +92,10 @@ Scheduled Dec 11: s168 Dec 11 18:20 (FB/IG/YT). Claims valid through Dec 13; re-
 - s171_jobs_100: Dec 15+ (hook = Boca Chica port close-up, also in tt2 Dec 12)
 - s170_county_no_city_yes: Dec 15+ (hook = Brownsville close-up = tt2 hook); TikTok tt2 already covers it, low priority
 - s172_still_pending: Dec 15+ (hook = Starbase sign photo, in tt2); re-check every pending item first
+
+## Ep18 (Hidalgo factories) leftovers, queued Dec 12
+Re-verify the Ep18 claims (status, time-word and forecast rows) within 3 days of each post date before scheduling.
+- s162 (pharr_bridge close-up): Dec 15 or later. The same close-up is in tt4 on Dec 13.
+- s163 (Weslaco station photo): Dec 15 or later. The same photo is in tt3 on Dec 12.
+- s166 (g_mission photo): Dec 15 or later. The same photo is in the s161 body on Dec 12.
+Scheduled from Ep18: s161 Dec 12 18:20, s164 Dec 12 22:20, s165 Dec 13 14:20.
