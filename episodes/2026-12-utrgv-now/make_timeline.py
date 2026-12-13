@@ -61,9 +61,8 @@ B = [
     N("c00", [GP("g_edinburg_front", zoom=(1.0, 1.14), pan=(0.5, 0.5, 0.55, 0.45))], chapter="Cold open: a record first day", credit=S_EN),
     N("c01", [lst("UTRGV NOW", ["Enrollment: a record first day",
                                 "A new Edinburg dorm",
-                                "New health schools and a VA deal",
-                                "What it means for you"], accent="blue",
-              **BGP("g_science_bldg", "full"))], credit=ALL),
+                                "Health schools and a Harlingen VA deal",
+                                "What it means for you"], accent="blue")], credit=ALL),   # plain: c01 names Harlingen (gate, Dec 12)
     # 2-6 chunk s184_record_36k
     section("PART 1", "A RECORD FIRST DAY", "Part 1: Enrollment", accent="blue"),
     N("e1", [GP("g_edinburg_front", zoom=(1.12, 1.0), pan=(0.4, 0.5, 0.6, 0.5))], credit=S_EN),
@@ -78,7 +77,7 @@ B = [
     section("PART 2", "A NEW EDINBURG DORM", "Part 2: The new residence hall", accent="teal"),
     N("d1", [V(CDORM, 0.0, None)], credit=ZC),
     N("d2", [stat("Approved by UT System regents, May 2024", "~$135M", ["550-bed residence hall", "500-seat dining hall"],
-                  accent="teal", **BGS("closeup_sugar_vanweek", 390, footer="N Sugar Rd at W Van Week St, Edinburg · " + ZC))], credit=S_DO),
+                  accent="teal")], credit=S_DO),
     N("d3", [bars("ON-CAMPUS BEDS (REPORTED AT APPROVAL)", [["Before the new hall", 810, "810"], ["With the new hall", 1360, "1,360"]],
                   accent="teal", note="Completion expected early 2027; students moving in fall 2027")], credit=S_DO),
     # 11-14 chunk s186_health_schools
@@ -94,7 +93,7 @@ B = [
                                           "Inside VA facilities, incl. Harlingen's surgery center",
                                           "Start date: not announced"], accent="blue")], credit=S_VA),
     N("v3", [stat("VA Texas Valley Coastal Bend", "~52,000", ["veterans served", "Training for UTRGV students and residents"],
-                  accent="blue", **BGS("closeup_harlingen_veterans", 390, footer="Veterans Dr at Treasure Hills Blvd, Harlingen · " + ZC))], credit=S_VA),
+                  accent="blue")], credit=S_VA),
     # 19-22 chunk s188_screwworm
     section("PART 5", "HUNTING SCREWWORM", "Part 5: Screwworm research", accent="teal"),
     N("x1", [GP("g_sterile_fly", zoom=(1.0, 1.15), pan=(0.5, 0.55, 0.45, 0.5))], credit=S_SW),
@@ -107,8 +106,7 @@ B = [
     N("m2", [V(LOC, 0.0, None)], credit="Map: U.S. Census Bureau boundaries, TIGER/Line roads and water"),
     N("m3", [lst("IF YOU LIVE OR WORK HERE", ["More health programs in the Valley",
                                               "Optometry: still needs accreditation",
-                                              "VA specialists: start date not announced"], accent="teal",
-              **BGS("closeup_brownsville_univ", 390, footer="University Blvd at Ringgold Rd, Brownsville · " + ZC))], credit=ALL),
+                                              "VA specialists: start date not announced"], accent="teal")], credit=ALL),
     N("m4", [lst("IF YOU INVEST", ["Seven first-day records in a row",
                                    "Watch dates, not announcements",
                                    "This is not financial advice"], accent="orange")], credit=S_EN),
@@ -118,9 +116,10 @@ B = [
                                     "Edinburg dorm opening (2027)"], accent="blue")], pad=[0.3, 1.5], credit=ALL),
 ]
 
+PHOTO_HOOKS = {"c00", "e1", "g1", "x1", "x3", "m1"}   # photo credit + sources stack: sit below the captions (QC Dec 12)
 for b in B:
     if b.get("narr"):
-        b.setdefault("credit_y", 1000)
+        b.setdefault("credit_y", 1052 if b["narr"] in PHOTO_HOOKS else 1000)
 
 tl_ = {"fps": 60, "trim_narration": True, "lively": True, "source_tags": True, "out": "demo/ep21/episode21.mp4",
        "audio_dir": "episodes/2026-12-utrgv-now/audio",

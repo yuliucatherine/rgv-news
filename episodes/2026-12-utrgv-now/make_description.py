@@ -22,6 +22,7 @@ for p in used:
     if ln not in lines: lines.append(ln)
 NAMES = {"Crusade_Heavy_Industry": "Crusade - Heavy Industry"}
 music = [NAMES.get(os.path.basename(s["track"])[:-4], os.path.basename(s["track"])[:-4].replace("_", " ")) for s in tl["music"]["segments"]]
+music = list(dict.fromkeys(music))   # a track used twice is credited once
 mus = ", ".join(f'"{m}"' for m in music[:-1]) + f' and "{music[-1]}"'
 out = open(os.path.join(D, "description_template.md")).read().replace("{chapters}", ch).replace("{photos}", "\n".join(lines))
 out = out.replace("{music}", mus).replace("{title}", TITLE)

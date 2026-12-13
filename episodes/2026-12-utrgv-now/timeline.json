@@ -72,7 +72,7 @@
    ],
    "chapter": "Cold open: a record first day",
    "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "narr": "c01",
@@ -84,17 +84,10 @@
       "items": [
        "Enrollment: a record first day",
        "A new Edinburg dorm",
-       "New health schools and a VA deal",
+       "Health schools and a Harlingen VA deal",
        "What it means for you"
       ],
-      "accent": "blue",
-      "bg": "assets/photos/ep21/ground/g_science_bldg.jpg",
-      "bg_mode": "full",
-      "bg_focus": [
-       0.5,
-       0.5
-      ],
-      "footer": "Science Building, Edinburg campus (2013) · Photo: Alex Garrido, CC BY 3.0"
+      "accent": "blue"
      },
      "weight": 1.0
     }
@@ -150,7 +143,7 @@
     0.3
    ],
    "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "narr": "e2",
@@ -280,10 +273,7 @@
        "550-bed residence hall",
        "500-seat dining hall"
       ],
-      "accent": "teal",
-      "bg": "demo/ep21/closeup_sugar_vanweek/f0390.png",
-      "bg_mode": "side",
-      "footer": "N Sugar Rd at W Van Week St, Edinburg · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+      "accent": "teal"
      },
      "weight": 1.0
     }
@@ -371,7 +361,7 @@
     0.3
    ],
    "credit": "Sources: KRGV (Apr 27, 2026); UTRGV (2025-2026)",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "narr": "g2",
@@ -494,10 +484,7 @@
        "veterans served",
        "Training for UTRGV students and residents"
       ],
-      "accent": "blue",
-      "bg": "demo/ep21/closeup_harlingen_veterans/f0390.png",
-      "bg_mode": "side",
-      "footer": "Veterans Dr at Treasure Hills Blvd, Harlingen · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+      "accent": "blue"
      },
      "weight": 1.0
     }
@@ -553,7 +540,7 @@
     0.3
    ],
    "credit": "Sources: Texas Public Radio (Nov 5, 2026); USDA",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "narr": "x2",
@@ -610,7 +597,7 @@
     0.3
    ],
    "credit": "Sources: Texas Public Radio (Nov 5, 2026); USDA",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "label": "part 6",
@@ -656,7 +643,7 @@
     0.3
    ],
    "credit": "Sources: UTRGV; KRGV; Texas Public Radio; The Monitor",
-   "credit_y": 1000
+   "credit_y": 1052
   },
   {
    "narr": "m2",
@@ -686,10 +673,7 @@
        "Optometry: still needs accreditation",
        "VA specialists: start date not announced"
       ],
-      "accent": "teal",
-      "bg": "demo/ep21/closeup_brownsville_univ/f0390.png",
-      "bg_mode": "side",
-      "footer": "University Blvd at Ringgold Rd, Brownsville · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+      "accent": "teal"
      },
      "weight": 1.0
     }

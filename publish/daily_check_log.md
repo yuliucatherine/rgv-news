@@ -160,3 +160,13 @@
 - Ep20 (Dec 14) produced in the new chunked format: Valley water + citrus. 22 lines recorded, 4 close-ups (Donna/Harlingen/Mission canal crossings, FM 2098 by Falcon) + locator + USDA photos, built 3.4 min, QC'd, gate PASS, on R2. Scheduled episode 464761858, Story 464761983, TikTok VALLEY WATCH #6 464769841 (Dec 14 18:20). Shorts s179-s183 on R2; Shorts task trig_01FY9y4NSRn4RMGpAv1B3eD9.
 - Fix: pipeline/headline_check.py now finds claims for TikTok cuts (episodes/*/tiktok/); it had only searched shorts/.
 - Blocked hosts (not worked around): citrusindustry.net, freshplaza.com, federalregister.gov, gilmermirror.com, newschannel6now.com; citrus figures via search quotes, labeled in claims.md.
+
+## Dec 12 evening daily check (19:43 CT task)
+- Finished the Ep18 Shorts task first: s165 Dec 13 14:20 (FB 465723920, YT 465725109); s162/s163/s166 queued Dec 15+.
+- Next 72 h: no failed posts; TikTok posts (tt2, tt4, tt6, tt7) isAigc off with the trust line second. Gates PASS for every post in the next 48 h (s164, tt2, s157, s165, tt4, Ep19, tt6, Ep20, tt7). VARIETY_OK.
+- Left open: Dec 13 12:20/16:20 and Dec 14 10:20-16:20. Queued Ep15 education/health Shorts all open on a flyover or top-down still (Dec 10 visual rule: re-cut the hook first); the Ep19/Ep20 Shorts tasks fill the next evenings.
+- Ep21 (Dec 15, education & health beat) built in chunked format and SCHEDULED (episode 465842748 Dec 15 17:00, Story 465843778 17:10, Shorts task trig_01BevVn8JHhKhaCS1Kbaw3q9 Dec 15 17:30): UTRGV now (record first day 36,466; $135M 550-bed Edinburg dorm; first Texas podiatry school, optometry planned fall 2027; Harlingen VA specialist deal; $2.2M USDA screwworm grant). 26 lines recorded (James), 3 close-ups (Edinburg, Brownsville, Harlingen) + locator + new Commons photos (Ep16's UTRGV photos not reused). Shorts s184-s189.
+- TikTok VALLEY WATCH #7 tt8_dorm_beds scheduled Dec 14 22:20 (465832865); R2 ETag verified.
+- Blocked (not worked around): www.utrgv.edu (DNS), myrgv.com (403); UTRGV/Monitor/TPR figures cited via search quotes, labeled in claims.md.
+- Fixes: pipeline/locator_pins.py crashed with a single pin (infinite zoom); now keeps a 30 km minimum end view (min_span_m). New container had no data/: TIGER files re-downloaded from www2.census.gov.
+- Comments skipped: vidIQ has no YouTube channel linked.

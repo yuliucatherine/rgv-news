@@ -1,7 +1,5 @@
-ACCURACY GATE episodes/2026-12-utrgv-now  post date 2026-12-14  PASS
+ACCURACY GATE episodes/2026-12-utrgv-now  post date 2026-12-15  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t01: time-word ['this fall']
-  t01: superlative ['first', 'record']
-  t02: forecast ['expected']
+  m4: superlative ['first']

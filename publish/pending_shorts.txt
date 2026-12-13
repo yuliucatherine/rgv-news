@@ -99,3 +99,5 @@ Re-verify the Ep18 claims (status, time-word and forecast rows) within 3 days of
 - s163 (Weslaco station photo): Dec 15 or later. The same photo is in tt3 on Dec 12.
 - s166 (g_mission photo): Dec 15 or later. The same photo is in the s161 body on Dec 12.
 Scheduled from Ep18: s161 Dec 12 18:20, s164 Dec 12 22:20, s165 Dec 13 14:20.
+## Ep21 (UTRGV now) Shorts, rendered Dec 12 (R2 shorts/2026-12-12 + covers; builder publish/make_ep21_shorts.py <url> <slots> 2026-12-12)
+The Shorts task trig_01BevVn8JHhKhaCS1Kbaw3q9 (Dec 15 17:30) schedules 3-4 of s184-s189 and queues the rest here. Claims valid through Dec 15.
