@@ -1,0 +1,5 @@
+ACCURACY GATE episodes/2026-12-utrgv-now  post date 2026-12-15  FAIL
+
+FAIL visual: 0 close street-level maps (need 2+): pipeline/closeup_zoom.py or a low orbit (<= ~1 km view)
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):

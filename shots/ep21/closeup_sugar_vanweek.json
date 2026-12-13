@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.17738,
+  26.30885
+ ],
+ "out": "demo/ep21/v_closeup_sugar_vanweek.mp4",
+ "start_m": 6000,
+ "end_m": 850,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "N Sugar Rd at W Van Week St, Edinburg",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 6,
+ "grade": "day"
+}

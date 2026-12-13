@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.668793,
+  26.171319
+ ],
+ "out": "demo/ep21/v_closeup_harlingen_veterans.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Veterans Dr at Treasure Hills Blvd, Harlingen",
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 4,
+ "grade": "dusk"
+}

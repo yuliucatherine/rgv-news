@@ -1,0 +1,753 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep21/episode21.mp4",
+ "audio_dir": "episodes/2026-12-utrgv-now/audio",
+ "narration_json": "episodes/2026-12-utrgv-now/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 0,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 1,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 2,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 3,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 4,
+    "offset": 50
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 5,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 6,
+    "offset": 140
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_edinburg_front.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.14
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.55,
+      0.45
+     ],
+     "credit": "Edinburg campus, then UTPA (2013) · Photo: Alex Garrido, CC BY 3.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: a record first day",
+   "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "UTRGV NOW",
+      "items": [
+       "Enrollment: a record first day",
+       "A new Edinburg dorm",
+       "New health schools and a VA deal",
+       "What it means for you"
+      ],
+      "accent": "blue",
+      "bg": "assets/photos/ep21/ground/g_science_bldg.jpg",
+      "bg_mode": "full",
+      "bg_focus": [
+       0.5,
+       0.5
+      ],
+      "footer": "Science Building, Edinburg campus (2013) · Photo: Alex Garrido, CC BY 3.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV; KRGV; Texas Public Radio; The Monitor",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "A RECORD FIRST DAY",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Enrollment",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "e1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_edinburg_front.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.6,
+      0.5
+     ],
+     "credit": "Edinburg campus, then UTPA (2013) · Photo: Alex Garrido, CC BY 3.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UTRGV freshmen, fall 2026 (first day)",
+      "big": "7,373",
+      "lines": [
+       "the largest freshman class,",
+       "according to the university"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "TWO KINDS OF COUNTS",
+      "items": [
+       "First day: 36,466 (UTRGV)",
+       "Official count: after ~12 class days",
+       "Official fall figure: not found yet"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV (Aug 26, 2026); KRGV (Aug 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e4",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "UTRGV STUDENTS",
+      "rows": [
+       [
+        "Spring 2026",
+        32429,
+        "32,429"
+       ],
+       [
+        "Fall 2026, first day",
+        36466,
+        "36,466"
+       ]
+      ],
+      "accent": "blue",
+      "note": "Both reported by UTRGV as records for their semester"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV (Jan 20, 2026); UTRGV (Aug 26, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "A NEW EDINBURG DORM",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The new residence hall",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "d1",
+   "visuals": [
+    {
+     "video": "demo/ep21/v_closeup_sugar_vanweek.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Approved by UT System regents, May 2024",
+      "big": "~$135M",
+      "lines": [
+       "550-bed residence hall",
+       "500-seat dining hall"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep21/closeup_sugar_vanweek/f0390.png",
+      "bg_mode": "side",
+      "footer": "N Sugar Rd at W Van Week St, Edinburg · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UT System regents (May 2024) via MyRGV, The Rider, ConnectCRE; City of Edinburg",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d3",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "ON-CAMPUS BEDS (REPORTED AT APPROVAL)",
+      "rows": [
+       [
+        "Before the new hall",
+        810,
+        "810"
+       ],
+       [
+        "With the new hall",
+        1360,
+        "1,360"
+       ]
+      ],
+      "accent": "teal",
+      "note": "Completion expected early 2027; students moving in fall 2027"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UT System regents (May 2024) via MyRGV, The Rider, ConnectCRE; City of Edinburg",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "NEW HEALTH SCHOOLS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: Podiatry and optometry",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "g1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_brownsville_bridge.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.5
+     ],
+     "credit": "UTRGV Brownsville campus (2016) · Photo: De88, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Apr 27, 2026); UTRGV (2025-2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "g2",
+   "visuals": [
+    {
+     "video": "demo/ep21/v_closeup_brownsville_univ.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Apr 27, 2026); UTRGV (2025-2026) · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line",
+   "credit_y": 1000
+  },
+  {
+   "narr": "g3",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "UTRGV SCHOOL OF OPTOMETRY",
+      "points": [
+       [
+        "Fall 2027",
+        "first class (planned)"
+       ],
+       [
+        "Pending",
+        "accreditation"
+       ],
+       [
+        "~20-40",
+        "students to start"
+       ]
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: UTRGV (2025), via news reports",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "UTRGV DOCTORS AT THE VA",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: The Harlingen VA deal",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "v1",
+   "visuals": [
+    {
+     "video": "demo/ep21/v_closeup_harlingen_veterans.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line",
+   "credit_y": 1000
+  },
+  {
+   "narr": "v2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "UTRGV + HARLINGEN VA",
+      "items": [
+       "Gastroenterology and orthopedics",
+       "Inside VA facilities, incl. Harlingen's surgery center",
+       "Start date: not announced"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Nov 21, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "v3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "VA Texas Valley Coastal Bend",
+      "big": "~52,000",
+      "lines": [
+       "veterans served",
+       "Training for UTRGV students and residents"
+      ],
+      "accent": "blue",
+      "bg": "demo/ep21/closeup_harlingen_veterans/f0390.png",
+      "bg_mode": "side",
+      "footer": "Veterans Dr at Treasure Hills Blvd, Harlingen · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Nov 21, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "HUNTING SCREWWORM",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: Screwworm research",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "x1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_sterile_fly.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "pan": [
+      0.5,
+      0.55,
+      0.45,
+      0.5
+     ],
+     "credit": "Sterile screwworm fly, USDA response in Central Texas · Photo: USDA, public domain"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Public Radio (Nov 5, 2026); USDA",
+   "credit_y": 1000
+  },
+  {
+   "narr": "x2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "USDA grant to UTRGV",
+      "big": "$2.2M",
+      "lines": [
+       "1 of 40 projects nationwide",
+       "~$105M USDA round for early detection"
+      ],
+      "accent": "teal",
+      "bg": "assets/photos/ep21/ground/g_screwworm_fly.jpg",
+      "bg_mode": "side",
+      "bg_focus": [
+       0.6,
+       0.5
+      ],
+      "footer": "New World screwworm fly (Florida, 2017) · Photo: Judy Gallagher, CC BY 2.0"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Public Radio (Nov 5, 2026); USDA",
+   "credit_y": 1000
+  },
+  {
+   "narr": "x3",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_screwworm_fly.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.6,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "credit": "New World screwworm fly (Florida, 2017) · Photo: Judy Gallagher, CC BY 2.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Public Radio (Nov 5, 2026); USDA",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 6",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 6",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 6: What it means for renters, families and investors",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep21/ground/g_science_bldg.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.4,
+      0.5,
+      0.6,
+      0.5
+     ],
+     "credit": "Science Building, Edinburg campus (2013) · Photo: Alex Garrido, CC BY 3.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV; KRGV; Texas Public Radio; The Monitor",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "video": "demo/ep21/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LIVE OR WORK HERE",
+      "items": [
+       "More health programs in the Valley",
+       "Optometry: still needs accreditation",
+       "VA specialists: start date not announced"
+      ],
+      "accent": "teal",
+      "bg": "demo/ep21/closeup_brownsville_univ/f0390.png",
+      "bg_mode": "side",
+      "footer": "University Blvd at Ringgold Rd, Brownsville · Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV; KRGV; Texas Public Radio; The Monitor",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m4",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU INVEST",
+      "items": [
+       "Seven first-day records in a row",
+       "Watch dates, not announcements",
+       "This is not financial advice"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: UTRGV (Aug 26, 2026); The Monitor (Aug 28, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Official fall enrollment count",
+       "Optometry accreditation decision",
+       "Edinburg dorm opening (2027)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: UTRGV; KRGV; Texas Public Radio; The Monitor",
+   "credit_y": 1000
+  }
+ ]
+}

@@ -257,5 +257,53 @@
   "episode": "2026-12-valley-water-citrus",
   "config": "shots/ep20/closeup_donna_canal_tt.json",
   "note": "TikTok cut only (short pin label for 9:16)"
+ },
+ "demo/ep21/v_closeup_sugar_vanweek.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/closeup_sugar_vanweek.json"
+ },
+ "demo/ep21/closeup_sugar_vanweek/": {
+  "same_as": "demo/ep21/v_closeup_sugar_vanweek.mp4",
+  "episode": "2026-12-utrgv-now"
+ },
+ "demo/ep21/v_closeup_brownsville_univ.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/closeup_brownsville_univ.json"
+ },
+ "demo/ep21/closeup_brownsville_univ/": {
+  "same_as": "demo/ep21/v_closeup_brownsville_univ.mp4",
+  "episode": "2026-12-utrgv-now"
+ },
+ "demo/ep21/v_closeup_harlingen_veterans.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/closeup_harlingen_veterans.json"
+ },
+ "demo/ep21/closeup_harlingen_veterans/": {
+  "same_as": "demo/ep21/v_closeup_harlingen_veterans.mp4",
+  "episode": "2026-12-utrgv-now"
+ },
+ "demo/ep21/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "sand",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/locator.json"
+ },
+ "demo/ep21/v_closeup_sugar_vanweek_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/closeup_sugar_vanweek_tt.json",
+  "note": "TikTok cut only (short pin label for 9:16)"
  }
 }

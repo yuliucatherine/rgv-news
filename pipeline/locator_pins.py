@@ -36,6 +36,7 @@ span0 = max(x1 - x0, (y1 - y0) * W / H) * 1.12
 px = [p[1] for p in pins]; py = [p[2] for p in pins]
 ex, ey = (min(px) + max(px)) / 2, (min(py) + max(py)) / 2 - (max(py) - min(py)) * 0.05
 span1 = max((max(px) - min(px)) * 1.6, (max(py) - min(py)) * 2.2 * W / H)
+span1 = max(span1, cfg.get("min_span_m", 30000))   # one pin (or pins very close): keep a finite end view, in EPSG:3857 meters (Dec 12 fix)
 
 
 def ease(t): return t * t * (3 - 2 * t)

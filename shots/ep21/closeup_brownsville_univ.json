@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.490779,
+  25.894186
+ ],
+ "out": "demo/ep21/v_closeup_brownsville_univ.mp4",
+ "start_m": 5500,
+ "end_m": 800,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "University Blvd at Ringgold Rd, Brownsville",
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": -4,
+ "grade": "mono"
+}

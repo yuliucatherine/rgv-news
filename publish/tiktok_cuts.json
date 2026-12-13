@@ -237,6 +237,40 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt8_dorm_beds",
+   "date": "2026-12-14T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt8_dorm_beds.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-14T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "UTRGV had a record 36,466 students on day one. Its next dorm adds 550 beds\n\nAI narrator voice. Every number is sourced below.\n\nUTRGV counted 36,466 students on the first day of fall 2026, its seventh first-day enrollment record in a row. Its next Edinburg residence and dining hall, about $135 million, is expected to finish in early 2027; reports said on-campus housing would go from 810 beds to 1,360.\n\nStudents, parents, landlords: where do UTRGV students live? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: UTRGV (Aug 26, 2026); UT System regents (May 2024) via MyRGV and The Rider. Close-up maps over USGS imagery with Census street names. Music: \"Rising Tide\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#UTRGV #Edinburg #StudentHousing #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "UTRGV had a record 36,466 students on day one. Its next dorm adds 550 beds",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

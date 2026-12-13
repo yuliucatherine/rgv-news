@@ -45,6 +45,11 @@ CUTS = [
   "Farm or garden in the Valley? How much water reaches you? Tell us below.",
   "Sources: RGV Business Journal (Nov 6, 2026); Texas Water Development Board (Dec 11, 2026).", "Inspired",
   "#Irrigation #Water #Farming #RioGrandeValley #Texas"),
+ ("tt8_dorm_beds", "2026-12-14T22:20:00", "UTRGV had a record 36,466 students on day one. Its next dorm adds 550 beds",
+  "UTRGV counted 36,466 students on the first day of fall 2026, its seventh first-day enrollment record in a row. Its next Edinburg residence and dining hall, about $135 million, is expected to finish in early 2027; reports said on-campus housing would go from 810 beds to 1,360.",
+  "Students, parents, landlords: where do UTRGV students live? Tell us below.",
+  "Sources: UTRGV (Aug 26, 2026); UT System regents (May 2024) via MyRGV and The Rider.", "Rising Tide",
+  "#UTRGV #Edinburg #StudentHousing #RioGrandeValley #Texas"),
 ]
 out = []
 for n, when, title, body, q, src, track, tags in CUTS:
