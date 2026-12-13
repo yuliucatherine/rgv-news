@@ -170,3 +170,7 @@
 - Blocked (not worked around): www.utrgv.edu (DNS), myrgv.com (403); UTRGV/Monitor/TPR figures cited via search quotes, labeled in claims.md.
 - Fixes: pipeline/locator_pins.py crashed with a single pin (infinite zoom); now keeps a 30 km minimum end view (min_span_m). New container had no data/: TIGER files re-downloaded from www2.census.gov.
 - Comments skipped: vidIQ has no YouTube channel linked.
+
+## Dec 13 (17:30 CT task) — Ep19 Shorts
+- Ep19 live (YouTube r8Go78fsmoc; FB published). Scheduled s173 Dec 13 18:20, s177 Dec 13 22:20, s176 Dec 14 10:20 (FB/IG/YT as slot rules allow). VARIETY_OK; gates PASS; claims re-checked Dec 13.
+- ACCURACY FLAG: Loop 195 Phase 2 may already be awarded. Search quotes show a TxDOT Transportation Commission document (Sept 24, 2026) listing SL 195 CSJ 3632-1-2 at ~$51.36M (the Phase 2 segment), and the Express-News reports a TDLR filing with Phase 2 work Nov 2026-Jul 2029. txdot.gov/tdlr.texas.gov unreachable here, so unconfirmed. Pulled TikTok tt6 (Dec 13 22:20, "only one of its three phases") to DRAFT; held s174, s175, s178. Ep19 (live) says "as of Dec 10 we found no contract award" and "only phase one is under construction": owner to decide on a correction note once confirmed.

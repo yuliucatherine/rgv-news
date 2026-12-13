@@ -101,3 +101,8 @@ Re-verify the Ep18 claims (status, time-word and forecast rows) within 3 days of
 Scheduled from Ep18: s161 Dec 12 18:20, s164 Dec 12 22:20, s165 Dec 13 14:20.
 ## Ep21 (UTRGV now) Shorts, rendered Dec 12 (R2 shorts/2026-12-12 + covers; builder publish/make_ep21_shorts.py <url> <slots> 2026-12-12)
 The Shorts task trig_01BevVn8JHhKhaCS1Kbaw3q9 (Dec 15 17:30) schedules 3-4 of s184-s189 and queues the rest here. Claims valid through Dec 15.
+## Ep19 (Starr County Loop 195) leftovers, Dec 13 (YouTube https://www.youtube.com/watch?v=r8Go78fsmoc; builder publish/make_ep19_shorts.py <url> <slots> 2026-12-10)
+Scheduled Dec 13: s173 Dec 13 18:20, s177 Dec 13 22:20, s176 Dec 14 10:20 (ids in ep19_shorts_scheduled.txt).
+HOLD until Phase 2 is confirmed (see claims.md FLAG Dec 13: TxDOT Commission Sept 24, 2026 item ~$51.36M for CSJ 3632-1-2; TDLR Phase 2 start Nov 2, 2026):
+- s174_240m_20yrs (says Phase 2 "expected to go out for bids"), s175_phase2_bids (says no award found), s178_build_checklist (says Phase 2 waiting on a contract; never TikTok)
+- TikTok tt6_loop195_20yrs: DRAFT in Metricool (466858104); its line "only one of its three phases" may be outdated. If Phase 2 is confirmed, re-cut t01/t02 (new lines, James) before releasing.
