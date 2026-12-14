@@ -305,5 +305,41 @@
   "episode": "2026-12-utrgv-now",
   "config": "shots/ep21/closeup_sugar_vanweek_tt.json",
   "note": "TikTok cut only (short pin label for 9:16)"
+ },
+ "demo/ep22/v_closeup_lajoya.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-rgv-schools",
+  "config": "shots/ep22/closeup_lajoya.json"
+ },
+ "demo/ep22/v_closeup_donna.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-rgv-schools",
+  "config": "shots/ep22/closeup_donna.json"
+ },
+ "demo/ep22/v_closeup_harlingen.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-rgv-schools",
+  "config": "shots/ep22/closeup_harlingen.json"
+ },
+ "demo/ep22/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "navy",
+  "episode": "2026-12-rgv-schools",
+  "config": "shots/ep22/locator.json"
+ },
+ "demo/ep22/v_closeup_lajoya_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-rgv-schools",
+  "config": "shots/ep22/closeup_lajoya_tt.json",
+  "note": "TikTok cut only (short pin label for 9:16)"
  }
 }

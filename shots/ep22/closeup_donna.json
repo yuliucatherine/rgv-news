@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.054261,
+  26.170797
+ ],
+ "out": "demo/ep22/v_closeup_donna.mp4",
+ "start_m": 5500,
+ "end_m": 800,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "Bus. 83 at S Main St, Donna",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 5,
+ "grade": "dusk"
+}

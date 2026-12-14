@@ -1,0 +1,28 @@
+{
+ "county_fips": "48215",
+ "out": "demo/ep22/v_locator.mp4",
+ "seconds": 20,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "water": "data/geo/tl_2023_48215_areawater.zip",
+ "title": "HIDALGO COUNTY \u00b7 SCHOOL CLOSURES",
+ "pins": [
+  [
+   "La Joya",
+   -98.475184,
+   26.243261,
+   "La Joya ISD: 4 campuses closed"
+  ],
+  [
+   "Donna",
+   -98.054261,
+   26.170797,
+   "Donna ISD: 2 elementaries closed"
+  ]
+ ],
+ "palette": "navy"
+}

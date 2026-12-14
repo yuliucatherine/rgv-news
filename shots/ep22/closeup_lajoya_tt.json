@@ -1,0 +1,21 @@
+{
+ "center": [
+  -98.475184,
+  26.243261
+ ],
+ "out": "demo/ep22/v_closeup_lajoya_tt.mp4",
+ "start_m": 5000,
+ "end_m": 700,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "pin": "La Joya",
+ "roads": "data/tiger_48215/tl_2024_48215_roads.shp",
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "drift_deg": 6,
+ "grade": "dusk"
+}

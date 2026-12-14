@@ -50,6 +50,11 @@ CUTS = [
   "Students, parents, landlords: where do UTRGV students live? Tell us below.",
   "Sources: UTRGV (Aug 26, 2026); UT System regents (May 2024) via MyRGV and The Rider.", "Rising Tide",
   "#UTRGV #Edinburg #StudentHousing #RioGrandeValley #Texas"),
+ ("tt9_schools_closing", "2026-12-15T18:20:00", "Valley schools have about 11,400 fewer students. Now campuses are closing",
+  "Rio Grande Valley public schools lost about 11,400 students in the 2025-26 school year, Texas 2036 reports. La Joya ISD voted in January to close four campuses starting this school year, a plan the district said could save up to $27.2 million, and Harlingen CISD closed two elementaries.",
+  "Did your kid's school close or change? Parents and teachers, tell us below.",
+  "Sources: Texas 2036 (May 2026); KRGV (Jan and Apr 2026). Bus photo: Chicken4War, CC BY-SA 4.0 (not a Valley bus).", "Deliberate Thought",
+  "#Schools #LaJoya #Harlingen #RioGrandeValley #Texas"),
 ]
 out = []
 for n, when, title, body, q, src, track, tags in CUTS:

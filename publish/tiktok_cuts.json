@@ -271,6 +271,40 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt9_schools_closing",
+   "date": "2026-12-15T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt9_schools_closing.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-15T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Valley schools have about 11,400 fewer students. Now campuses are closing\n\nAI narrator voice. Every number is sourced below.\n\nRio Grande Valley public schools lost about 11,400 students in the 2025-26 school year, Texas 2036 reports. La Joya ISD voted in January to close four campuses starting this school year, a plan the district said could save up to $27.2 million, and Harlingen CISD closed two elementaries.\n\nDid your kid's school close or change? Parents and teachers, tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: Texas 2036 (May 2026); KRGV (Jan and Apr 2026). Bus photo: Chicken4War, CC BY-SA 4.0 (not a Valley bus). Close-up maps over USGS imagery with Census street names. Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Schools #LaJoya #Harlingen #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Valley schools have about 11,400 fewer students. Now campuses are closing",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

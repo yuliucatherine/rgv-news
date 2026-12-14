@@ -1,0 +1,588 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep22/episode22.mp4",
+ "audio_dir": "episodes/2026-12-rgv-schools/audio",
+ "narration_json": "episodes/2026-12-rgv-schools/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 0,
+    "offset": 15
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 1,
+    "offset": 30
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 2,
+    "offset": 100
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 3,
+    "offset": 120
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 4,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 5,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_lajoya_library.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "La Joya Public Library (2017) · Photo: Texas State Library and Archives Commission from Austin, TX, United States, CC BY 2.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: fewer students, closed campuses",
+   "credit": "Source: Texas 2036 enrollment report (May 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "VALLEY SCHOOLS NOW",
+      "items": [
+       "About 11,400 fewer students",
+       "Campuses closed: La Joya, Harlingen, Donna",
+       "Why families are leaving",
+       "Where the money goes"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas 2036; TEA; KRGV; The Monitor",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "THE DROP",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: How many students the Valley lost",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "a1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_school_bus.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.45,
+      0.55,
+      0.55,
+      0.5
+     ],
+     "credit": "School bus (Massachusetts, 2025) · Photo: Chicken4War, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas 2036 enrollment report (May 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "a2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Rio Grande Valley public schools, 2025-26",
+      "big": "-2.6%",
+      "lines": [
+       "about 11,400 fewer students",
+       "among the steepest of Texas' 20 regions (Texas 2036)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas 2036 enrollment report (May 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas public schools, fall 2026 (preliminary)",
+      "big": "~135,000",
+      "lines": [
+       "fewer students than a year earlier",
+       "official count in February"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TEA preliminary data via TPR/KERA (Nov 19, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "CAMPUSES CLOSING",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Which schools closed",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "b1",
+   "visuals": [
+    {
+     "video": "demo/ep22/v_closeup_lajoya.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Jan 2026); The Monitor (Mar 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "LA JOYA ISD (VOTE: JAN 2026)",
+      "items": [
+       "Benavides, Leo and Pena elementaries",
+       "Ann Richards Middle School",
+       "Projected savings: up to $27.2M"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Jan 2026); The Monitor (Mar 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b3",
+   "visuals": [
+    {
+     "video": "demo/ep22/v_closeup_harlingen.mp4",
+     "ss": 0.0,
+     "weight": 0.55
+    },
+    {
+     "video": "demo/ep22/v_closeup_donna.mp4",
+     "ss": 0.0,
+     "weight": 0.45
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Apr 17, 2026); KRGV (2025)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "WHY FEWER STUDENTS",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: Why families are leaving",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "k1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_lajoya_library.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.55,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "La Joya Public Library (2017) · Photo: Texas State Library and Archives Commission from Austin, TX, United States, CC BY 2.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TEA via TPR/KERA (Nov 2026); KRGV; The Monitor (Mar 17, 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "k2",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_brownsville_po.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.45,
+      0.5,
+      0.55
+     ],
+     "credit": "Downtown Brownsville (2021) · Photo: Renanville, CC0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TEA via TPR/KERA (Nov 2026); KRGV; The Monitor (Mar 17, 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "k3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas Education Freedom Accounts, 2026-27",
+      "big": "~$10,474",
+      "lines": [
+       "per accepted private-school student",
+       "dozens of Valley private schools approved"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Comptroller; Community Impact (Jan-Mar 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "THE BUDGET GAP",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Where the money goes",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "d1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_brownsville_po.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.5
+     ],
+     "credit": "Downtown Brownsville (2021) · Photo: Renanville, CC0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Brownsville ISD board documents (May-Jun 2026); KRGV",
+   "credit_y": 1052
+  },
+  {
+   "narr": "d2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Brownsville ISD, 2026-27",
+      "big": "~$578M",
+      "lines": [
+       "budget adopted in June",
+       "projected deficit: about $26.6M (May workshop)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Brownsville ISD board documents (May-Jun 2026); KRGV",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d3",
+   "visuals": [
+    {
+     "video": "demo/ep22/v_closeup_lajoya.mp4",
+     "ss": 9.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Jan 2026); The Monitor (Mar 17, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for parents, teachers and homebuyers",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_school_bus.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.55,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "School bus (Massachusetts, 2025) · Photo: Chicken4War, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas 2036; TEA; KRGV; The Monitor",
+   "credit_y": 1052
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU'RE A PARENT",
+      "items": [
+       "Check campus, bus route and zone",
+       "Ask about the next facilities plan"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas 2036; TEA; KRGV; The Monitor",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "video": "demo/ep22/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m4",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU TEACH OR PAY TAXES",
+      "items": [
+       "Budgets follow enrollment",
+       "Official count: February",
+       "Budget votes: spring"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: TEA preliminary data via TPR/KERA (Nov 19, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Official February enrollment count",
+       "Next closure votes",
+       "Legislative session (January)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: Texas 2036; TEA; KRGV; The Monitor",
+   "credit_y": 1000
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "Valley public schools lost about eleven thousand four hundred students in a single school year. Now districts from La Joya to Harlingen are closing campuses."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's how big the drop is, which schools closed, why families are leaving, where the money goes, and what it means if you're a parent, a teacher or a homebuyer."
+ },
+ {
+  "id": "a1",
+  "script_id": "A1",
+  "chunk": "s190_valley_drop",
+  "text": "Rio Grande Valley public schools lost about eleven thousand four hundred students in the 2025-26 school year, a drop of two point six percent."
+ },
+ {
+  "id": "a2",
+  "script_id": "A2",
+  "chunk": "s190_valley_drop",
+  "text": "The policy group Texas 2036 says that was one of the steepest drops among the state's twenty education regions."
+ },
+ {
+  "id": "a3",
+  "script_id": "A3",
+  "chunk": "s190_valley_drop",
+  "text": "And it kept going. Preliminary state data shared in November show about a hundred thirty-five thousand fewer students in Texas this fall, the largest one-year drop on record. The official count comes in February."
+ },
+ {
+  "id": "b1",
+  "script_id": "B1",
+  "chunk": "s191_campuses_closing",
+  "text": "La Joya ISD voted to close four campuses starting this school year, a plan the district said could save up to twenty-seven million dollars."
+ },
+ {
+  "id": "b2",
+  "script_id": "B2",
+  "chunk": "s191_campuses_closing",
+  "text": "Trustees approved it unanimously in January: Benavides, Leo and Pe\u00f1a elementary schools, and Ann Richards Middle School. The district has lost at least eight thousand students over a decade."
+ },
+ {
+  "id": "b3",
+  "script_id": "B3",
+  "chunk": "s191_campuses_closing",
+  "text": "In Harlingen, Crockett and Jefferson elementaries closed after last school year, and their students moved to Zavala and Lamar. Donna ISD closed two elementaries the year before."
+ },
+ {
+  "id": "k1",
+  "script_id": "K1",
+  "chunk": "s192_why_fewer",
+  "text": "Why are Valley classrooms emptying? Officials point to fewer births, families moving away, and more families choosing private school or home school."
+ },
+ {
+  "id": "k2",
+  "script_id": "K2",
+  "chunk": "s192_why_fewer",
+  "text": "In March, Brownsville ISD said it had lost about seventeen hundred students in a year, and officials linked part of that drop to fear of immigration enforcement."
+ },
+ {
+  "id": "k3",
+  "script_id": "K3",
+  "chunk": "s192_why_fewer",
+  "text": "This year Texas also started paying toward private school tuition: about ten thousand four hundred dollars per accepted student. Dozens of Valley private schools signed up to take the accounts."
+ },
+ {
+  "id": "d1",
+  "script_id": "D1",
+  "chunk": "s193_budget_gap",
+  "text": "Brownsville ISD projected a budget deficit of about twenty-six million dollars for this school year. In Texas, school funding mostly follows students, so fewer students means less money."
+ },
+ {
+  "id": "d2",
+  "script_id": "D2",
+  "chunk": "s193_budget_gap",
+  "text": "The district adopted a budget of about five hundred seventy-eight million dollars in June, and KRGV reported some teachers were moved to campuses with more students."
+ },
+ {
+  "id": "d3",
+  "script_id": "D3",
+  "chunk": "s193_budget_gap",
+  "text": "In La Joya, staff at the closing campuses had to reapply for jobs this spring. Closing buildings is one of the few big levers a shrinking district has."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s194_what_it_means",
+  "text": "Eleven thousand fewer students and a wave of closed campuses. Here's what the Valley's school shift means for you."
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s194_what_it_means",
+  "text": "Parents: check whether your child's campus, bus route or attendance zone changed, and ask your district about its next facilities plan."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s194_what_it_means",
+  "text": "Homebuyers and investors: a closed campus can redraw school zones and leave a building to be reused. Look up current boundaries, not last year's."
+ },
+ {
+  "id": "m4",
+  "script_id": "M4",
+  "chunk": "s194_what_it_means",
+  "text": "Teachers and taxpayers: budgets follow enrollment, so watch your district's official count in February and its budget votes in the spring."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "watch",
+  "text": "We'll watch the official February count, the next closure votes, and the legislative session that starts in January. Follow RGV News for the next one."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt9_schools_closing",
+  "text": "Valley public schools lost about eleven thousand four hundred students in one year. Now campuses are closing."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt9_schools_closing",
+  "text": "La Joya ISD voted to close four this school year to save up to twenty-seven million dollars. Harlingen closed two elementaries."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt9_schools_closing",
+  "text": "Did your kid's school close or change? Parents and teachers, tell us below, and follow for what happens next."
+ }
+]
