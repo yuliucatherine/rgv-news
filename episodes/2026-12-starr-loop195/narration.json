@@ -128,5 +128,17 @@
   "id": "t03",
   "script_id": "T03",
   "text": "The whole seventeen-mile loop is estimated at two hundred forty million dollars. Live in Rio Grande City or Roma? Will it help your commute? Follow for what happens next."
+ },
+ {
+  "id": "t04",
+  "script_id": "T04",
+  "chunk": "tt6_loop195_20yrs",
+  "text": "Twenty years of talk, and Starr County's bypass of U.S. 83 is being built. Phase one alone costs sixty-two million dollars."
+ },
+ {
+  "id": "t05",
+  "script_id": "T05",
+  "chunk": "tt6_loop195_20yrs",
+  "text": "TxDOT said phase one was thirty-eight percent done in July. Two more phases are planned to carry the loop to Roma."
  }
 ]
