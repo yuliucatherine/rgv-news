@@ -183,3 +183,8 @@
 - Ep22 (Dec 16, education beat) built in chunked format: RGV school enrollment drop and closures (La Joya, Harlingen, Donna), causes officials cite, Brownsville ISD budget gap, Texas ESAs. 22 lines (James), 3 close-ups + Hidalgo locator + Commons photos; QC'd; gate PASS. Scheduled episode 466991410 (Dec 16 17:00) + Story 466991674; Shorts s190-s194 on R2; Shorts task trig_01XwQHY1t2UzEFpsUc3usAGH.
 - Blocked (not worked around): myrgv.com, valleycentral.com, txdot.gov, tdlr.texas.gov; Commons rate-limited one photo (skipped).
 - Comments skipped: vidIQ has no YouTube channel linked.
+
+## Dec 14 (Ep20 Shorts task, 17:30 CT)
+- Ep20 published 17:00 (YT XQFlQ_iV_Kc, FB). Re-checked claims Dec 14: TWDB Falcon 24.3% / Amistad 54.6% (Dec 14); no Brownsville drought-stage change since Aug; no HCID6 construction start found. Rows re-dated; gates PASS Dec 14-17; VARIETY_OK.
+- Scheduled s182 (Dec 14 18:20), s179 (Dec 15 14:20), s181 (Dec 16 12:20), s183 (Dec 17 12:20). s183 caption credits the USDA packing-house photo (it shows no maps).
+- Found: Ep19 s177 FB/IG ERROR on Dec 13 22:20 (YouTube OK). Left for tonight's daily check.

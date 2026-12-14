@@ -9,6 +9,7 @@ R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if
 TAIL = "Narration is AI-generated. Not financial advice."
 MUS = 'Music: "{}" by Kevin MacLeod (incompetech.com), CC BY 4.0.'
 VIS = "Close-up maps over USGS imagery with Census street and canal names (pins mark where named canals cross streets, not project sites)."
+VIS_BY = {"s183_what_it_means": "Photo: citrus packing house, Mission (Feb 2026), USDA, public domain."}   # Dec 14: s183 shows no maps
 S = [
  ("s179_reservoirs_up", "Falcon Reservoir is 24% full. A year ago it was under 16%",
   "On Dec. 11, Falcon Reservoir was 24.2% full and Amistad 54.4%, up from 15.6% and 35.4% a year earlier, per the Texas Water Development Board. In August, Brownsville eased from drought Stage 2 to Stage 1 after nearly three years; under Stage 1, saving water is voluntary and outdoor watering is asked to stay at twice a week.",
@@ -43,7 +44,7 @@ for n, title, body, src, track, tags, hashtags in S:
     if n not in SLOTS: continue
     when = SLOTS[n]
     assert len(title) <= 100, title
-    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS} {MUS.format(track)} {TAIL}\n\n{hashtags}"
+    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS_BY.get(n, VIS)} {MUS.format(track)} {TAIL}\n\n{hashtags}"
     base = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
             "media": [f"{R2}/shorts/{DAY}/{n}.mp4"], "mediaAltText": [],
             "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,
