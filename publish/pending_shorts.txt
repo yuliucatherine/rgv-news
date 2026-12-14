@@ -106,3 +106,5 @@ Scheduled Dec 13: s173 Dec 13 18:20, s177 Dec 13 22:20, s176 Dec 14 10:20 (ids i
 HOLD until Phase 2 is confirmed (see claims.md FLAG Dec 13: TxDOT Commission Sept 24, 2026 item ~$51.36M for CSJ 3632-1-2; TDLR Phase 2 start Nov 2, 2026):
 - s174_240m_20yrs (says Phase 2 "expected to go out for bids"), s175_phase2_bids (says no award found), s178_build_checklist (says Phase 2 waiting on a contract; never TikTok)
 - TikTok tt6_loop195_20yrs: RE-CUT Dec 13 (t04/t05, no Phase 2 claim) and released for Dec 13 22:20 (466964314).
+## Ep22 (RGV school districts) Shorts, rendered Dec 13 (R2 shorts/2026-12-13 + covers; builder publish/make_ep22_shorts.py <url> <slots> 2026-12-13)
+The Shorts task trig_01XwQHY1t2UzEFpsUc3usAGH (Dec 16 17:30) schedules 3-4 of s190-s194 and queues the rest here. Claims valid through Dec 16.

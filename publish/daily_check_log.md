@@ -174,3 +174,12 @@
 ## Dec 13 (17:30 CT task) — Ep19 Shorts
 - Ep19 live (YouTube r8Go78fsmoc; FB published). Scheduled s173 Dec 13 18:20, s177 Dec 13 22:20, s176 Dec 14 10:20 (FB/IG/YT as slot rules allow). VARIETY_OK; gates PASS; claims re-checked Dec 13.
 - ACCURACY FLAG: Loop 195 Phase 2 may already be awarded. Search quotes show a TxDOT Transportation Commission document (Sept 24, 2026) listing SL 195 CSJ 3632-1-2 at ~$51.36M (the Phase 2 segment), and the Express-News reports a TDLR filing with Phase 2 work Nov 2026-Jul 2029. txdot.gov/tdlr.texas.gov unreachable here, so unconfirmed. Pulled TikTok tt6 (Dec 13 22:20, "only one of its three phases") to DRAFT; held s174, s175, s178. Ep19 (live) says "as of Dec 10 we found no contract award" and "only phase one is under construction": owner to decide on a correction note once confirmed.
+
+## Dec 13 evening daily check (19:43 CT task)
+- tt6 (Loop 195 TikTok, Dec 13 22:20) re-cut without the Phase 2 claim: 2 new lines (t04/t05, James), Rio Grande City photo opener, re-rendered, R2 replaced (ETag ok), released from draft (466964314).
+- Next 72 h: no failed posts; everything due Dec 13 published. Gates PASS for posts in the next 48 h; VARIETY_OK.
+- Filled: s166 Mission plant jobs (Ep18) Dec 15 10:20 (FB 466982738, YT 466982908). Dec 14 12:20/14:20/16:20 left open (nothing queued passes the visual and freshness rules; Ep20 Shorts task fills Dec 14 evening).
+- TikTok: VALLEY WATCH #8 tt9 (schools closing) Dec 15 18:20 (466986566). Dec 15 22:20 TikTok slot still open (next daily check).
+- Ep22 (Dec 16, education beat) built in chunked format: RGV school enrollment drop and closures (La Joya, Harlingen, Donna), causes officials cite, Brownsville ISD budget gap, Texas ESAs. 22 lines (James), 3 close-ups + Hidalgo locator + Commons photos; QC'd; gate PASS. Scheduled episode 466991410 (Dec 16 17:00) + Story 466991674; Shorts s190-s194 on R2; Shorts task trig_01XwQHY1t2UzEFpsUc3usAGH.
+- Blocked (not worked around): myrgv.com, valleycentral.com, txdot.gov, tdlr.texas.gov; Commons rate-limited one photo (skipped).
+- Comments skipped: vidIQ has no YouTube channel linked.
