@@ -113,3 +113,11 @@ Ep20 (Dec 14 Shorts task): Ep20 live https://www.youtube.com/watch?v=XQFlQ_iV_Kc
 - Left: s180 canals leak (overlaps tt7 TikTok of Dec 14 and the Donna canal close-up). Dec 18+ only; claims checked Dec 14 (valid through Dec 17): re-check $164M package/NADBank news first.
 - s182 citrus not to be reposted; f (citrus) rows are only checked through Dec 11.
 - FAILED (seen Dec 14): Ep19 s177 Union Water (id 466872174) Dec 13 22:20 FB "Length of the file has changed" + IG "Media container not created"; YouTube published (466876954). Daily check: decide whether to repost FB/IG (water topic; mind variety with Ep20 water Shorts Dec 15-17).
+
+## Dec 14 daily check
+- Scheduled fills: s162 Pharr (Ep18) Dec 15 12:20 (FB/IG/YT); s171 Starbase jobs (Ep17) Dec 16 14:20 (FB/YT; caption photo credit removed, no photos in it); s177 Union Water (Ep19) FB-only repost Dec 16 16:20 (original FB/IG failed Dec 13).
+- s156_sh68_2029 (Ep16): HOLD. Fresh search (Dec 14) found TxDOT's Aug 2024 estimate (late 2026/early 2027) and could not re-confirm the Nov 2025 "2029" statement; re-cut or confirm before posting.
+- s163_weslaco_33m (Ep18): still queued (water topic; Dec 15-17 already have water Shorts). Re-check TWDB $33M first.
+- Ep21 s187 VA: Dec 17+ (TikTok tt10 on Dec 15 tells the same story over a Harlingen VA close-up variant).
+## Ep23 (Valley doctors) Shorts, rendered Dec 14 (R2 shorts/2026-12-14 + covers; builder publish/make_ep23_shorts.py <url> <slots> 2026-12-14)
+The Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30) schedules 3-4 of s195-s200 and queues the rest here. Claims valid through Dec 17.

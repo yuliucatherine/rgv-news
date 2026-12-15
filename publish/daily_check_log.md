@@ -188,3 +188,12 @@
 - Ep20 published 17:00 (YT XQFlQ_iV_Kc, FB). Re-checked claims Dec 14: TWDB Falcon 24.3% / Amistad 54.6% (Dec 14); no Brownsville drought-stage change since Aug; no HCID6 construction start found. Rows re-dated; gates PASS Dec 14-17; VARIETY_OK.
 - Scheduled s182 (Dec 14 18:20), s179 (Dec 15 14:20), s181 (Dec 16 12:20), s183 (Dec 17 12:20). s183 caption credits the USDA packing-house photo (it shows no maps).
 - Found: Ep19 s177 FB/IG ERROR on Dec 13 22:20 (YouTube OK). Left for tonight's daily check.
+
+## Dec 14 daily check (19:43 CT)
+- Gates PASS for everything in the next 48 h (s166, Ep21, tt9, Ep22, s179, s181). Fresh checks Dec 14: Union WSC (no change; Ep19 rows re-dated), Pharr/Marmon and Weslaco (no newer reports found), SH 68 (could not re-confirm "2029": s156 held).
+- Failed post: Ep19 s177 FB/IG ERROR (Dec 13 22:20; YouTube fine). Reposted FB only Dec 16 16:20 (468745106).
+- Slot fills: s162 Pharr Dec 15 12:20 (FB/IG 468743717, YT 468743944; title "What we know" instead of "What's confirmed"); s171 Starbase jobs Dec 16 14:20 (FB 468744522, YT 468744783; removed a photo credit for photos it doesn't show). VARIETY_OK.
+- TikTok: VALLEY WATCH #9 tt10 UTRGV doctors at the Harlingen VA (Dec 15 22:20, 468758123); #10 tt11 Texas private-school accounts (Dec 16 18:20, 468758512). variety.py gained an 'education' topic.
+- Ep23 (Valley doctors, Dec 17) researched, recorded (22 lines), 3 close-ups + 1 locator + 2 new Commons photos, built (3.6 min), QC fixes (card title overflow, overlapping pins), gate PASS, on R2, scheduled 17:00 (468789556) + story 17:10 (468789834). Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30). Ep21 Shorts task prompt updated with today's schedule.
+- Open slots left: Dec 15 16:20, Dec 16 10:20 (FB/YT); TikTok Dec 16 22:20.
+- Comments skipped: vidIQ still has no YouTube channel linked.

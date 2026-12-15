@@ -44,4 +44,5 @@ Episodes are built as self-contained chunks, each opening on its own hook line, 
 |---|---|---|---|
 | 21 | Tue Dec 15 | UTRGV now: enrollment, new dorm, podiatry/optometry schools, Harlingen VA deal, screwworm research, what it means for renters and investors | built Dec 12 (see row above) |
 | 22 | Wed Dec 16 | RGV school districts | built Dec 13 (see row above) |
-| 23 | Thu Dec 17 | Training the Valley's doctors: UTRGV School of Medicine and residencies, UH + DHR research center (2027), Texas A&M Health McAllen; doctor and nurse pipeline (new angle vs Ep15 jobs) | to research |
+| 23 | Thu Dec 17 | Training the Valley's doctors: Match Day (53 matched, 12 staying), 56-student class, UH + DHR McAllen center, A&M nursing building, DHR/UTRGV residencies (episodes/2026-12-valley-doctors) | built + scheduled Dec 14 (468789556; story 468789834; Shorts task trig_0168qi67PKsSssfZp7Fhn38k) |
+| 24 | Fri Dec 18 | NOT education (3 edu/health in a row). Under-covered: Cameron outside the port (Harlingen, San Benito, Los Fresnos, Port Isabel), Willacy, Starr beyond Loop 195 | to research (Dec 15 daily check) |
