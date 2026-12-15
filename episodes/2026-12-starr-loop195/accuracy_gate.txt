@@ -1,5 +1,5 @@
-ACCURACY GATE episodes/2026-12-starr-loop195  post date 2026-12-13  PASS
+ACCURACY GATE episodes/2026-12-starr-loop195  post date 2026-12-16  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t05: status-word ['planned']
+  n09: superlative ['only']

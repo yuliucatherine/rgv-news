@@ -24,11 +24,11 @@ Not used: RGG "50% complete" and "2030 completion" (date uncertain), TDLR Phase 
 | n07 | 'February 2028' | time-word | as above | 2026-12-10 |
 | n08 | TxDOT feasibility study: extend SL 195 from Rio Grande City to Edinburg (plus a connector); public meetings Dec 16-18, 2025; a study, not a funded route; no findings published found | status-word | KRGV, Dec 15, 2025; searches Dec 10, 2026 | 2026-12-13 |
 | n08 | 'in December 2025' / 'since' | time-word | KRGV, Dec 15, 2025 | 2026-12-13 |
-| n09 | Union WSC serves rural customers along US 83 and FM 1430 southeast of Rio Grande City; the Rio Grande intake is its only source (per 2023 application) | fact | Bureau of Reclamation DRP-122 (2023 application) | 2026-12-10 |
-| n09 | 'only source' (as of the 2023 application; a groundwater well + RO plant was proposed) | status-word | Reclamation DRP-122; Reclamation grant Jan 2025 | 2026-12-10 |
-| n10 | USDA (Oct 29, 2026): $781,000 emergency grant for a modernized river intake and pumping system (river levels fluctuate); USDA also providing $8,541,000 loan + $20,404,000 grant to expand/rehab treatment plant and build new lines | fact | USDA Rural Development release, Oct 29, 2026 (via search quotes; rd.usda.gov not reachable here) | 2026-12-10 |
-| n10 | 'announced' / 'is also providing' | status-word | as above | 2026-12-10 |
-| n10 | 'In late October' | time-word | as above | 2026-12-10 |
+| n09 | Union WSC serves rural customers along US 83 and FM 1430 southeast of Rio Grande City; the Rio Grande intake is its only source (per 2023 application) | fact | Bureau of Reclamation DRP-122 (2023 application) | 2026-12-14 |
+| n09 | 'only source' (as of the 2023 application; a groundwater well + RO plant was proposed) | status-word | Reclamation DRP-122; Reclamation grant Jan 2025 | 2026-12-14 |
+| n10 | USDA (Oct 29, 2026): $781,000 emergency grant for a modernized river intake and pumping system (river levels fluctuate); USDA also providing $8,541,000 loan + $20,404,000 grant to expand/rehab treatment plant and build new lines | fact | USDA Rural Development release, Oct 29, 2026 (via search quotes; rd.usda.gov not reachable here) | 2026-12-14 |
+| n10 | 'announced' / 'is also providing' | status-word | as above | 2026-12-14 |
+| n10 | 'In late October' | time-word | as above | 2026-12-14 |
 | n11 | Starr County pop. ~66,300 (Jul 1, 2025 est. 66,319), 65,920 in 2020 ("roughly flat"); median household income $37,639; poverty 35.4% | fact | U.S. Census Bureau QuickFacts (V2025 estimates; ACS 2020-2024), via search quotes | 2026-12-10 |
 | n11 | 'in 2025' / 'since 2020' | time-word | as above | 2026-12-10 |
 | n12 | (advice) construction around FM 755 and FM 3167 while phase 1 is built; full route depends on two more phases | opinion | as n04-n07 | 2026-12-10 |
@@ -39,8 +39,8 @@ Not used: RGG "50% complete" and "2030 completion" (date uncertain), TDLR Phase 
 | n13 | 'only phase one is under construction' | status-word | as n05-n07; searches Dec 10, 2026 | 2026-12-10 |
 | n14 | (advice) timelines are the risk: phase 2 awaiting bids/award, phase 3 bids 2028, extension a study | opinion | as n06-n08 | 2026-12-10 |
 | n14 | 'waiting' / 'penciled in for 2028' / 'a study' | status-word | as n06-n08 | 2026-12-10 |
-| n15 | (advice) USDA money announced for a new intake; no construction schedule found | status-word | USDA Oct 29, 2026; searches Dec 10, 2026 | 2026-12-10 |
-| n15 | 'yet' | time-word | searches Dec 10, 2026 | 2026-12-10 |
+| n15 | (advice) USDA money announced for a new intake; no construction schedule found | status-word | USDA Oct 29, 2026; searches Dec 10, 2026 | 2026-12-14 |
+| n15 | 'yet' | time-word | searches Dec 10, 2026 | 2026-12-14 |
 | n16 | Watch list | opinion | as above | 2026-12-10 |
 | h01 | as n00 (phase 1 $62M under construction) | status-word | KRGV, Jul 1, 2026; TBB, Dec 2, 2025 | 2026-12-10 |
 | h01 | as n00 | fact | as n00 | 2026-12-10 |
@@ -51,8 +51,8 @@ Not used: RGG "50% complete" and "2030 completion" (date uncertain), TDLR Phase 
 | h03 | 'late 2026' | time-word | as n06 | 2026-12-10 |
 | h03 | 'was supposed to' (= TxDOT's expected schedule) | forecast | as n06 | 2026-12-10 |
 | h04 | as n08 (study, not funded) | status-word | as n08 | 2026-12-13 |
-| h05 | as n10 (USDA grant for new river intake; river levels change) | fact | as n10 | 2026-12-10 |
-| h05 | 'is getting' (money announced) | status-word | as n10 | 2026-12-10 |
+| h05 | as n10 (USDA grant for new river intake; river levels change) | fact | as n10 | 2026-12-14 |
+| h05 | 'is getting' (money announced) | status-word | as n10 | 2026-12-14 |
 | h06 | (advice framing; never TikTok) | opinion | - | - |
 | t01 | ~20 years of talks (TxDOT engineer); phase 1 of 3 under construction | status-word | TBB, Dec 2, 2025; KRGV, Jul 1, 2026 | 2026-12-10 |
 | t01 | 'finally' (talks began ~20 years ago) | time-word | TBB, Dec 2, 2025 | 2026-12-10 |
@@ -71,3 +71,5 @@ FLAG Dec 13: PHASE 2 MAY HAVE BEEN AWARDED. Search quotes show a TxDOT Transport
 | t05 | 'in July' / 'are planned' | time-word | as above | 2026-12-13 |
 | hook:tt6_loop195_20yrs | Texas Border Business (Dec 2, 2025): "$62M construction kickoff for State Loop 195"; KRGV Jul 1, 2026 (38% complete) -> "being built", "Phase 1: $62M underway" say no more than the sources | headline-ok | as t04 | 2026-12-13 |
 | t05 | 'are planned' (Phases 2 and 3 planned; no claim on their contract status) | status-word | Texas Border Business (Dec 2, 2025); KRGV (Jul 1, 2026); searches Dec 13, 2026 | 2026-12-13 |
+
+Re-check Dec 14, 2026 (daily check, s177 repost): searches found only USDA's Oct 29, 2026 release ($781,000 intake grant; $8.541M loan + $20.404M grant); no construction schedule or later change found. h05/n09/n10/n15 re-dated.

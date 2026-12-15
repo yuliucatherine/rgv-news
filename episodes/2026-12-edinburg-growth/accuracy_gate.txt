@@ -1,5 +1,10 @@
-ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-13  PASS
+ACCURACY GATE episodes/2026-12-edinburg-growth  post date 2026-12-16  FAIL
 
-WARN n08 repeats much of the hook h05 (10 shared phrases, e.g. 'a biomedical research center'): cut unless it adds new facts
+FAIL h04: 'TxDOT 2023 materials showed construction starting 2026; Pharr District engineer (Nov 2025) lists 2029 anticipated start (northern section)' last checked 2026-12-10, needs re-check within 3 days of 2026-12-16
+FAIL h04: ''once showed' / 'now lists'' last checked 2026-12-10, needs re-check within 3 days of 2026-12-16
+FAIL h04: time-word wording ['now'] but no 'time-word' row in claims.md: "TxDOT once showed State Highway 68 starting construction in 2026. Its Pharr District engineer now lists 2029."
+FAIL n11: 'SH 68: planned new expressway, ~22 miles, US 281/I-69C in Edinburg to US 83/I-2 (Alamo-Donna area); TxDOT 2023 materials: Phase 1 funded for construction starting 2026 (preliminary); Nov 2025: Pharr District engineer Pete Alvarez listed SH 68 (north) anticipated start 2029' last checked 2026-12-10, needs re-check within 3 days of 2026-12-16
+FAIL n11: ''anticipated start of 2029' / 'planned' / 'In November 2025'' last checked 2026-12-10, needs re-check within 3 days of 2026-12-16
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  n11: status-word ['planned']

@@ -14,7 +14,7 @@ S = [
   "ZERLUMA, a Mexico-based aluminum recycling and manufacturing company, broke ground in July on a planned $50 million investment in Mission. In December, a $9.7 million first project was registered with the state at a nearly 98,000-square-foot industrial shell building in the Expressway Business Park; the filing schedules construction from Jan. 10 to Sept. 1, 2027.",
   "Sources: RGV Business Journal (Dec 6, 2026), state filing; KRGV (Jul 2026).", "Industrial Cinematic",
   ["Mission", "manufacturing", "aluminum", "jobs", "Hidalgo County", "Texas"], "#Mission #Manufacturing #Jobs #RioGrandeValley #Texas"),
- ("s162_pharr_106m", "A Berkshire Hathaway company plans a $106M plant near the Pharr bridge. What's confirmed",
+ ("s162_pharr_106m", "A Berkshire Hathaway company plans a $106M plant near the Pharr bridge. What we know",
   "Marmon Foodservice Technologies, a Berkshire Hathaway company that makes commercial kitchen equipment, plans a $106 million manufacturing site near the Pharr-Reynosa International Bridge, just west of U.S. 281, the RGV Business Journal reports. It already has a McAllen warehouse and 200+ employees in Reynosa. We haven't found a construction start or opening date: it's a plan.",
   "Source: RGV Business Journal (Dec 8, 2026).", "Crusade - Heavy Industry",
   ["Pharr", "manufacturing", "Marmon", "Berkshire Hathaway", "Hidalgo County", "Texas"], "#Pharr #Manufacturing #Jobs #RioGrandeValley #Texas"),

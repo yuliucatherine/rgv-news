@@ -2,4 +2,18 @@ ACCURACY GATE episodes/2026-12-utrgv-now  post date 2026-12-15  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  c00: time-word ['this fall']
+  c00: superlative ['first', 'record']
+  e1: time-word ['this fall']
+  e1: superlative ['first', 'record']
+  e2: superlative ['largest']
+  e3: superlative ['First']
+  e4: superlative ['record']
+  d2: status-word ['approved']
+  d3: forecast ['expected']
+  g1: superlative ['first']
+  g2: superlative ['first']
+  g3: status-word ['pending']
+  g3: superlative ['first']
+  v2: superlative ['first']
   m4: superlative ['first']

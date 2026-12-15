@@ -9,6 +9,7 @@ R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if
 TAIL = "Narration is AI-generated. Not financial advice."
 MUS = 'Music: "{}" by Kevin MacLeod (incompetech.com), CC BY 4.0.'
 VIS = "Photos: Wikimedia Commons (credited on screen). Close-up maps over USGS imagery with Census street names (project and hearing sites not pinned)."
+VIS_BY = {"s171_jobs_100": "Close-up maps over USGS imagery with Census street names (project and hearing sites not pinned)."}   # Dec 14: s171 shows no photos
 S = [
  ("s167_starbase_approved", "Starbase approved a tax deal for SpaceX's $24B data center project. What's in it",
   "On Dec. 9, the Starbase City Commission approved a tax abatement agreement and an economic development agreement with SpaceX for a gas-fired power plant and super-compute facility. SpaceX committed to invest at least $5 billion and create at least 100 full-time jobs by Dec. 31, 2030, with hiring preference for Cameron County residents, KRGV reports. City officials estimate a $24 billion investment.",
@@ -48,7 +49,7 @@ for n, title, body, src, track, tags, hashtags in S:
     if n not in SLOTS: continue
     when = SLOTS[n]
     assert len(title) <= 100, title
-    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS} {MUS.format(track)} {TAIL}\n\n{hashtags}"
+    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {VIS_BY.get(n, VIS)} {MUS.format(track)} {TAIL}\n\n{hashtags}"
     base = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
             "media": [f"{R2}/shorts/{DAY}/{n}.mp4"], "mediaAltText": [],
             "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,
