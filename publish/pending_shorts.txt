@@ -120,4 +120,4 @@ Ep20 (Dec 14 Shorts task): Ep20 live https://www.youtube.com/watch?v=XQFlQ_iV_Kc
 - s163_weslaco_33m (Ep18): still queued (water topic; Dec 15-17 already have water Shorts). Re-check TWDB $33M first.
 - Ep21 s187 VA: Dec 17+ (TikTok tt10 on Dec 15 tells the same story over a Harlingen VA close-up variant).
 ## Ep23 (Valley doctors) Shorts, rendered Dec 14 (R2 shorts/2026-12-14 + covers; builder publish/make_ep23_shorts.py <url> <slots> 2026-12-14)
-The Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30) schedules 3-4 of s195-s200 and queues the rest here. Claims valid through Dec 17.
+The Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30) schedules 3-4 of s195-s200 and queues the rest here. Claims valid through Dec 17. All 6 + covers on R2 (12 R2_OK in ep23_shorts_r2.log, Dec 14).
