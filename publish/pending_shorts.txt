@@ -121,3 +121,8 @@ Ep20 (Dec 14 Shorts task): Ep20 live https://www.youtube.com/watch?v=XQFlQ_iV_Kc
 - Ep21 s187 VA: Dec 17+ (TikTok tt10 on Dec 15 tells the same story over a Harlingen VA close-up variant).
 ## Ep23 (Valley doctors) Shorts, rendered Dec 14 (R2 shorts/2026-12-14 + covers; builder publish/make_ep23_shorts.py <url> <slots> 2026-12-14)
 The Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30) schedules 3-4 of s195-s200 and queues the rest here. Claims valid through Dec 17. All 6 + covers on R2 (12 R2_OK in ep23_shorts_r2.log, Dec 14).
+
+## Ep21 Shorts task (Dec 15): Ep21 live https://www.youtube.com/watch?v=NoI8PaPEBLg
+- Scheduled: s184 record 36k Dec 15 18:20 (FB/IG/YT), s188 screwworm Dec 15 22:20 (FB/IG/YT), s186 health schools Dec 16 10:20 (FB/YT), s185 dorm 550 Dec 17 10:20 (FB/YT). Ids in ep21_shorts_scheduled.txt.
+- Queued: s187_va_specialists (Dec 17+; Harlingen close-up, TikTok tt10 Dec 15 tells the same story), s189_what_it_means (never TikTok; Science Building photo + Hidalgo locator). Claims re-checked Dec 15 (d/g/e rows; v/x/m rows still Dec 12/14): re-check VA start date and screwworm news before posting after Dec 17.
+- make_ep21_shorts.py now drops the "close-up maps" credit on photo-only Shorts (NO_MAPS: s184, s188).

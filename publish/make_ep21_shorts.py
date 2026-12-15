@@ -9,6 +9,7 @@ R2 = "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev"; DAY = sys.argv[3] if
 TAIL = "Narration is AI-generated. Not financial advice."
 MUS = 'Music: "{}" by Kevin MacLeod (incompetech.com), CC BY 4.0.'
 VIS = "Close-up maps over USGS imagery with Census street names (pins mark intersections, not buildings)."
+NO_MAPS = {"s184_record_36k", "s188_screwworm"}   # Dec 15: photo-only Shorts
 PHOTO = {"s184_record_36k": "Photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons.",
          "s186_health_schools": "Photo: De88, CC BY-SA 4.0, via Wikimedia Commons.",
          "s188_screwworm": "Photos: USDA (public domain); Judy Gallagher, CC BY 2.0, via Wikimedia Commons (not from UTRGV's project).",
@@ -53,7 +54,7 @@ for n, title, body, src, track, tags, hashtags in S:
     when = SLOTS[n]
     assert len(title) <= 100, title
     PH = PHOTO[n] + " " if n in PHOTO else ""
-    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {PH}{VIS} {MUS.format(track)} {TAIL}\n\n{hashtags}"
+    text = f"{trust_line.TRUST_SHORT}\n\n{body}\n\nWatch the full breakdown on YouTube: {LINK}\n\n{src} {PH}{"" if n in NO_MAPS else VIS + " "}{MUS.format(track)} {TAIL}\n\n{hashtags}"
     base = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
             "media": [f"{R2}/shorts/{DAY}/{n}.mp4"], "mediaAltText": [],
             "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,
