@@ -1,139 +1,134 @@
-{
- "episode": "2026-12-valley-doctors",
- "voice": "QhpsGjDKZmM9qRYdMhBD",
- "model": "eleven_v4",
- "lines": [
-  {
-   "id": "c00",
-   "script_id": "C00",
-   "chunk": "cold",
-   "text": "UTRGV's medical school matched fifty-three graduates to residencies this spring. Only twelve are staying in the Valley to train."
-  },
-  {
-   "id": "c01",
-   "script_id": "C01",
-   "chunk": "cold",
-   "text": "Here's who is training the Valley's next doctors and nurses, what's going up in McAllen, and what it means for patients, students and investors."
-  },
-  {
-   "id": "a1",
-   "script_id": "A1",
-   "chunk": "s195_twelve_stay",
-   "text": "Of fifty-three UTRGV medical students who matched to residencies in March, twelve will keep training in the Rio Grande Valley, KRGV reported."
-  },
-  {
-   "id": "a2",
-   "script_id": "A2",
-   "chunk": "s195_twelve_stay",
-   "text": "Thirty-one of the fifty-three are staying in Texas. The rest are headed to programs from California and Arizona to New York and Massachusetts."
-  },
-  {
-   "id": "a3",
-   "script_id": "A3",
-   "chunk": "s195_twelve_stay",
-   "text": "Residency is the last step before practice, and the Valley needs the doctors. State health data show Texas border counties have fewer health providers per person than the rest of the state."
-  },
-  {
-   "id": "b1",
-   "script_id": "B1",
-   "chunk": "s196_class_of_56",
-   "text": "UTRGV's medical school welcomed fifty-six new students in July. Thirty-five of them grew up in the Valley, KRGV reported."
-  },
-  {
-   "id": "b2",
-   "script_id": "B2",
-   "chunk": "s196_class_of_56",
-   "text": "Its earlier classes were about fifty-five students each. After full accreditation, school leaders had said they hoped to grow toward eighty to one hundred students a year."
-  },
-  {
-   "id": "b3",
-   "script_id": "B3",
-   "chunk": "s196_class_of_56",
-   "text": "Medical school takes four years, and residency at least three more. A student who started in July finishes training around 2033 at the earliest."
-  },
-  {
-   "id": "k1",
-   "script_id": "K1",
-   "chunk": "s197_mcallen_center",
-   "text": "In McAllen, the University of Houston and DHR Health broke ground in April on a medical research and education center on East Dove Avenue."
-  },
-  {
-   "id": "k2",
-   "script_id": "K2",
-   "chunk": "s197_mcallen_center",
-   "text": "Plans describe a four-story building with classrooms, simulation space and research labs, backed by a fifteen-million-dollar state appropriation."
-  },
-  {
-   "id": "k3",
-   "script_id": "K3",
-   "chunk": "s197_mcallen_center",
-   "text": "The partners say it will train doctors locally and support community research. We haven't found an opening date yet."
-  },
-  {
-   "id": "d1",
-   "script_id": "D1",
-   "chunk": "s198_nurses_mcallen",
-   "text": "Texas A&M opened a new nursing building in McAllen in January, starting with a first group of twenty-four bachelor's nursing students."
-  },
-  {
-   "id": "d2",
-   "script_id": "D2",
-   "chunk": "s198_nurses_mcallen",
-   "text": "The building cost about fifty million dollars and sits at A&M's Higher Education Center at McAllen. It also houses a veterinary medicine hub."
-  },
-  {
-   "id": "d3",
-   "script_id": "D3",
-   "chunk": "s198_nurses_mcallen",
-   "text": "A third building there, for health education and research, has a fifty-million-dollar budget in A&M's capital plan. It's still in design, with no construction date released."
-  },
-  {
-   "id": "e1",
-   "script_id": "E1",
-   "chunk": "s199_dhr_residents",
-   "text": "In Edinburg, DHR Health graduated a new class of residents in June, in emergency medicine, family medicine, internal medicine, general surgery and urology."
-  },
-  {
-   "id": "e2",
-   "script_id": "E2",
-   "chunk": "s199_dhr_residents",
-   "text": "UTRGV also runs residency programs in Harlingen. Residency is the hospital training new doctors finish before they practice on their own."
-  },
-  {
-   "id": "e3",
-   "script_id": "E3",
-   "chunk": "s199_dhr_residents",
-   "text": "Programs here pitch affordability: DHR's orthopedic residency listing notes Edinburg's cost of living is below the national average."
-  },
-  {
-   "id": "m1",
-   "script_id": "M1",
-   "chunk": "s200_what_it_means",
-   "text": "Twelve graduates staying, fifty-six new medical students, and new buildings in McAllen. Here's what the Valley's doctor pipeline means for you."
-  },
-  {
-   "id": "m2",
-   "script_id": "M2",
-   "chunk": "s200_what_it_means",
-   "text": "Patients and families: more training programs can mean more appointments over time, but doctors take years to train. Don't expect shorter waits this year."
-  },
-  {
-   "id": "m3",
-   "script_id": "M3",
-   "chunk": "s200_what_it_means",
-   "text": "Students and parents: these programs recruit locally. Thirty-five of fifty-six new UTRGV medical students are from the Valley."
-  },
-  {
-   "id": "m4",
-   "script_id": "M4",
-   "chunk": "s200_what_it_means",
-   "text": "Investors and landlords: students, residents and new buildings near Valley hospitals can add demand for rentals and offices. Watch the opening dates, not the groundbreakings."
-  },
-  {
-   "id": "w1",
-   "script_id": "W1",
-   "chunk": "watch",
-   "text": "We'll watch next March's Match Day, the McAllen center's opening date, and A&M's third building. Follow RGV News for the next one."
-  }
- ]
-}
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "UTRGV's medical school matched fifty-three graduates to residencies this spring. Only twelve are staying in the Valley to train."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's who is training the Valley's next doctors and nurses, what's going up in McAllen, and what it means for patients, students and investors."
+ },
+ {
+  "id": "a1",
+  "script_id": "A1",
+  "chunk": "s195_twelve_stay",
+  "text": "Of fifty-three UTRGV medical students who matched to residencies in March, twelve will keep training in the Rio Grande Valley, KRGV reported."
+ },
+ {
+  "id": "a2",
+  "script_id": "A2",
+  "chunk": "s195_twelve_stay",
+  "text": "Thirty-one of the fifty-three are staying in Texas. The rest are headed to programs from California and Arizona to New York and Massachusetts."
+ },
+ {
+  "id": "a3",
+  "script_id": "A3",
+  "chunk": "s195_twelve_stay",
+  "text": "Residency is the last step before practice, and the Valley needs the doctors. State health data show Texas border counties have fewer health providers per person than the rest of the state."
+ },
+ {
+  "id": "b1",
+  "script_id": "B1",
+  "chunk": "s196_class_of_56",
+  "text": "UTRGV's medical school welcomed fifty-six new students in July. Thirty-five of them grew up in the Valley, KRGV reported."
+ },
+ {
+  "id": "b2",
+  "script_id": "B2",
+  "chunk": "s196_class_of_56",
+  "text": "Its earlier classes were about fifty-five students each. After full accreditation, school leaders had said they hoped to grow toward eighty to one hundred students a year."
+ },
+ {
+  "id": "b3",
+  "script_id": "B3",
+  "chunk": "s196_class_of_56",
+  "text": "Medical school takes four years, and residency at least three more. A student who started in July finishes training around 2033 at the earliest."
+ },
+ {
+  "id": "k1",
+  "script_id": "K1",
+  "chunk": "s197_mcallen_center",
+  "text": "In McAllen, the University of Houston and DHR Health broke ground in April on a medical research and education center on East Dove Avenue."
+ },
+ {
+  "id": "k2",
+  "script_id": "K2",
+  "chunk": "s197_mcallen_center",
+  "text": "Plans describe a four-story building with classrooms, simulation space and research labs, backed by a fifteen-million-dollar state appropriation."
+ },
+ {
+  "id": "k3",
+  "script_id": "K3",
+  "chunk": "s197_mcallen_center",
+  "text": "The partners say it will train doctors locally and support community research. We haven't found an opening date yet."
+ },
+ {
+  "id": "d1",
+  "script_id": "D1",
+  "chunk": "s198_nurses_mcallen",
+  "text": "Texas A&M opened a new nursing building in McAllen in January, starting with a first group of twenty-four bachelor's nursing students."
+ },
+ {
+  "id": "d2",
+  "script_id": "D2",
+  "chunk": "s198_nurses_mcallen",
+  "text": "The building cost about fifty million dollars and sits at A&M's Higher Education Center at McAllen. It also houses a veterinary medicine hub."
+ },
+ {
+  "id": "d3",
+  "script_id": "D3",
+  "chunk": "s198_nurses_mcallen",
+  "text": "A third building there, for health education and research, has a fifty-million-dollar budget in A&M's capital plan. It's still in design, with no construction date released."
+ },
+ {
+  "id": "e1",
+  "script_id": "E1",
+  "chunk": "s199_dhr_residents",
+  "text": "In Edinburg, DHR Health graduated a new class of residents in June, in emergency medicine, family medicine, internal medicine, general surgery and urology."
+ },
+ {
+  "id": "e2",
+  "script_id": "E2",
+  "chunk": "s199_dhr_residents",
+  "text": "UTRGV also runs residency programs in Harlingen. Residency is the hospital training new doctors finish before they practice on their own."
+ },
+ {
+  "id": "e3",
+  "script_id": "E3",
+  "chunk": "s199_dhr_residents",
+  "text": "Programs here pitch affordability: DHR's orthopedic residency listing notes Edinburg's cost of living is below the national average."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s200_what_it_means",
+  "text": "Twelve graduates staying, fifty-six new medical students, and new buildings in McAllen. Here's what the Valley's doctor pipeline means for you."
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s200_what_it_means",
+  "text": "Patients and families: more training programs can mean more appointments over time, but doctors take years to train. Don't expect shorter waits this year."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s200_what_it_means",
+  "text": "Students and parents: these programs recruit locally. Thirty-five of fifty-six new UTRGV medical students are from the Valley."
+ },
+ {
+  "id": "m4",
+  "script_id": "M4",
+  "chunk": "s200_what_it_means",
+  "text": "Investors and landlords: students, residents and new buildings near Valley hospitals can add demand for rentals and offices. Watch the opening dates, not the groundbreakings."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "watch",
+  "text": "We'll watch next March's Match Day, the McAllen center's opening date, and A&M's third building. Follow RGV News for the next one."
+ }
+]

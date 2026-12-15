@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -98.20177,
+  26.26598
+ ],
+ "out": "demo/ep23/v_closeup_mccoll_trenton.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "pin": "McColl Rd at W Trenton Rd",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "drift_deg": -5,
+ "grade": "mono"
+}

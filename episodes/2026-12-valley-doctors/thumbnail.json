@@ -1,0 +1,22 @@
+{
+ "photo": "assets/photos/ep23/ground/g_utrgv_med.jpg",
+ "crop": [
+  0,
+  0,
+  1920,
+  1031
+ ],
+ "chip": "VALLEY BRIEF",
+ "kicker": "VALLEY DOCTORS",
+ "number": "12 of 53",
+ "headline": [
+  "NEW DOCTORS",
+  "STAYING HERE"
+ ],
+ "sub": "Who's training the Valley's doctors and nurses, and what's being built.",
+ "pad_color": [
+  25,
+  36,
+  56
+ ]
+}

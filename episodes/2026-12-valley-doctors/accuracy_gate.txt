@@ -1,0 +1,11 @@
+ACCURACY GATE episodes/2026-12-valley-doctors  post date 2026-12-17  PASS
+
+WARN visual: style 'locator_pins (sand)' also used in 2026-12-utrgv-now; pick another for variety
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  c00: time-word ['this spring']
+  c00: superlative ['Only']
+  k1: status-word ['broke ground']
+  d1: superlative ['first']
+  m2: forecast ['expect']
+  m2: time-word ['this year']

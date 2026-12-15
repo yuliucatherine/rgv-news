@@ -355,5 +355,51 @@
   "style": "photo",
   "episode": "2026-12-rgv-schools",
   "note": "TikTok tt11 only; Dec 16 18:20; not a Valley school"
+ },
+ "demo/ep23/v_closeup_dove_mccoll.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-doctors",
+  "config": "shots/ep23/closeup_dove_mccoll.json"
+ },
+ "demo/ep23/v_closeup_mccoll_trenton.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-valley-doctors",
+  "config": "shots/ep23/closeup_mccoll_trenton.json"
+ },
+ "demo/ep23/v_closeup_treasure_haine.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-valley-doctors",
+  "config": "shots/ep23/closeup_treasure_haine.json"
+ },
+ "demo/ep23/v_closeup_dove_mccoll_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-valley-doctors",
+  "config": "shots/ep23/closeup_dove_mccoll_tt.json",
+  "note": "TikTok cut only (short pin label for 9:16)"
+ },
+ "demo/ep23/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "sand",
+  "episode": "2026-12-valley-doctors",
+  "config": "shots/ep23/locator.json"
+ },
+ "assets/photos/ep23/ground/g_utrgv_med.jpg": {
+  "framing": "ground",
+  "style": "photo",
+  "episode": "2026-12-valley-doctors"
+ },
+ "assets/photos/ep23/ground/g_mcallen_ridge.jpg": {
+  "framing": "ground",
+  "style": "photo",
+  "episode": "2026-12-valley-doctors"
  }
 }

@@ -1,0 +1,680 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep23/episode23.mp4",
+ "audio_dir": "episodes/2026-12-valley-doctors/audio",
+ "narration_json": "episodes/2026-12-valley-doctors/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 0,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 1,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 2,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 3,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 4,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Industrial_Cinematic.mp3",
+    "chapter": 5,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 6,
+    "offset": 120
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "image": "assets/photos/ep23/ground/g_utrgv_med.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.55,
+      0.5,
+      0.5
+     ],
+     "credit": "UTRGV School of Medicine building (2010 photo) · Photo: Elmopancakes, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: 53 matched, 12 staying",
+   "credit": "Source: KRGV (Match Day, Mar 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "THE VALLEY'S DOCTOR PIPELINE",
+      "items": [
+       "Match Day: who stays",
+       "A new medical school class",
+       "New buildings in McAllen",
+       "Residencies in Edinburg and Harlingen"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; University of Houston; DHR Health; Texas A&M",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "WHO STAYS",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Match Day: who stays in the Valley",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "a1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep23/ground/g_utrgv_med.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.55,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "UTRGV School of Medicine building (2010 photo) · Photo: Elmopancakes, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Match Day, Mar 2026)",
+   "credit_y": 1052
+  },
+  {
+   "narr": "a2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "UTRGV MATCH DAY 2026",
+      "rows": [
+       [
+        "Matched",
+        53,
+        "53"
+       ],
+       [
+        "Staying in Texas",
+        31,
+        "31"
+       ],
+       [
+        "Training in the Valley",
+        12,
+        "12"
+       ]
+      ],
+      "accent": "blue",
+      "note": "KRGV, March 2026. Valley count is part of the Texas count"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Match Day, Mar 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHY IT MATTERS",
+      "items": [
+       "Residency: the last step before practice",
+       "Border counties: fewer providers per person (Texas DSHS)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Mar 2026); Texas DSHS border health workforce (Jun 2025)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "THE NEW CLASS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: UTRGV's new medical school class",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "b1",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_treasure_haine.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UTRGV School of Medicine, entering class (Jul 2026)",
+      "big": "56",
+      "lines": [
+       "35 grew up in the Valley (KRGV)",
+       "leaders' stated goal: 80-100 a year"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV (Jul 2026); The Rider",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b3",
+   "visuals": [
+    {
+     "card": {
+      "type": "timeline",
+      "title": "FROM FIRST DAY TO DOCTOR",
+      "points": [
+       [
+        "Jul 2026",
+        "medical school starts"
+       ],
+       [
+        "2030",
+        "M.D. (4 years)"
+       ],
+       [
+        "~2033",
+        "residency done (3+ years)"
+       ]
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Standard U.S. training length",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "THE McALLEN CENTER",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: The UH and DHR center in McAllen",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "k1",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_dove_mccoll.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UH + DHR Health center, McAllen",
+      "big": "$15M",
+      "lines": [
+       "state appropriation",
+       "4 stories: classrooms, simulation, research"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: University of Houston (Apr 23, 2026); DHR Health; KRGV",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k3",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_dove_mccoll.mp4",
+     "ss": 9.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "NURSES",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Texas A&M's nursing building",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "d1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep23/ground/g_mcallen_ridge.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.45,
+      0.55,
+      0.55,
+      0.5
+     ],
+     "credit": "N 2nd St at Ridge Rd, McAllen (2016) · Photo: Anthony Acosta, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas A&M (2024-2026); Texas A&M System capital plan",
+   "credit_y": 1052
+  },
+  {
+   "narr": "d2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas A&M nursing building, McAllen",
+      "big": "~$50M",
+      "lines": [
+       "opened January 2026",
+       "first cohort: 24 bachelor's nursing students"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas A&M (2024-2026); Texas A&M System capital plan",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Planned third building, A&M McAllen",
+      "big": "$50M",
+      "lines": [
+       "budget in A&M's capital plan",
+       "still in design: no construction date"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas A&M (2024-2026); Texas A&M System capital plan",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "RESIDENCIES",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: Residencies in Edinburg and Harlingen",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "e1",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_mccoll_trenton.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e2",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_treasure_haine.mp4",
+     "ss": 8.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "DHR HEALTH RESIDENTS (JUNE 2026 GRADS)",
+      "items": [
+       "Emergency, family, internal medicine",
+       "General surgery, urology",
+       "Pitch: cost of living below U.S. average"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: DHR Health (Jun 19, 2026); AMA FREIDA program listings",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 6",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 6",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 6: What it means for patients, students and investors",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep23/ground/g_mcallen_ridge.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "pan": [
+      0.55,
+      0.5,
+      0.45,
+      0.5
+     ],
+     "credit": "N 2nd St at Ridge Rd, McAllen (2016) · Photo: Anthony Acosta, CC BY-SA 4.0"
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; University of Houston; DHR Health; Texas A&M",
+   "credit_y": 1052
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "PATIENTS & FAMILIES",
+      "items": [
+       "More programs: more appointments over time",
+       "Training takes years"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; University of Houston; DHR Health; Texas A&M",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m4",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "INVESTORS & LANDLORDS",
+      "items": [
+       "Students and residents need housing",
+       "Watch opening dates, not groundbreakings"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: KRGV; University of Houston; DHR Health; Texas A&M",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Match Day, March 2027",
+       "UH + DHR center opening date",
+       "A&M's third McAllen building"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: KRGV; University of Houston; DHR Health; Texas A&M",
+   "credit_y": 1000
+  }
+ ]
+}

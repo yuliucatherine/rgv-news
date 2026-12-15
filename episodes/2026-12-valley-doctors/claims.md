@@ -45,3 +45,7 @@ Several pages unreachable here (utrgv.edu, myrgv.com): figures via KRGV and sear
 | m4 | (advice) students/residents/buildings can add rental and office demand; opening dates not set | opinion | as k3, d3 | 2026-12-14 |
 | w1 | Watch list (Match Day Mar 2027; center opening; A&M third building) | opinion | n/a | 2026-12-14 |
 | w1 | 'next March' | time-word | NRMP Match Day is in March each year | 2026-12-14 |
+| k1 | 'broke ground' (groundbreaking ceremony held Apr 23, 2026) | status-word | UH News (Apr 23, 2026); DHR (Apr 27, 2026) | 2026-12-14 |
+| m2 | 'Don't expect shorter waits this year' (advice: training pipeline takes years; no wait-time data claimed) | forecast | as b3 | 2026-12-14 |
+| c00 | 'Only twelve' (12 of 53 = 23%; framing of KRGV figure) | opinion | KRGV (Mar 2026) | 2026-12-14 |
+| d1 | 'first group' (inaugural cohort of 24 BSN students in the new building) | fact | Texas A&M McAllen (2026), via search | 2026-12-14 |
