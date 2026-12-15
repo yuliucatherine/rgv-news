@@ -83,7 +83,7 @@ B = [
     section("PART 5", "RESIDENCIES", "Part 5: Residencies in Edinburg and Harlingen", accent="orange"),
     N("e1", [V(CMT, 0.0, None)], credit=ZC),
     N("e2", [V(CTH, 8.0, None)], credit=ZC),
-    N("e3", [lst("DHR HEALTH RESIDENTS (JUNE 2026 GRADS)", ["Emergency, family, internal medicine",
+    N("e3", [lst("DHR HEALTH RESIDENCIES", ["June 2026 grads: emergency, family, internal",
                                                            "General surgery, urology",
                                                            "Pitch: cost of living below U.S. average"], accent="teal")], credit=S_DHR),
     # 22-26 chunk s200_what_it_means
