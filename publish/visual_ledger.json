@@ -341,5 +341,19 @@
   "episode": "2026-12-rgv-schools",
   "config": "shots/ep22/closeup_lajoya_tt.json",
   "note": "TikTok cut only (short pin label for 9:16)"
+ },
+ "demo/ep21/v_closeup_harlingen_veterans_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-utrgv-now",
+  "config": "shots/ep21/closeup_harlingen_veterans_tt.json",
+  "note": "TikTok tt10 only (short pin label); Dec 15 22:20"
+ },
+ "assets/photos/ep22/ground/g_classroom_desks.jpg": {
+  "framing": "ground",
+  "style": "photo",
+  "episode": "2026-12-rgv-schools",
+  "note": "TikTok tt11 only; Dec 16 18:20; not a Valley school"
  }
 }

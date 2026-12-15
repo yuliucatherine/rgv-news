@@ -55,12 +55,23 @@ CUTS = [
   "Did your kid's school close or change? Parents and teachers, tell us below.",
   "Sources: Texas 2036 (May 2026); KRGV (Jan and Apr 2026). Bus photo: Chicken4War, CC BY-SA 4.0 (not a Valley bus).", "Deliberate Thought",
   "#Schools #LaJoya #Harlingen #RioGrandeValley #Texas"),
+ ("tt10_va_specialists", "2026-12-15T22:20:00", "UTRGV doctors are coming to the Harlingen VA. No start date yet",
+  "Under an agreement reported Nov. 21, UT Health RGV gastroenterologists and orthopedists will begin seeing patients in VA facilities, including the surgery center in Harlingen. The VA's Valley system serves about 52,000 veterans. No start date was given.",
+  "Veterans: how long do you wait for a specialist now? Tell us below.",
+  "Source: KRGV (Nov 21, 2026).", "Dreamer",
+  "#Veterans #Harlingen #UTRGV #RioGrandeValley #Texas"),
+ ("tt11_private_school_pay", "2026-12-16T18:20:00", "Texas now pays about $10,400 per student toward private school. Dozens of Valley schools signed up",
+  "Texas' new education savings accounts pay about $10,474 per accepted private-school student this school year, the program's first; dozens of Valley private schools were approved to take them. Valley public schools lost about 11,400 students in 2025-26, Texas 2036 reports.",
+  "Parents: would you use it? Tell us below.",
+  "Sources: Texas Comptroller; Community Impact (Jan and Mar 2026); Texas 2036 (May 2026). Classroom photo: Mercedes Steph, CC BY-SA 4.0 (not a Valley school).", "Unanswered Questions",
+  "#Schools #SchoolChoice #RioGrandeValley #Texas"),
 ]
 out = []
+NO_MAPS = {"tt11_private_school_pay"}   # Dec 14: photo + cards only
 for n, when, title, body, q, src, track, tags in CUTS:
     assert len(title) <= 100, title
     text = (f"{title}\n\n{trust_line.TRUST_SHORT}\n\n{body}\n\n{q}\n\n{YT}\n\n"
-            f"{src} Close-up maps over USGS imagery with Census street names. {MUS.format(track)} {TAIL}\n\n{tags}")
+            f"{src}{'' if n in NO_MAPS else ' Close-up maps over USGS imagery with Census street names.'} {MUS.format(track)} {TAIL}\n\n{tags}")
     p = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
          "media": [f"{R2}/tiktok/{DAY}/{n}.mp4"], "mediaAltText": [],
          "publicationDate": {"dateTime": when, "timezone": "America/Chicago"}, "shortener": False,

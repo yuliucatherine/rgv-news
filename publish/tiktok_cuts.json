@@ -305,6 +305,74 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt10_va_specialists",
+   "date": "2026-12-15T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt10_va_specialists.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-15T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "UTRGV doctors are coming to the Harlingen VA. No start date yet\n\nAI narrator voice. Every number is sourced below.\n\nUnder an agreement reported Nov. 21, UT Health RGV gastroenterologists and orthopedists will begin seeing patients in VA facilities, including the surgery center in Harlingen. The VA's Valley system serves about 52,000 veterans. No start date was given.\n\nVeterans: how long do you wait for a specialist now? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: KRGV (Nov 21, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Dreamer\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Veterans #Harlingen #UTRGV #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "UTRGV doctors are coming to the Harlingen VA. No start date yet",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt11_private_school_pay",
+   "date": "2026-12-16T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt11_private_school_pay.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-16T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Texas now pays about $10,400 per student toward private school. Dozens of Valley schools signed up\n\nAI narrator voice. Every number is sourced below.\n\nTexas' new education savings accounts pay about $10,474 per accepted private-school student this school year, the program's first; dozens of Valley private schools were approved to take them. Valley public schools lost about 11,400 students in 2025-26, Texas 2036 reports.\n\nParents: would you use it? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: Texas Comptroller; Community Impact (Jan and Mar 2026); Texas 2036 (May 2026). Classroom photo: Mercedes Steph, CC BY-SA 4.0 (not a Valley school). Music: \"Unanswered Questions\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Schools #SchoolChoice #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Texas now pays about $10,400 per student toward private school. Dozens of Valley schools signed up",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

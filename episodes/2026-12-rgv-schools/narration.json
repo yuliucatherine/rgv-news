@@ -39,7 +39,7 @@
   "id": "b2",
   "script_id": "B2",
   "chunk": "s191_campuses_closing",
-  "text": "Trustees approved it unanimously in January: Benavides, Leo and Pe\u00f1a elementary schools, and Ann Richards Middle School. The district has lost at least eight thousand students over a decade."
+  "text": "Trustees approved it unanimously in January: Benavides, Leo and Peña elementary schools, and Ann Richards Middle School. The district has lost at least eight thousand students over a decade."
  },
  {
   "id": "b3",
@@ -130,5 +130,23 @@
   "script_id": "T03",
   "chunk": "tt9_schools_closing",
   "text": "Did your kid's school close or change? Parents and teachers, tell us below, and follow for what happens next."
+ },
+ {
+  "id": "t04",
+  "script_id": "T04",
+  "chunk": "tt11_private_school_pay",
+  "text": "Texas now pays about ten thousand four hundred dollars per accepted student toward private school tuition. Dozens of Valley private schools signed up."
+ },
+ {
+  "id": "t05",
+  "script_id": "T05",
+  "chunk": "tt11_private_school_pay",
+  "text": "It's the state's new education savings account program, in its first year. At the same time, Valley public schools lost about eleven thousand four hundred students last school year, Texas 2036 reports."
+ },
+ {
+  "id": "t06",
+  "script_id": "T06",
+  "chunk": "tt11_private_school_pay",
+  "text": "Parents: would you use it? Tell us below, and follow for what happens next."
  }
 ]

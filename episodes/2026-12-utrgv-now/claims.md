@@ -63,3 +63,13 @@ Neutral: university figures attributed to UTRGV; plans called plans; dates "expe
 | t03 | question to viewers (no claim) | opinion | n/a | 2026-12-12 |
 | hook:tt8_dorm_beds | UTRGV Newsroom (Aug 26, 2026): 36,466 first-day students, "seventh consecutive first-day enrollment record"; MyRGV/Rider: 550-bed residence hall -> "record" and "550 new dorm beds" say no more than the sources | headline-ok | as e1, d1 | 2026-12-12 |
 | hook:s184_record_36k | UTRGV Newsroom (Aug 26, 2026) headline: "UTRGV sets seventh consecutive first-day enrollment record" (36,466 students) -> "its 7th record in a row" says no more than the source | headline-ok | UTRGV Newsroom, Aug 26, 2026 (via search quotes); The Monitor, Aug 28, 2026 | 2026-12-12 |
+
+| t04 | as v1, v2 (stomach = gastroenterology; no start date given) | fact | KRGV, Nov 21, 2026 | 2026-12-14 |
+| t04 | 'could soon see' / 'There's no start date yet' | status-word | KRGV, Nov 21, 2026; no start date found in searches Dec 12-14 | 2026-12-14 |
+| t04 | 'soon' / 'yet' | time-word | as above | 2026-12-14 |
+| t05 | as v2, v3 (agreement reported Nov 21; ~52,000 veterans served by VA Texas Valley Coastal Bend) | fact | KRGV, Nov 21, 2026 | 2026-12-14 |
+| t05 | 'will begin seeing patients' | forecast | KRGV, Nov 21, 2026 | 2026-12-14 |
+| t05 | 'November twenty-first' | time-word | KRGV, Nov 21, 2026 | 2026-12-14 |
+| t06 | question to viewers (no claim) | opinion | n/a | 2026-12-14 |
+| hook:tt10_va_specialists | KRGV (Nov 21, 2026): UT Health RGV gastroenterologists and orthopedists will begin seeing patients in VA facilities incl. Harlingen; no start date -> 'UTRGV doctors are coming to the Harlingen VA. No start date yet' says no more than the source | headline-ok | KRGV, Nov 21, 2026 | 2026-12-14 |
+| t06 | 'now' (question to viewers about their current wait; no claim) | time-word | n/a | 2026-12-14 |

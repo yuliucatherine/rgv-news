@@ -154,5 +154,23 @@
   "script_id": "T03",
   "chunk": "tt8_dorm_beds",
   "text": "So where does everyone else live? Students, parents, landlords: tell us below, and follow for what happens next."
+ },
+ {
+  "id": "t04",
+  "script_id": "T04",
+  "chunk": "tt10_va_specialists",
+  "text": "Valley veterans who need a stomach or orthopedic specialist could soon see UTRGV doctors inside the Harlingen VA. There's no start date yet."
+ },
+ {
+  "id": "t05",
+  "script_id": "T05",
+  "chunk": "tt10_va_specialists",
+  "text": "Under an agreement reported November twenty-first, UT Health RGV gastroenterologists and orthopedists will begin seeing patients in VA facilities. The VA's Valley system serves about fifty-two thousand veterans."
+ },
+ {
+  "id": "t06",
+  "script_id": "T06",
+  "chunk": "tt10_va_specialists",
+  "text": "Veterans: how long do you wait for a specialist now? Tell us below, and follow for what happens next."
  }
 ]

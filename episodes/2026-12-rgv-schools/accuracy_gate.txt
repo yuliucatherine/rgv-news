@@ -2,12 +2,5 @@ ACCURACY GATE episodes/2026-12-rgv-schools  post date 2026-12-16  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  c00: time-word ['Now']
-  a3: time-word ['this fall']
-  a3: superlative ['largest', 'record']
-  b1: capacity ['up to']
-  b2: status-word ['approved']
-  k3: capacity ['up to']
-  k3: time-word ['This year']
-  d1: forecast ['projected']
-  d3: time-word ['this spring']
+  t04: time-word ['now']
+  t05: superlative ['first']

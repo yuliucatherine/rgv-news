@@ -58,3 +58,11 @@ Neutral: causes attributed to officials/TEA; ESA program described without judgm
 | hook:s190_valley_drop | Texas 2036 (May 2026), via search quotes: "Region 1 (Edinburg): Lost around 11,400 students" (2025-26) -> "lost about 11,400 students in one school year" says no more than the source | headline-ok | Texas 2036 (May 2026); Community Impact / Texas Tribune (May 11-12, 2026) | 2026-12-13 |
 | hook:tt9_schools_closing | Texas 2036 (May 2026): Region 1 "lost around 11,400 students"; KRGV (Jan 2026): La Joya ISD "voted to close 4 campuses"; KRGV (Apr 17, 2026): Harlingen CISD closing two elementaries -> "11,400 fewer students", "campuses closing" | headline-ok | as above | 2026-12-13 |
 | hook:s191_campuses_closing | KRGV (Jan 2026): La Joya ISD voted to permanently close four campuses beginning 2026-27; KRGV (Apr 17, 2026) Harlingen; KRGV (2025) Donna -> "closed four campuses this school year", "closed schools too" | headline-ok | as b1-b3 | 2026-12-13 |
+
+| t04 | as k3: Texas Education Freedom Accounts pay ~$10,474 per accepted private-school student in 2026-27; 35-46 RGV private schools approved ('dozens') | fact | Texas Comptroller ESA FAQ; Community Impact (Jan 12 and Mar 13, 2026); Texas Tribune (Feb 4, 2026) | 2026-12-14 |
+| t04 | 'now pays' / 'signed up' | status-word | as k3 | 2026-12-14 |
+| t04 | 'now' | time-word | as k3 (2026-27 school year, first year) | 2026-12-14 |
+| t05 | ESA program in its first year (2026-27); Region One lost ~11,400 students in 2025-26 (Texas 2036); no causal link claimed | fact | Texas Comptroller; Texas 2036 (May 2026) | 2026-12-14 |
+| t05 | 'in its first year' / 'At the same time' / 'last school year' | time-word | as above | 2026-12-14 |
+| t06 | question to viewers (no claim) | opinion | n/a | 2026-12-14 |
+| hook:tt11_private_school_pay | Texas Comptroller ESA FAQ: about $10,474 per participating private-school student (2026-27); Community Impact/Texas Tribune: dozens of RGV private schools approved -> 'Texas now pays ~$10,400 per student toward private school' says no more than the sources | headline-ok | as k3 | 2026-12-14 |

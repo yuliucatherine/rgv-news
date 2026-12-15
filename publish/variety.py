@@ -29,6 +29,7 @@ TOPICS = [
     ("trucking", r"truck|diesel|carrier|cabotage|CDL|Chapter 11"),
     ("madeira", r"Madeira|TIRZ|Estrella|arena"),
     ("health_jobs", r"health|hospital|medical|Medicaid|nurs|McAllen.*jobs"),
+    ("education", r"\bschools?\b|\bISD\b|CISD|UTRGV|students|campus|tuition|enrollment"),   # Dec 14: education beat (owner Dec 11)
     ("water", r"water|desal|treaty|Falcon|reservoir|drought"),
     ("data_center", r"data cent|Fluidstack|AI campus"),
     ("housing", r"listing|inventory|mortgage|home prices|median price|housing"),

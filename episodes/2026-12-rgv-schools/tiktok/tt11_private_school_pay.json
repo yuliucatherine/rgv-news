@@ -1,0 +1,87 @@
+{
+ "timeline": "episodes/2026-12-rgv-schools/timeline.json",
+ "blocks": [
+  {
+   "narr": "t04",
+   "visuals": [
+    {
+     "image": "assets/photos/ep22/ground/g_classroom_desks.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.55,
+      0.55
+     ]
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas education savings accounts, 2026-27",
+      "big": "~$10,474",
+      "lines": [
+       "per accepted private-school student",
+       "Valley public schools: ~11,400 fewer students (2025-26)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Valley private schools approved",
+      "big": "46",
+      "lines": [
+       "in a later state listing (35 in early January)",
+       "first year of the program"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt11_private_school_pay.mp4",
+ "hook": [
+  "TEXAS PAYS ~$10,400",
+  "TOWARD PRIVATE SCHOOL"
+ ],
+ "series": "VALLEY WATCH #10",
+ "credit": "Sources: Texas Comptroller; Community Impact (Jan, Mar 2026); Texas 2036 (May 2026) \u00b7 Classroom photo (not a Valley school): Mercedes Steph, CC BY-SA 4.0",
+ "music": {
+  "track": "assets/music/Unanswered_Questions.mp3",
+  "offset": 20
+ },
+ "question": "Would you use it?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

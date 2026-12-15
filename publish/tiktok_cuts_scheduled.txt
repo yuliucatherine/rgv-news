@@ -9,3 +9,5 @@ tt8_dorm_beds 2026-12-14 22:20 TikTok VALLEY WATCH #7 id 465832865 uuid 91215367
 tt6_loop195_20yrs Dec 13 22:20 -> DRAFT (Dec 13 17:32 CT, Ep19 Shorts task): 'only one of its three phases' may be outdated; TxDOT Commission Sept 24, 2026 item lists SL 195 CSJ 3632-1-2 ~$51.36M and a TDLR filing shows Phase 2 start Nov 2, 2026 (via search; txdot.gov blocked). New id 466858104 uuid -1041594093578795060
 tt6_loop195_20yrs 2026-12-13 22:20 RE-CUT + RELEASED (Dec 13 19:47 CT): new t04/t05 lines without the Phase 2 claim, RGC photo opener; id 466964314 uuid -1041594093578795060 (VALLEY WATCH #5)
 tt9_schools_closing 2026-12-15 18:20 TikTok VALLEY WATCH #8 id 466986566 uuid 4531409154438153773 (Dec 13 daily check)
+tt10_va_specialists 2026-12-15 22:20 TikTok VALLEY WATCH #9 id 468758123 uuid -5951763204559387174 (Dec 14 daily check)
+tt11_private_school_pay 2026-12-16 18:20 TikTok VALLEY WATCH #10 id 468758512 uuid 7521361900608047721 (Dec 14 daily check)

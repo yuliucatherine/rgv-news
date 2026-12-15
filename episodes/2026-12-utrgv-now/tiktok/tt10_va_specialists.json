@@ -1,0 +1,78 @@
+{
+ "timeline": "episodes/2026-12-utrgv-now/timeline.json",
+ "blocks": [
+  {
+   "narr": "t04",
+   "visuals": [
+    {
+     "video": "demo/ep21/v_closeup_harlingen_veterans_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "VA Texas Valley Coastal Bend",
+      "big": "~52,000",
+      "lines": [
+       "veterans served",
+       "UT Health RGV GI + orthopedic doctors to see VA patients"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UTRGV-VA agreement reported",
+      "big": "Nov 21",
+      "lines": [
+       "Harlingen surgery center included",
+       "start date: not announced"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt10_va_specialists.mp4",
+ "hook": [
+  "UTRGV DOCTORS",
+  "AT THE HARLINGEN VA"
+ ],
+ "series": "VALLEY WATCH #9",
+ "credit": "Source: KRGV (Nov 21, 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection, not a building)",
+ "music": {
+  "track": "assets/music/Dreamer.mp3",
+  "offset": 40
+ },
+ "question": "How long do you wait for a specialist?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}
