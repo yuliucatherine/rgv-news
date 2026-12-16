@@ -197,3 +197,11 @@
 - Ep23 (Valley doctors, Dec 17) researched, recorded (22 lines), 3 close-ups + 1 locator + 2 new Commons photos, built (3.6 min), QC fixes (card title overflow, overlapping pins), gate PASS, on R2, scheduled 17:00 (468789556) + story 17:10 (468789834). Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30). Ep21 Shorts task prompt updated with today's schedule.
 - Open slots left: Dec 15 16:20, Dec 16 10:20 (FB/YT); TikTok Dec 16 22:20.
 - Comments skipped: vidIQ still has no YouTube channel linked.
+
+## Dec 15 daily check (19:43 CT)
+- No failed posts since Dec 14 18:00 (all published). Gates PASS for everything in the next 48 h.
+- TikTok: VALLEY WATCH #11 tt12 SpaceX power-plant air permit challenge (Dec 16 22:20, 470469000); #12 tt13 Mission ZERLUMA plant (Dec 17 18:20, 470469214). VARIETY_OK.
+- Slot fill: s187 VA specialists Dec 17 14:20 (FB 470472341, YT 470472713). Dec 17 16:20 left open.
+- Ep24 (Dec 18, not education): Valley paychecks vs. costs (BLS Q2 2026 county wages, AAA fuel, Texas A&M home sales). 19 lines recorded, 3 close-ups (San Benito, Mercedes, McAllen) + Cameron locator, no Commons photo (searches timed out), built 3.3 min, QC'd, gate PASS, on R2, scheduled 17:00 (470481645) + story (470509911). Shorts task trig_0132bhi6qKGUfMN4QyESvNrp.
+- Fixes: make_ep23_shorts.py / make_ep24_shorts.py were writing publish/ep22_shorts.json (copied builder); fixed; stale ep22_shorts.json removed (the Ep22 task regenerates it). accuracy_gate knows Mercedes/La Joya/Palmview/Penitas (Hidalgo); audit/flyover_labels.json has the Ep24 close-ups.
+- Comments skipped: vidIQ has no YouTube channel linked.
