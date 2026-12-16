@@ -610,3 +610,15 @@ Owner: "post more about UTRGV ... medical institutions ... schools in the RGV."
 - Sources: district board agendas/budgets (BoardBook), TEA data (enrollment, ratings), Texas Tribune Schools Explorer,
   UTRGV newsroom, UT System regents agendas, KRGV/RGV Business Journal/Rio Grande Guardian. Name the agency or district
   from the primary record; schools: never name or show students.
+
+## City Hall Watch beat (owner, Dec 16, 2026)
+Owner: find what RGV city commissions and county commissioners courts are discussing and deciding (example:
+McAllen spending on a new city golf course), pick the meaningful items, and add them to RGV News one by one.
+- Register: publish/civic_watch.md (rules, bodies to sweep, items with LEAD -> VERIFIED -> USED status).
+- Sweep weekly (Mondays in the daily check) plus whenever a big vote is reported; add new items to the register.
+- Output: a "CITY HALL WATCH #n" episode about every 7 days (4-5 items as self-contained chunks: body, date,
+  dollar amount, vote and dissents, what happens next, who pays), plus single-item Shorts/TikTok cuts for
+  contested local votes (fees, rates, tax breaks, rezonings).
+- Money: say how it is paid for only as the record says. Never say taxes or fees will rise unless a source does;
+  otherwise "the city hasn't said whether ...". Give both sides of any objection. AI meeting summaries are leads,
+  never on-screen sources.
