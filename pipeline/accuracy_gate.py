@@ -34,7 +34,7 @@ PLACES = {
                 "port of harlingen", "queen isabella", "valley international airport", "fluidstack", "saronic",
                 "rio grande lng", "texas lng"],
     "Hidalgo": ["mcallen", "pharr", "donna", "edinburg", "mission", "weslaco", "alamo", "san juan",
-                "hidalgo county", "anzalduas", "sharyland"],
+                "hidalgo county", "anzalduas", "sharyland", "mercedes", "la joya", "palmview", "penitas"],
     "Starr": ["rio grande city", "starr county", "roma"],
     "Willacy": ["raymondville", "willacy"],
     "Mexico": ["reynosa", "matamoros", "tamaulipas", "nuevo leon", "monterrey", "across the river", "maquila"],

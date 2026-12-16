@@ -38,3 +38,4 @@ Researched Dec 15 (see research.md). Chunked episode. Neutral: averages called a
 | m4 | 'Watch the next wage data in March' | forecast | as above | 2026-12-15 |
 | w1 | Watch list | opinion | n/a | 2026-12-15 |
 | hook:s201_cameron_wages | BLS Q2 2026 Texas release: Cameron +10.9%, largest over-the-year increase among large Texas counties -> 'fastest-growing paychecks in Texas' says no more than the source (large counties) | headline-ok | BLS (Dec 9, 2026); RGV Business Journal (Dec 9, 2026) | 2026-12-15 |
+| hook:s202_hidalgo_wages | BLS Q2 2026 Texas release: "average weekly wages ranged from $1,958 in Travis to $873 in Hidalgo" among the large counties -> 'Hidalgo ... $873, the lowest among big Texas counties' says no more than the source | headline-ok | BLS (Dec 9, 2026), via search quotes | 2026-12-15 |

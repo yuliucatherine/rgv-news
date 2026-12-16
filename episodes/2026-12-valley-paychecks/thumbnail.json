@@ -1,0 +1,22 @@
+{
+ "photo": "demo/ep24/thumb_bg.jpg",
+ "crop": [
+  0,
+  0,
+  1920,
+  1080
+ ],
+ "chip": "VALLEY BRIEF",
+ "kicker": "VALLEY PAYCHECKS",
+ "number": "+10.9%",
+ "headline": [
+  "CAMERON WAGES",
+  "$527/WK BELOW U.S."
+ ],
+ "sub": "Cameron County led big Texas counties in wage growth. What it means for you.",
+ "pad_color": [
+  25,
+  36,
+  56
+ ]
+}

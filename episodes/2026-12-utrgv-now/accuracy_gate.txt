@@ -2,5 +2,4 @@ ACCURACY GATE episodes/2026-12-utrgv-now  post date 2026-12-17  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  d2: status-word ['approved']
-  d3: forecast ['expected']
+  v2: superlative ['first']

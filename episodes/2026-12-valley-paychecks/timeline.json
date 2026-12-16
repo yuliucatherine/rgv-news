@@ -1,0 +1,588 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep24/episode24.mp4",
+ "audio_dir": "episodes/2026-12-valley-paychecks/audio",
+ "narration_json": "episodes/2026-12-valley-paychecks/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 0,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 1,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 2,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Crusade_Heavy_Industry.mp3",
+    "chapter": 3,
+    "offset": 30
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 4,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 5,
+    "offset": 60
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_locator.mp4",
+     "ss": 2.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: fastest wage growth, still behind",
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "VALLEY PAYCHECKS VS. COSTS",
+      "items": [
+       "Cameron County wages",
+       "Hidalgo County wages",
+       "Gas and diesel now",
+       "Home sales"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: BLS; AAA; Texas A&M Real Estate Center",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "CAMERON PAYCHECKS",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Cameron County wages",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "a1",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_sanbenito.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "AVG WEEKLY WAGE, Q2 2026",
+      "rows": [
+       [
+        "U.S.",
+        1500,
+        "$1,500"
+       ],
+       [
+        "Texas",
+        1487,
+        "$1,487"
+       ],
+       [
+        "Cameron Co.",
+        973,
+        "$973"
+       ]
+      ],
+      "accent": "blue",
+      "note": "Change over the year: U.S. +4.5%, Texas +4.7%, Cameron +10.9%"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a3",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_locator.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Map: U.S. Census Bureau boundaries, TIGER/Line roads and water",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "HIDALGO PAYCHECKS",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Hidalgo County wages",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "b1",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_mercedes.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Hidalgo County avg weekly wage, Q2 2026",
+      "big": "$873",
+      "lines": [
+       "+3.7% in a year (Texas: +4.7%)",
+       "lowest among Texas's large counties"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "b3",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "JOBS, JUNE 2026",
+      "rows": [
+       [
+        "Hidalgo Co.",
+        297100,
+        "297,100"
+       ],
+       [
+        "Cameron Co.",
+        154900,
+        "154,900"
+       ]
+      ],
+      "accent": "teal",
+      "note": "Change over the year: Hidalgo +0.7%, Cameron +0.3%"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "GAS AND DIESEL",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: What fuel costs now",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "f1",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_mercedes.mp4",
+     "ss": 9.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "U.S. PRICE CHANGE IN A YEAR",
+      "rows": [
+       [
+        "Diesel",
+        48,
+        "+48%"
+       ],
+       [
+        "Gas",
+        17,
+        "+17%"
+       ]
+      ],
+      "accent": "orange",
+      "note": "LendingTree analysis of AAA data, Dec 8, 2026"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: AAA Texas (Dec 4, 2026); LendingTree analysis of AAA data (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas averages, Dec 4 (AAA)",
+      "big": "$4.99",
+      "lines": [
+       "diesel, per gallon",
+       "regular gas: about $3.04"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: AAA Texas (Dec 4, 2026); LendingTree analysis of AAA data (Dec 8, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "HOME SALES",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Valley home sales",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "h1",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_mcallen_nolana.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "h2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "OCTOBER HOME SALES, McALLEN METRO",
+      "rows": [
+       [
+        "Oct 2025",
+        370,
+        "370"
+       ],
+       [
+        "Oct 2026",
+        344,
+        "344"
+       ]
+      ],
+      "accent": "blue",
+      "note": "Brownsville-Harlingen metro: about -8%"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas A&M Real Estate Center via RGV Business Journal (Nov 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "h3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Valley home sales, Jan-Oct 2026",
+      "big": "~6,000",
+      "lines": [
+       "about 4% ahead of 2025",
+       "November data: later this month"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas A&M Real Estate Center via RGV Business Journal (Nov 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for workers, buyers and investors",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_sanbenito.mp4",
+     "ss": 9.0,
+     "weight": 0.5
+    },
+    {
+     "video": "demo/ep24/v_closeup_mcallen_nolana.mp4",
+     "ss": 9.0,
+     "weight": 0.5
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU WORK HERE",
+      "items": [
+       "Compare your pay with county averages",
+       "Averages don't mean every paycheck rose"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU'RE BUYING",
+      "items": [
+       "Fewer sales: room to negotiate",
+       "Get preapproved, compare 2+ lenders"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas A&M Real Estate Center via RGV Business Journal (Nov 23, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m4",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU INVEST OR RUN A BUSINESS",
+      "items": [
+       "Wages lift spending power",
+       "Diesel raises costs",
+       "Next county wage data: March"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: BLS; AAA; Texas A&M Real Estate Center",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "November home sales",
+       "Fuel prices into 2027",
+       "Next federal wage report"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: BLS; AAA; Texas A&M Real Estate Center",
+   "credit_y": 1000
+  }
+ ]
+}

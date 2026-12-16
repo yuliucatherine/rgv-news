@@ -34,14 +34,14 @@ Neutral: university figures attributed to UTRGV; plans called plans; dates "expe
 | g3 | Optometry: inaugural class fall 2027 pending accreditation; ~20-40 students; UTRGV: would be the second public optometry school in Texas | fact | UTRGV via El Periodico USA (Feb 2025), Rider (2025), CL Spectrum (2025), via search quotes | 2026-12-15 |
 | g3 | 'aims to seat' / 'pending accreditation' / 'would be' | status-word | as above; searches Dec 12, 2026 | 2026-12-15 |
 | g3 | 'in fall 2027' | forecast | as above | 2026-12-15 |
-| v1 | UTRGV/UT Health RGV gastroenterologists and orthopedists to see patients inside Harlingen VA facilities | fact | KRGV, Nov 21, 2026 (read directly Dec 12) | 2026-12-12 |
-| v1 | 'could soon see' (KRGV: "will soon have more access"; no start date) | status-word | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v1 | 'soon' | time-word | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v2 | Agreement reported Nov 21, 2026; UT Health RGV clinicians will begin seeing patients inside VA facilities incl. the ambulatory surgery center in Harlingen; no start date on the page | fact | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v2 | 'will begin seeing patients' | forecast | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v2 | 'new agreement' / 'No start date was given' | status-word | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v2 | 'November twenty-first' | time-word | KRGV, Nov 21, 2026 | 2026-12-12 |
-| v3 | VA Texas Valley Coastal Bend serves about 52,000 veterans; the partnership gives UTRGV medical students, residents, fellows and other trainees training opportunities | fact | KRGV, Nov 21, 2026 | 2026-12-12 |
+| v1 | UTRGV/UT Health RGV gastroenterologists and orthopedists to see patients inside Harlingen VA facilities | fact | KRGV, Nov 21, 2026 (read directly Dec 12) | 2026-12-15 |
+| v1 | 'could soon see' (KRGV: "will soon have more access"; no start date) | status-word | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v1 | 'soon' | time-word | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v2 | Agreement reported Nov 21, 2026; UT Health RGV clinicians will begin seeing patients inside VA facilities incl. the ambulatory surgery center in Harlingen; no start date on the page | fact | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v2 | 'will begin seeing patients' | forecast | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v2 | 'new agreement' / 'No start date was given' | status-word | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v2 | 'November twenty-first' | time-word | KRGV, Nov 21, 2026 | 2026-12-15 |
+| v3 | VA Texas Valley Coastal Bend serves about 52,000 veterans; the partnership gives UTRGV medical students, residents, fellows and other trainees training opportunities | fact | KRGV, Nov 21, 2026 | 2026-12-15 |
 | x1 | UTRGV received a $2.2M USDA grant to test thermal imagery and drones for early detection of New World screwworm in livestock and wildlife | fact | Texas Public Radio / KEDT, Nov 5, 2026 (via search quotes) | 2026-12-12 |
 | x1 | 'has ... testing' (project under way per TPR) | status-word | as above | 2026-12-12 |
 | x2 | UTRGV one of five Texas universities among 40 selected nationwide sharing about $105M in USDA funding for early screwworm detection | fact | TPR / KEDT, Nov 5, 2026; UTA release, Nov 12, 2026 (40 projects, ~$105M), via search quotes | 2026-12-12 |
@@ -75,3 +75,5 @@ Neutral: university figures attributed to UTRGV; plans called plans; dates "expe
 | t06 | 'now' (question to viewers about their current wait; no claim) | time-word | n/a | 2026-12-14 |
 
 Re-check Dec 15, 2026 (Ep21 Shorts task; searches): optometry school still pending accreditation (ACOE Stage One; first class targeted fall 2027); residence hall: regents agenda Feb 2027, TDLR filing 12/1/2026, no later schedule change found ('early 2027, reports said' stands); no official fall 2026 census count found. d/g/e rows re-dated.
+
+Re-check Dec 15, 2026 (daily check): searches found no start date for UT Health RGV specialists at Harlingen VA facilities; v rows re-dated.

@@ -67,11 +67,11 @@ for n, title, body, src, track, tags, hashtags in S:
                tiktokData={"privacyOption": "PUBLIC_TO_EVERYONE", "title": title, "isAigc": True})
     out.append({"name": n, "date": when + "-06:00", "youtube": yt, "social": soc})
 out = post_rules.apply(out, globals().get("QUESTIONS"))   # owner Dec 8: hook first, TikTok AI toggle off, IG/TikTok slots, questions
-json.dump(out, open("publish/ep22_shorts.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("publish/ep23_shorts.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "shorts", max(len(o["social"]["text"]) for o in out) if out else 0, "max chars")
 
 # Headline check (owner rule Nov 29, 2026): titles and caption openers may not say more than the source did.
 import subprocess, os as _os
-_r = subprocess.run([sys.executable, "pipeline/headline_check.py", "--payload", "publish/ep22_shorts.json"])
+_r = subprocess.run([sys.executable, "pipeline/headline_check.py", "--payload", "publish/ep23_shorts.json"])
 if _r.returncode != 0:
-    _os.remove("publish/ep22_shorts.json"); print("HEADLINE CHECK FAILED: publish/ep22_shorts.json deleted"); raise SystemExit(1)
+    _os.remove("publish/ep23_shorts.json"); print("HEADLINE CHECK FAILED: publish/ep23_shorts.json deleted"); raise SystemExit(1)
