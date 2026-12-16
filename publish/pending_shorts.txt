@@ -133,3 +133,6 @@ The Shorts task trig_0168qi67PKsSssfZp7Fhn38k (Dec 17 17:30) schedules 3-4 of s1
 - TikTok #11 tt12 SpaceX air permit challenge (Dec 16 22:20), #12 tt13 Mission plant (Dec 17 18:20).
 ## Ep24 (Valley paychecks) Shorts, rendered Dec 15 (R2 shorts/2026-12-15 + covers; builder publish/make_ep24_shorts.py <url> <slots> 2026-12-15)
 The Shorts task trig_0132bhi6qKGUfMN4QyESvNrp (Dec 18 17:30) schedules 3-4 of s201-s205. Claims valid through Dec 18; fuel rows go stale fast. All 5 + covers on R2 (Dec 15).
+# Dec 16 (Ep22 Shorts task): s192 Dec 16 18:20, s191 Dec 17 16:20, s194 Dec 18 12:20 scheduled (publish/ep22_shorts_scheduled.txt)
+ep22 s190 queued: education topic; re-run claims re-check + gate on post date; keep 2 days from s192 photo visuals (library / Brownsville).
+ep22 s193 queued: education topic; not within 2 days of s191 close-ups (La Joya/Harlingen/Donna) or s192 photos; earliest Dec 20.

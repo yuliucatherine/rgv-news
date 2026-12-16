@@ -1,6 +1,4 @@
-ACCURACY GATE episodes/2026-12-rgv-schools  post date 2026-12-16  PASS
+ACCURACY GATE episodes/2026-12-rgv-schools  post date 2026-12-18  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t04: time-word ['now']
-  t05: superlative ['first']
