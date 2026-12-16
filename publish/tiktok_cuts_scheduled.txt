@@ -11,3 +11,5 @@ tt6_loop195_20yrs 2026-12-13 22:20 RE-CUT + RELEASED (Dec 13 19:47 CT): new t04/
 tt9_schools_closing 2026-12-15 18:20 TikTok VALLEY WATCH #8 id 466986566 uuid 4531409154438153773 (Dec 13 daily check)
 tt10_va_specialists 2026-12-15 22:20 TikTok VALLEY WATCH #9 id 468758123 uuid -5951763204559387174 (Dec 14 daily check)
 tt11_private_school_pay 2026-12-16 18:20 TikTok VALLEY WATCH #10 id 468758512 uuid 7521361900608047721 (Dec 14 daily check)
+tt12_air_permit 2026-12-16 22:20 TikTok VALLEY WATCH #11 id 470469000 uuid -8254313782523050766 (Dec 15 daily check)
+tt13_mission_plant 2026-12-17 18:20 TikTok VALLEY WATCH #12 id 470469214 uuid -3033039906287956200 (Dec 15 daily check)

@@ -65,9 +65,19 @@ CUTS = [
   "Parents: would you use it? Tell us below.",
   "Sources: Texas Comptroller; Community Impact (Jan and Mar 2026); Texas 2036 (May 2026). Classroom photo: Mercedes Steph, CC BY-SA 4.0 (not a Valley school).", "Unanswered Questions",
   "#Schools #SchoolChoice #RioGrandeValley #Texas"),
+ ("tt12_air_permit", "2026-12-16T22:20:00", "A Brownsville group is challenging the air permit for SpaceX's data center power plant",
+  "The South Texas Environmental Justice Network, represented by Earthjustice, filed a motion asking Texas regulators to overturn the permit the state issued Nov. 16 for 43 natural gas generators at SpaceX's Boca Chica site. Earthjustice says the permit allows up to 244 tons a year of nitrogen oxides, just under the 250-ton line it says would trigger a stricter review; the group argues SpaceX's emissions estimates are unrealistic.",
+  "Should regulators take a second look? Tell us below.",
+  "Source: RGV Business Journal (Dec 11, 2026), citing Earthjustice. Photo: Alexander Hatley, CC BY 2.0 (Starbase build site, 2021).", "Deliberate Thought",
+  "#SpaceX #Starbase #Brownsville #RioGrandeValley #Texas"),
+ ("tt13_mission_plant", "2026-12-17T18:20:00", "A $50M aluminum plant is coming to Mission with about 70 jobs. The tax break question is still open",
+  "ZERLUMA, part of Mexico's Grupo Century, broke ground in July on a plant that will recycle scrap into aluminum billets, with about 70 permanent jobs projected plus up to 300 construction jobs. A state filing schedules construction from January to September 2027. In July, Mission's economic development chief said incentives would be discussed later; we haven't found a final tax break deal.",
+  "Should Mission offer a tax break for 70 jobs? Tell us below.",
+  "Sources: Mission EDC (Jul 2026); KRGV (Jul 2026); RGV Business Journal (Dec 6, 2026). Photo: Mig Esc, CC BY 3.0.", "Industrial Cinematic",
+  "#Mission #Jobs #Manufacturing #RioGrandeValley #Texas"),
 ]
 out = []
-NO_MAPS = {"tt11_private_school_pay"}   # Dec 14: photo + cards only
+NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant"}   # Dec 14: photo + cards only
 for n, when, title, body, q, src, track, tags in CUTS:
     assert len(title) <= 100, title
     text = (f"{title}\n\n{trust_line.TRUST_SHORT}\n\n{body}\n\n{q}\n\n{YT}\n\n"

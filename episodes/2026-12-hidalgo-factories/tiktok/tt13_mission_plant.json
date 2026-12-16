@@ -1,0 +1,87 @@
+{
+ "timeline": "episodes/2026-12-hidalgo-factories/timeline.json",
+ "blocks": [
+  {
+   "narr": "t13",
+   "visuals": [
+    {
+     "image": "assets/photos/ep18/ground/g_mission.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.45,
+      0.5,
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t14",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "ZERLUMA aluminum plant, Mission",
+      "big": "$50M",
+      "lines": [
+       "recycles scrap into aluminum billets",
+       "construction filed: Jan-Sep 2027"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t15",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Permanent jobs projected",
+      "big": "~70",
+      "lines": [
+       "plus up to 300 construction jobs",
+       "tax break: not finalized (as of Dec 15)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt13_mission_plant.mp4",
+ "hook": [
+  "$50M PLANT",
+  "70 JOBS IN MISSION"
+ ],
+ "series": "VALLEY WATCH #12",
+ "credit": "Sources: Mission EDC (Jul 2026); KRGV; RGV Business Journal (Dec 6, 2026) \u00b7 Photo: Mig Esc, CC BY 3.0",
+ "music": {
+  "track": "assets/music/Industrial_Cinematic.mp3",
+  "offset": 40
+ },
+ "question": "Should Mission offer a tax break?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

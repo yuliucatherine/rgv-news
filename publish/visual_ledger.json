@@ -401,5 +401,33 @@
   "framing": "ground",
   "style": "photo",
   "episode": "2026-12-valley-doctors"
+ },
+ "demo/ep24/v_closeup_sanbenito.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-valley-paychecks",
+  "config": "shots/ep24/closeup_sanbenito.json"
+ },
+ "demo/ep24/v_closeup_mercedes.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-paychecks",
+  "config": "shots/ep24/closeup_mercedes.json"
+ },
+ "demo/ep24/v_closeup_mcallen_nolana.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-valley-paychecks",
+  "config": "shots/ep24/closeup_mcallen_nolana.json"
+ },
+ "demo/ep24/v_locator.mp4": {
+  "framing": "wide",
+  "style": "locator_pins",
+  "palette": "navy",
+  "episode": "2026-12-valley-paychecks",
+  "config": "shots/ep24/locator.json"
  }
 }

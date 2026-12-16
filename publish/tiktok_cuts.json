@@ -373,6 +373,74 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt12_air_permit",
+   "date": "2026-12-16T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt12_air_permit.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-16T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "A Brownsville group is challenging the air permit for SpaceX's data center power plant\n\nAI narrator voice. Every number is sourced below.\n\nThe South Texas Environmental Justice Network, represented by Earthjustice, filed a motion asking Texas regulators to overturn the permit the state issued Nov. 16 for 43 natural gas generators at SpaceX's Boca Chica site. Earthjustice says the permit allows up to 244 tons a year of nitrogen oxides, just under the 250-ton line it says would trigger a stricter review; the group argues SpaceX's emissions estimates are unrealistic.\n\nShould regulators take a second look? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: RGV Business Journal (Dec 11, 2026), citing Earthjustice. Photo: Alexander Hatley, CC BY 2.0 (Starbase build site, 2021). Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#SpaceX #Starbase #Brownsville #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "A Brownsville group is challenging the air permit for SpaceX's data center power plant",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt13_mission_plant",
+   "date": "2026-12-17T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt13_mission_plant.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-17T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "A $50M aluminum plant is coming to Mission with about 70 jobs. The tax break question is still open\n\nAI narrator voice. Every number is sourced below.\n\nZERLUMA, part of Mexico's Grupo Century, broke ground in July on a plant that will recycle scrap into aluminum billets, with about 70 permanent jobs projected plus up to 300 construction jobs. A state filing schedules construction from January to September 2027. In July, Mission's economic development chief said incentives would be discussed later; we haven't found a final tax break deal.\n\nShould Mission offer a tax break for 70 jobs? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: Mission EDC (Jul 2026); KRGV (Jul 2026); RGV Business Journal (Dec 6, 2026). Photo: Mig Esc, CC BY 3.0. Music: \"Industrial Cinematic\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Mission #Jobs #Manufacturing #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "A $50M aluminum plant is coming to Mission with about 70 jobs. The tax break question is still open",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

@@ -1,6 +1,4 @@
-ACCURACY GATE episodes/2026-12-valley-water-citrus  post date 2026-12-16  PASS
+ACCURACY GATE episodes/2026-12-valley-water-citrus  post date 2026-12-17  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  p1: capacity ['up to']
-  p3: forecast ['expects']

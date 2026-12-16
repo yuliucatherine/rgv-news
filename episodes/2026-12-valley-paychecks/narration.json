@@ -1,0 +1,116 @@
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "Paychecks in Cameron County grew faster than in any other big Texas county: almost eleven percent in a year. The catch: they still trail the national average by more than five hundred dollars a week."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's how Valley wages compare, what gas and diesel cost now, how home sales are holding up, and what it means for workers, buyers and investors."
+ },
+ {
+  "id": "a1",
+  "script_id": "A1",
+  "chunk": "s201_cameron_wages",
+  "text": "Cameron County's average weekly wage rose ten point nine percent in a year, to nine hundred seventy-three dollars, federal labor data show."
+ },
+ {
+  "id": "a2",
+  "script_id": "A2",
+  "chunk": "s201_cameron_wages",
+  "text": "That was the biggest gain among Texas's large counties, and fifth among the nation's large counties. Nationwide, the average weekly wage rose four and a half percent, to fifteen hundred dollars."
+ },
+ {
+  "id": "a3",
+  "script_id": "A3",
+  "chunk": "s201_cameron_wages",
+  "text": "So Cameron County workers still earn about five hundred twenty-seven dollars a week less than the national average. And an average can rise when low-wage jobs disappear, not only when people get raises."
+ },
+ {
+  "id": "b1",
+  "script_id": "B1",
+  "chunk": "s202_hidalgo_wages",
+  "text": "Hidalgo County's average weekly wage is eight hundred seventy-three dollars, the lowest among Texas's large counties, federal data show."
+ },
+ {
+  "id": "b2",
+  "script_id": "B2",
+  "chunk": "s202_hidalgo_wages",
+  "text": "It rose three point seven percent in a year, slower than the state's four point seven percent. Texas now averages fourteen hundred eighty-seven dollars a week."
+ },
+ {
+  "id": "b3",
+  "script_id": "B3",
+  "chunk": "s202_hidalgo_wages",
+  "text": "Jobs grew slowly too. Hidalgo County had about two hundred ninety-seven thousand jobs in June, up less than one percent, and Cameron County about one hundred fifty-five thousand."
+ },
+ {
+  "id": "f1",
+  "script_id": "F1",
+  "chunk": "s203_fuel_prices",
+  "text": "Texas gas averaged about three dollars and four cents a gallon in early December, AAA said, forty-six cents below the national average."
+ },
+ {
+  "id": "f2",
+  "script_id": "F2",
+  "chunk": "s203_fuel_prices",
+  "text": "Diesel is the bigger squeeze. It averaged about four ninety-nine in Texas. Nationally, a LendingTree analysis of AAA data found diesel up roughly forty-eight percent from a year earlier."
+ },
+ {
+  "id": "f3",
+  "script_id": "F3",
+  "chunk": "s203_fuel_prices",
+  "text": "That matters in the Valley, where trucking, farming and long commutes all run on fuel, and diesel costs feed into what it costs to ship goods."
+ },
+ {
+  "id": "h1",
+  "script_id": "H1",
+  "chunk": "s204_home_sales",
+  "text": "Valley home sales fell seven and a half percent in October from a year earlier: five hundred eighty-nine homes across the McAllen and Brownsville-Harlingen metros."
+ },
+ {
+  "id": "h2",
+  "script_id": "H2",
+  "chunk": "s204_home_sales",
+  "text": "The McAllen metro sold three hundred forty-four homes, down from three hundred seventy. Brownsville-Harlingen was down about eight percent, Texas A&M Real Estate Center data show."
+ },
+ {
+  "id": "h3",
+  "script_id": "H3",
+  "chunk": "s204_home_sales",
+  "text": "For the year, sales through October were still about four percent ahead of last year, with roughly six thousand homes sold. November's numbers come out later this month."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s205_what_it_means",
+  "text": "Faster wage growth in Cameron County, the lowest average wage in Hidalgo, gas below the national average, and costly diesel. Here's what it means for you."
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s205_what_it_means",
+  "text": "Workers: compare your pay with these county averages, and ask about raises at review time. A rising average doesn't mean every paycheck rose."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s205_what_it_means",
+  "text": "Buyers: fewer October sales can mean more room to negotiate. Get preapproved and compare at least two lenders before you make an offer."
+ },
+ {
+  "id": "m4",
+  "script_id": "M4",
+  "chunk": "s205_what_it_means",
+  "text": "Investors and business owners: rising wages lift local spending power, but higher diesel raises costs. Watch the next wage data in March."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "watch",
+  "text": "We'll watch November home sales, fuel prices into the new year, and the next federal wage report. Follow RGV News for the next one."
+ }
+]

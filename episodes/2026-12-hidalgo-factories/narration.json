@@ -143,5 +143,23 @@
   "id": "t12",
   "script_id": "T12",
   "text": "But there's no construction date yet. It's a plan, not a project. Should the Valley chase more factories? Tell us below."
+ },
+ {
+  "id": "t13",
+  "script_id": "T13",
+  "chunk": "tt13_mission_plant",
+  "text": "A fifty-million-dollar aluminum plant is coming to Mission, with about seventy permanent jobs. We haven't found a final tax break deal for it yet."
+ },
+ {
+  "id": "t14",
+  "script_id": "T14",
+  "chunk": "tt13_mission_plant",
+  "text": "ZERLUMA, part of Mexico's Grupo Century, broke ground in July on a plant that will recycle scrap into aluminum billets. A state filing schedules construction from January to September 2027."
+ },
+ {
+  "id": "t15",
+  "script_id": "T15",
+  "chunk": "tt13_mission_plant",
+  "text": "Should Mission offer a tax break for seventy jobs? Tell us below, and follow for what happens next."
  }
 ]

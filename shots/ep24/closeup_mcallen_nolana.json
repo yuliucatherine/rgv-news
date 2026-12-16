@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -98.2239,
+  26.23944
+ ],
+ "out": "demo/ep24/v_closeup_mcallen_nolana.mp4",
+ "start_m": 6500,
+ "end_m": 900,
+ "pin": "N 10th St at W Nolana Ave, McAllen",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "drift_deg": 5,
+ "grade": "mono"
+}

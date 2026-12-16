@@ -46,3 +46,10 @@ Not used: vote count / abatement % / term / value (not reported by KRGV; one tra
 | t05 | as n08, n09 + mayor quote "generational investment, with guaranteed payments to the city" | fact | Texas Tax Code Ch. 312; Newsweek (Nov 2026); KRGV, Dec 9, 2026 | 2026-12-10 |
 | t06 | (closing question) no factual claim | opinion | - | - |
 | t02 | 'approved' (Dec 9 vote) | status-word | KRGV, Dec 9, 2026 | 2026-12-10 |
+| t07 | South Texas Environmental Justice Network (represented by Earthjustice) filed a motion asking TCEQ to overturn the air permit for natural gas generators that would power SpaceX's planned data center; permit limit just under the 250-ton stricter-review threshold | fact | RGV Business Journal (Dec 11, 2026), citing Earthjustice | 2026-12-15 |
+| t07 | 'wants ... to throw out' / 'sits just under' | status-word | as above | 2026-12-15 |
+| t08 | TCEQ issued the permit Nov 16, 2026 for 43 natural gas generators at SpaceX's Boca Chica facility; Earthjustice: up to 244 tons/yr NOx; 250 tons would trigger stricter review | fact | RGV Business Journal (Dec 11, 2026), citing Earthjustice | 2026-12-15 |
+| t08 | 'November sixteenth' | time-word | as above | 2026-12-15 |
+| t08 | 'would trigger' (the group's reading of the threshold) | forecast | as above | 2026-12-15 |
+| t09 | The group argues TCEQ accepted unrealistic emissions projections (attributed); question to viewers | opinion | as above | 2026-12-15 |
+| hook:tt12_air_permit | RGV Business Journal (Dec 11, 2026): Brownsville environmental group "asking Texas regulators to overturn the air permit" -> title 'A Brownsville group is challenging the air permit for SpaceX's data center power plant' says no more than the source | headline-ok | RGV Business Journal (Dec 11, 2026) | 2026-12-15 |

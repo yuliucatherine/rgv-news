@@ -61,3 +61,12 @@ Re-checked Dec 12 (fresh searches; valid through Dec 15): no newer news found on
 
 | h03 | 'approved' = TWDB approved $33M (23M loan + 10M forgiveness) for Weslaco's wastewater plant on Dec 3, 2026 | status-word | RGV Business Journal, Dec 4, 2026 (TWDB) | 2026-12-12 |
 | hook:s165_sorted | RGV Business Journal (Dec 4, 2026) headline: "Texas Water Development Board approves $33M to Weslaco to upgrade wastewater plant"; Treasury/IRS designated Edinburg's 17 tracts (RGVBJ Dec 2, 2026) -> 'Approved' in the title covers exactly those two items; the others are called 'filed' and 'planned' | headline-ok | RGV Business Journal, Dec 2 and Dec 4, 2026 | 2026-12-12 |
+| t13 | ZERLUMA $50M Mission plant, ~70 permanent jobs; in July Mission EDC said incentives (tax break) would be discussed later; no final tax break deal found in searches Dec 15 | fact | KRGV (Jul 2026); ConnectCRE (Jul 2026); Mission EDC (Jul 29, 2026); searches Dec 15, 2026 | 2026-12-15 |
+| t13 | 'is coming' / 'We haven't found ... yet' | status-word | as above | 2026-12-15 |
+| t13 | 'yet' | time-word | as above | 2026-12-15 |
+| t14 | ZERLUMA (Grupo Century's recycling brand) broke ground Jul 28, 2026; plant recycles scrap into aluminum billets; state (TDLR) filing schedules construction Jan 10-Sep 1, 2027 | fact | Mission EDC (Jul 29, 2026); MarkLines; RGV Business Journal (Dec 6, 2026) | 2026-12-15 |
+| t14 | 'in July' / 'from January to September 2027' | time-word | as above | 2026-12-15 |
+| t14 | 'schedules construction' | forecast | as above | 2026-12-15 |
+| t15 | question to viewers (no claim) | opinion | n/a | 2026-12-15 |
+| hook:tt13_mission_plant | Mission EDC / KRGV (Jul 2026): $50M plant, ~70 permanent jobs; incentives not finalized -> title says no more than the sources | headline-ok | as t13 | 2026-12-15 |
+| t14 | 'broke ground' (groundbreaking ceremony Jul 28, 2026) | status-word | Mission EDC (Jul 29, 2026) | 2026-12-15 |

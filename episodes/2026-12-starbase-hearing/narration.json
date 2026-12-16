@@ -143,5 +143,23 @@
   "id": "t06",
   "script_id": "T06",
   "text": "Who should decide tax breaks like this? Tell us below, and follow for what happens next."
+ },
+ {
+  "id": "t07",
+  "script_id": "T07",
+  "chunk": "tt12_air_permit",
+  "text": "A Brownsville group wants Texas to throw out the air permit for the power plant behind SpaceX's planned data center. The permit's limit sits just under a stricter review line."
+ },
+ {
+  "id": "t08",
+  "script_id": "T08",
+  "chunk": "tt12_air_permit",
+  "text": "The state issued it November sixteenth for forty-three natural gas generators at Boca Chica. Earthjustice says it allows up to two hundred forty-four tons a year of smog-forming nitrogen oxides. Two hundred fifty would trigger a stricter review."
+ },
+ {
+  "id": "t09",
+  "script_id": "T09",
+  "chunk": "tt12_air_permit",
+  "text": "The group says SpaceX's emissions estimates are unrealistic. Should regulators take a second look? Tell us below, and follow for what happens next."
  }
 ]

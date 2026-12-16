@@ -1,0 +1,87 @@
+{
+ "timeline": "episodes/2026-12-starbase-hearing/timeline.json",
+ "blocks": [
+  {
+   "narr": "t07",
+   "visuals": [
+    {
+     "image": "assets/photos/ep17/ground/g_build_site.jpg",
+     "weight": 1.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "pan": [
+      0.5,
+      0.5,
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t08",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "SpaceX Boca Chica power plant permit (TCEQ, Nov 16)",
+      "big": "244 tons",
+      "lines": [
+       "NOx a year allowed (Earthjustice)",
+       "250 tons would trigger stricter review"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t09",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Natural gas generators in the permit",
+      "big": "43",
+      "lines": [
+       "to power SpaceX's planned data center",
+       "challenge filed by a Brownsville group"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt12_air_permit.mp4",
+ "hook": [
+  "SPACEX POWER PLANT",
+  "PERMIT CHALLENGED"
+ ],
+ "series": "VALLEY WATCH #11",
+ "credit": "Source: RGV Business Journal (Dec 11, 2026), citing Earthjustice \u00b7 Photo: Alexander Hatley, CC BY 2.0 (2021)",
+ "music": {
+  "track": "assets/music/Deliberate_Thought.mp3",
+  "offset": 120
+ },
+ "question": "Should regulators take a second look?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}
