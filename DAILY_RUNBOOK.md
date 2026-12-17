@@ -622,3 +622,8 @@ McAllen spending on a new city golf course), pick the meaningful items, and add 
 - Money: say how it is paid for only as the record says. Never say taxes or fees will rise unless a source does;
   otherwise "the city hasn't said whether ...". Give both sides of any objection. AI meeting summaries are leads,
   never on-screen sources.
+
+## Environmental economics beat (owner, Dec 17, 2026)
+Owner: "incorporate some environmental economics into future videos. Not too many." Register and rules: publish/enviro_econ.md.
+- About one chunk every 3-4 episodes where it fits; a full episode at most every 2 weeks (not before Ep28); at most 2 Shorts/TikToks a week.
+- Money first (fees, premiums, losses, cost per acre-foot), who pays and who benefits, estimates attributed, both sides' numbers, no advocacy.
