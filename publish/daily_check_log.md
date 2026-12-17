@@ -214,3 +214,12 @@
 - TikTok: #13 tt14 Harlingen Commerce St (Dec 17 22:20, 472171823); #14 tt15 UH+DHR McAllen center (Dec 18 18:20, 472148991); #15 tt16 Brownsville drainage fee (Dec 18 22:20, 472201055). VARIETY_OK.
 - Slot fills: none. s163 (hook "just approved", now 2 weeks old) and s180 ("$164M lined up" vs NADBank board approval) held. Dec 18 10:20/14:20/16:20 handed to the Ep23 Shorts task (prompt updated; s197 not before Dec 20 22:20).
 - Comments skipped: vidIQ has no YouTube channel linked.
+
+## TikTok-native test, week 1 review (Dec 17, 10:00 CT)
+Metricool TKPO metrics pulled Dec 17 (full-watch rate and avg watch time came back empty for all posts).
+- 12 VALLEY WATCH / YOU ASKED cuts Dec 11-16; no regular-Short TikToks posted that week (all TikTok slots went to native cuts).
+- Per post: median 749 views (926 for the 10 cuts at least a day old) vs 571 baseline median (Nov 20-Dec 10) and 551 for Dec 2-10. Engagement 4.3% of views vs 3.8% (Dec 2-10).
+- Breakouts: none over 5K (baseline had 11, but only 2 after Dec 2). Two over 2K: schools closing 3,753 (24 shares) and Weslaco sewer $33M 2,297 (24 shares).
+- Weak: private-school accounts 147 (1 day old), VA specialists 261, canals 350, desal YOU ASKED 367.
+- Total reach: about 2,400 TikTok views a day (Dec 11-15) vs about 3,900 a day Dec 2-10, because we post 2 a day instead of ~3.4.
+- Recommendation: keep the format, adjust topic choice toward things families feel directly (school closures, utility bills, city tax decisions); avoid slow program explainers and YOU ASKED replies without a clear answer.
