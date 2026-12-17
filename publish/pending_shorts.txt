@@ -145,3 +145,6 @@ The Shorts task (Dec 19 17:30) schedules 3-4 of s206-s211. Claims checked Dec 16
 ## Dec 16 daily check holds
 - s163_weslaco_33m (Ep18): hook says the state "just approved" (Dec 3); too old by now. Re-record the hook or drop.
 - s180_canals_leak (Ep20): k2 says the $164M package "is lined up"; Dec 16 search shows NADBank's share was announced as subject to board approval and TWDB's as a commitment. Re-confirm board approvals before posting.
+# Dec 17 (Ep23 Shorts task): Ep23 live https://www.youtube.com/watch?v=LPECBJYXGTw. Scheduled s195 Dec 17 18:20 (FB/IG/YT), s198 Dec 18 10:20 (FB/YT), s196 Dec 19 10:20 (FB/YT); ids in ep23_shorts_scheduled.txt. b and d claim rows re-checked Dec 17.
+- Ep23 queued: s197_mcallen_center (not before Dec 20 22:20; TikTok tt15 Dec 18 18:20 tells the same story); s199_dhr_residents (Harlingen close-up: not before Dec 21 10:20, 2 days after s196); s200_what_it_means (McAllen street photo: not before Dec 20 10:20, 2 days after s198; never TikTok). Re-check k/e/m rows before posting.
+- Dec 17 22:20 regular Short slot (FB/IG/YT) left open: two Ep23 health Shorts back to back fail variety, and no other queued Short passes for tonight.
