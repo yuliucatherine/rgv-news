@@ -75,6 +75,21 @@ CUTS = [
   "Should Mission offer a tax break for 70 jobs? Tell us below.",
   "Sources: Mission EDC (Jul 2026); KRGV (Jul 2026); RGV Business Journal (Dec 6, 2026). Photo: Mig Esc, CC BY 3.0.", "Industrial Cinematic",
   "#Mission #Jobs #Manufacturing #RioGrandeValley #Texas"),
+ ("tt14_harlingen_commerce", "2026-12-17T22:20:00", "Harlingen is widening Commerce Street for nearly $25M. Some businesses are worried",
+  "Harlingen commissioners approved funding for a nearly $25 million plan to widen about three miles of Commerce Street, mostly with federal and state money; the city's share is about 2%. Phase one, from East Buchanan Street to 77, adds a center turn lane, bike lanes and lighting. The city hopes to start it in October 2027 for 18 to 24 months. A barbershop owner told KRGV he worries about losing walk-in customers.",
+  "Do you shop on Commerce Street? Would the construction keep you away? Tell us below.",
+  "Source: KRGV (Dec 5, 2026).", "Rising Tide",
+  "#Harlingen #CityHall #RioGrandeValley #Texas"),
+ ("tt15_mcallen_center", "2026-12-18T18:20:00", "A $15M medical training center in McAllen broke ground in April. No opening date yet",
+  "The University of Houston and DHR Health broke ground on April 23 on a medical research and education center on East Dove Avenue in McAllen, backed by a $15 million state appropriation. Plans describe a four-story building with classrooms, simulation space and research labs. The partners say it will train doctors locally; we haven't found an opening date.",
+  "Would more local training keep doctors in the Valley? Tell us below.",
+  "Sources: University of Houston (Apr 23, 2026); DHR Health (Apr 27, 2026); KRGV.", "Inspired",
+  "#McAllen #Doctors #Health #RioGrandeValley #Texas"),
+ ("tt16_brownsville_drainage", "2026-12-18T22:20:00", "Brownsville is replacing its $6.25 resaca fee. Businesses could pay more",
+  "Brownsville plans a citywide drainage fee to replace the $6.25 monthly resaca charge on utility bills. Under the proposal, about 90% of homes stay at $6.25, the smallest pay $3, and businesses pay $6.25 for every 3,600 square feet of roofs and pavement. In the latest report we found (Nov. 3), the rates still needed a final vote and no start date was set.",
+  "Is a fee based on paved area fair? Tell us below.",
+  "Sources: RGV Business Journal (Oct 7 and Nov 3, 2026).", "Deliberate Thought",
+  "#Brownsville #CityHall #Drainage #RioGrandeValley #Texas"),
 ]
 out = []
 NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant"}   # Dec 14: photo + cards only

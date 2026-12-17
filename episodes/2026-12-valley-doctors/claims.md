@@ -49,3 +49,10 @@ Several pages unreachable here (utrgv.edu, myrgv.com): figures via KRGV and sear
 | m2 | 'Don't expect shorter waits this year' (advice: training pipeline takes years; no wait-time data claimed) | forecast | as b3 | 2026-12-14 |
 | c00 | 'Only twelve' (12 of 53 = 23%; framing of KRGV figure) | opinion | KRGV (Mar 2026) | 2026-12-14 |
 | d1 | 'first group' (inaugural cohort of 24 BSN students in the new building) | fact | Texas A&M McAllen (2026), via search | 2026-12-14 |
+| t01 | as k1, k2, k3 ($15M state appropriation; groundbreaking Apr 23, 2026; no opening date found) | fact | UH News (Apr 23, 2026); KRGV; searches Dec 14 and Dec 16, 2026 | 2026-12-16 |
+| t01 | 'broke ground' / 'still haven't found an opening date' | status-word | UH News (Apr 23, 2026); searches Dec 16, 2026 | 2026-12-16 |
+| t02 | as k1, k2 (four stories; classrooms, simulation space, research labs; 1212 E. Dove Ave) | fact | UH News (Apr 23, 2026); DHR (Apr 27, 2026) | 2026-12-16 |
+| t02 | 'plan' | status-word | UH News (Apr 23, 2026) | 2026-12-16 |
+| t03 | as k3 (partners say it will train physicians locally); question | fact | UH News (Apr 23, 2026) | 2026-12-16 |
+| t03 | 'will train' | forecast | UH News (Apr 23, 2026) | 2026-12-16 |
+| hook:tt15_mcallen_center | UH/KRGV: groundbreaking Apr 2026, $15M state appropriation, no opening date found -> 'A $15M medical training center in McAllen. No opening date yet' says no more than the sources | headline-ok | UH News; KRGV | 2026-12-16 |

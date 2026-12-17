@@ -136,3 +136,12 @@ The Shorts task trig_0132bhi6qKGUfMN4QyESvNrp (Dec 18 17:30) schedules 3-4 of s2
 # Dec 16 (Ep22 Shorts task): s192 Dec 16 18:20, s191 Dec 17 16:20, s194 Dec 18 12:20 scheduled (publish/ep22_shorts_scheduled.txt)
 ep22 s190 queued: education topic; re-run claims re-check + gate on post date; keep 2 days from s192 photo visuals (library / Brownsville).
 ep22 s193 queued: education topic; not within 2 days of s191 close-ups (La Joya/Harlingen/Donna) or s192 photos; earliest Dec 20.
+## Ep25 (CITY HALL WATCH #1) Shorts, built Dec 16 (R2 shorts/2026-12-16 + covers; builder publish/make_ep25_shorts.py <url> <slots> 2026-12-16)
+The Shorts task (Dec 19 17:30) schedules 3-4 of s206-s211. Claims checked Dec 16 (valid through Dec 19).
+- s206 Harlingen Commerce St: TikTok tt14 (Dec 17 22:20) tells the same story over a Harlingen close-up variant -> s206 not before Dec 19 22:20.
+- s207 Brownsville drainage: TikTok tt16 (Dec 18 22:20) uses the Elizabeth St close-up variant -> s207 not before Dec 20 22:20; re-check whether the rates got a final vote first.
+- s209 new mayors: unofficial results; re-check for canvass before posting after Dec 19 (update wording if canvassed).
+- s211 what it means: never TikTok (talks to business owners/investors).
+## Dec 16 daily check holds
+- s163_weslaco_33m (Ep18): hook says the state "just approved" (Dec 3); too old by now. Re-record the hook or drop.
+- s180_canals_leak (Ep20): k2 says the $164M package "is lined up"; Dec 16 search shows NADBank's share was announced as subject to board approval and TWDB's as a commitment. Re-confirm board approvals before posting.

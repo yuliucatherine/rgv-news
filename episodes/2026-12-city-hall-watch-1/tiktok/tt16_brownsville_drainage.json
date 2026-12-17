@@ -1,0 +1,77 @@
+{
+ "timeline": "episodes/2026-12-city-hall-watch-1/timeline.json",
+ "blocks": [
+  {
+   "narr": "t04",
+   "visuals": [
+    {
+     "video": "demo/ep25/v_closeup_bro_elizabeth_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Proposed drainage fee, most homes",
+      "big": "$6.25/mo",
+      "lines": [
+       "smallest homes: $3",
+       "business: $6.25 per 3,600 sq ft paved"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Brownsville rates, per Nov 3 report",
+      "big": "Not final",
+      "lines": [
+       "final vote still needed (Nov 3 report)"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt16_brownsville_drainage.mp4",
+ "hook": [
+  "BROWNSVILLE'S",
+  "NEW DRAINAGE FEE"
+ ],
+ "series": "VALLEY WATCH #15",
+ "credit": "Sources: RGV Business Journal (Oct 7 and Nov 3, 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection area, not a building)",
+ "music": {
+  "track": "assets/music/Deliberate_Thought.mp3",
+  "offset": 30
+ },
+ "question": "Is it a fair way to pay for drainage?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

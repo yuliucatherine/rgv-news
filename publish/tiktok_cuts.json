@@ -441,6 +441,108 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt14_harlingen_commerce",
+   "date": "2026-12-17T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt14_harlingen_commerce.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-17T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Harlingen is widening Commerce Street for nearly $25M. Some businesses are worried\n\nAI narrator voice. Every number is sourced below.\n\nHarlingen commissioners approved funding for a nearly $25 million plan to widen about three miles of Commerce Street, mostly with federal and state money; the city's share is about 2%. Phase one, from East Buchanan Street to 77, adds a center turn lane, bike lanes and lighting. The city hopes to start it in October 2027 for 18 to 24 months. A barbershop owner told KRGV he worries about losing walk-in customers.\n\nDo you shop on Commerce Street? Would the construction keep you away? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: KRGV (Dec 5, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Rising Tide\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Harlingen #CityHall #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Harlingen is widening Commerce Street for nearly $25M. Some businesses are worried",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt15_mcallen_center",
+   "date": "2026-12-18T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt15_mcallen_center.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-18T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "A $15M medical training center in McAllen broke ground in April. No opening date yet\n\nAI narrator voice. Every number is sourced below.\n\nThe University of Houston and DHR Health broke ground on April 23 on a medical research and education center on East Dove Avenue in McAllen, backed by a $15 million state appropriation. Plans describe a four-story building with classrooms, simulation space and research labs. The partners say it will train doctors locally; we haven't found an opening date.\n\nWould more local training keep doctors in the Valley? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: University of Houston (Apr 23, 2026); DHR Health (Apr 27, 2026); KRGV. Close-up maps over USGS imagery with Census street names. Music: \"Inspired\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#McAllen #Doctors #Health #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "A $15M medical training center in McAllen broke ground in April. No opening date yet",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt16_brownsville_drainage",
+   "date": "2026-12-18T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt16_brownsville_drainage.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-18T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Brownsville is replacing its $6.25 resaca fee. Businesses could pay more\n\nAI narrator voice. Every number is sourced below.\n\nBrownsville plans a citywide drainage fee to replace the $6.25 monthly resaca charge on utility bills. Under the proposal, about 90% of homes stay at $6.25, the smallest pay $3, and businesses pay $6.25 for every 3,600 square feet of roofs and pavement. In the latest report we found (Nov. 3), the rates still needed a final vote and no start date was set.\n\nIs a fee based on paved area fair? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSources: RGV Business Journal (Oct 7 and Nov 3, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Brownsville #CityHall #Drainage #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Brownsville is replacing its $6.25 resaca fee. Businesses could pay more",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

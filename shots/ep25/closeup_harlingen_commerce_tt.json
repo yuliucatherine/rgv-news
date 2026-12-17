@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -97.69027,
+  26.1844
+ ],
+ "out": "demo/ep25/v_closeup_harlingen_commerce_tt.mp4",
+ "start_m": 6000,
+ "end_m": 850,
+ "pin": "Commerce St, Harlingen",
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "drift_deg": -5,
+ "grade": "dusk"
+}

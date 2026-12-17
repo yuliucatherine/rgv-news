@@ -1,6 +1,12 @@
-ACCURACY GATE episodes/2026-12-hidalgo-factories  post date 2026-12-17  PASS
+ACCURACY GATE episodes/2026-12-hidalgo-factories  post date 2026-12-18  FAIL
 
+FAIL h03: ''just approved' / 'nearing its limits'' last checked 2026-12-12, needs re-check within 3 days of 2026-12-18
+FAIL h03: ''approved' = TWDB approved $33M (23M loan + 10M forgiveness) for Weslaco's wastewater plant on Dec 3, 2026' last checked 2026-12-12, needs re-check within 3 days of 2026-12-18
+FAIL n10: ''yet' (no construction timeline)' last checked 2026-12-12, needs re-check within 3 days of 2026-12-18
+FAIL n15: ''is approved'' last checked 2026-12-12, needs re-check within 3 days of 2026-12-18
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  t13: capacity ['is coming']
-  t14: status-word ['broke ground']
+  h03: status-word ['approved']
+  h03: time-word ['just approved']
+  n15: status-word ['approved']
+  n15: capacity ['capacity']

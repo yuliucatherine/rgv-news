@@ -1,0 +1,10 @@
+ACCURACY GATE episodes/2026-12-city-hall-watch-1  post date 2026-12-19  PASS
+
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  g1: status-word ['approved', 'plan to']
+  r3: status-word ['approved']
+  p1: time-word ['Now']
+  f1: superlative ['first']
+  f2: capacity ['up to']
+  f3: status-word ['planned']

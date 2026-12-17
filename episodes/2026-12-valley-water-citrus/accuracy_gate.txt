@@ -1,4 +1,10 @@
-ACCURACY GATE episodes/2026-12-valley-water-citrus  post date 2026-12-17  PASS
+ACCURACY GATE episodes/2026-12-valley-water-citrus  post date 2026-12-18  FAIL
 
+FAIL k2: ''Now' / 'is lined up' (funding committed; disbursement starts next year)' last checked 2026-12-14, needs re-check within 3 days of 2026-12-18
+FAIL k2: ''Now'' last checked 2026-12-14, needs re-check within 3 days of 2026-12-18
+FAIL k3: 'NADBank GM Beckham estimates ~44,000 acre-feet conserved, enough for 300,000 more residents' last checked 2026-12-14, needs re-check within 3 days of 2026-12-18
+FAIL k3: ''estimates' / 'could save' / 'he says'' last checked 2026-12-14, needs re-check within 3 days of 2026-12-18
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  k2: capacity ['up to']
+  k2: time-word ['Now']

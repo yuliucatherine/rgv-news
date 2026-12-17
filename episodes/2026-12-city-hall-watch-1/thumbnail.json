@@ -1,0 +1,10 @@
+{
+ "photo": "demo/ep25/thumb_bg.jpg",
+ "crop": [0, 0, 1920, 1080],
+ "chip": "CITY HALL WATCH",
+ "kicker": "CITY HALLS DECIDED",
+ "number": "$25M",
+ "headline": ["HARLINGEN STREET PLAN", "+ NEW MAYORS"],
+ "sub": "Harlingen, Brownsville, Mission and Los Fresnos: what was decided and who pays.",
+ "pad_color": [25, 36, 56]
+}

@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -97.49646,
+  25.89948
+ ],
+ "out": "demo/ep25/v_closeup_bro_elizabeth_tt.mp4",
+ "start_m": 6000,
+ "end_m": 800,
+ "pin": "Elizabeth St, Brownsville",
+ "roads": "zip://data/geo/tl_2023_48061_roads.zip",
+ "drift_deg": -4,
+ "grade": "day"
+}

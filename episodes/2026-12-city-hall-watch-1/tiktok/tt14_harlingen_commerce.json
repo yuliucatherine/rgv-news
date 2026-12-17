@@ -1,0 +1,78 @@
+{
+ "timeline": "episodes/2026-12-city-hall-watch-1/timeline.json",
+ "blocks": [
+  {
+   "narr": "t01",
+   "visuals": [
+    {
+     "video": "demo/ep25/v_closeup_harlingen_commerce_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Commerce Street, Harlingen",
+      "big": "~$25M",
+      "lines": [
+       "federal + state money",
+       "city share: about 2%"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Phase 1 start hoped",
+      "big": "Oct 2027",
+      "lines": [
+       "18 to 24 months of work",
+       "E Buchanan St to 77"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt14_harlingen_commerce.mp4",
+ "hook": [
+  "HARLINGEN'S $25M",
+  "COMMERCE ST PLAN"
+ ],
+ "series": "VALLEY WATCH #13",
+ "credit": "Source: KRGV (Dec 5, 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection area, not a building)",
+ "music": {
+  "track": "assets/music/Rising_Tide.mp3",
+  "offset": 75
+ },
+ "question": "Would the construction keep you away?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

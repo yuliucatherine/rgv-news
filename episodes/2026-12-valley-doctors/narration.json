@@ -130,5 +130,23 @@
   "script_id": "W1",
   "chunk": "watch",
   "text": "We'll watch next March's Match Day, the McAllen center's opening date, and A&M's third building. Follow RGV News for the next one."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt15_mcallen_center",
+  "text": "McAllen broke ground on a medical training center backed by fifteen million dollars in state money. We still haven't found an opening date."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt15_mcallen_center",
+  "text": "The University of Houston and DHR Health plan a four-story center on East Dove Avenue, with classrooms, simulation space and research labs."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt15_mcallen_center",
+  "text": "The partners say it will train doctors here at home. Would more local training keep doctors in the Valley? Follow for what happens next."
  }
 ]

@@ -429,5 +429,60 @@
   "palette": "navy",
   "episode": "2026-12-valley-paychecks",
   "config": "shots/ep24/locator.json"
+ },
+ "demo/ep25/v_closeup_harlingen_commerce.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_harlingen_commerce.json"
+ },
+ "demo/ep25/v_closeup_bro_airport.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_bro_airport.json"
+ },
+ "demo/ep25/v_closeup_bro_elizabeth.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_bro_elizabeth.json"
+ },
+ "demo/ep25/v_closeup_mission_conway.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_mission_conway.json"
+ },
+ "demo/ep25/v_closeup_losfresnos.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_losfresnos.json"
+ },
+ "demo/ep25/v_closeup_harlingen_commerce_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_harlingen_commerce_tt.json"
+ },
+ "demo/ep25/v_closeup_bro_elizabeth_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-city-hall-watch-1",
+  "config": "shots/ep25/closeup_bro_elizabeth_tt.json"
+ },
+ "assets/photos/ep25/ground/g_old_courthouse.jpg": {
+  "framing": "ground",
+  "style": "commons_photo",
+  "episode": "2026-12-city-hall-watch-1",
+  "credit": "25or6to4, CC BY-SA 3.0"
  }
 }

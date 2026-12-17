@@ -1,0 +1,77 @@
+{
+ "timeline": "episodes/2026-12-valley-doctors/timeline.json",
+ "blocks": [
+  {
+   "narr": "t01",
+   "visuals": [
+    {
+     "video": "demo/ep23/v_closeup_dove_mccoll_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UH + DHR Health center, McAllen",
+      "big": "4 stories",
+      "lines": [
+       "classrooms, simulation, research labs",
+       "broke ground April 2026"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "State money for the center",
+      "big": "$15M",
+      "lines": [
+       "opening date: not announced"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt15_mcallen_center.mp4",
+ "hook": [
+  "McALLEN'S $15M",
+  "DOCTOR TRAINING CENTER"
+ ],
+ "series": "VALLEY WATCH #14",
+ "credit": "Sources: University of Houston (Apr 23, 2026); KRGV \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection, not a building)",
+ "music": {
+  "track": "assets/music/Inspired.mp3",
+  "offset": 60
+ },
+ "question": "Would local training keep doctors here?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

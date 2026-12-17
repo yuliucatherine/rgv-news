@@ -205,3 +205,12 @@
 - Ep24 (Dec 18, not education): Valley paychecks vs. costs (BLS Q2 2026 county wages, AAA fuel, Texas A&M home sales). 19 lines recorded, 3 close-ups (San Benito, Mercedes, McAllen) + Cameron locator, no Commons photo (searches timed out), built 3.3 min, QC'd, gate PASS, on R2, scheduled 17:00 (470481645) + story (470509911). Shorts task trig_0132bhi6qKGUfMN4QyESvNrp.
 - Fixes: make_ep23_shorts.py / make_ep24_shorts.py were writing publish/ep22_shorts.json (copied builder); fixed; stale ep22_shorts.json removed (the Ep22 task regenerates it). accuracy_gate knows Mercedes/La Joya/Palmview/Penitas (Hidalgo); audit/flyover_labels.json has the Ep24 close-ups.
 - Comments skipped: vidIQ has no YouTube channel linked.
+
+## Dec 16 daily check (19:43 CT)
+- No failed posts found. Gates PASS for everything in the next 48 h (tt12, s185, s187, s183, s191, Ep23, tt13, s194, Ep24). Fresh checks Dec 16: SpaceX air permit challenge (no TCEQ ruling found), ZERLUMA Mission (no tax break deal found).
+- Owner's new beat (Dec 16): CITY HALL WATCH. Register publish/civic_watch.md, runbook section, weekly Monday sweep in this task.
+- Ep25 = CITY HALL WATCH #1 (Dec 19): Harlingen ~$25M Commerce St (KRGV Dec 5), Brownsville drainage fee (RGVBJ Oct 7/Nov 3; rates pending), Cameron County $600K ARPA + $600K donor for Driscoll (RGVBJ Dec 2, KRGV Dec 6), Dec 12 runoffs (unofficial), Brownsville airport overlay tabled Dec 8 (TBB Dec 9). 22 lines + 9 TikTok lines recorded (James, eleven_v4, one take each). 5 new close-ups (TIGER-verified) + Old Cameron County Courthouse photo. Built 4.6 min, QC'd (airport block re-cut with a card: clip too short), gate PASS, on R2, scheduled 17:00 (472170496) + story st19 (472170834). Shorts s206-s211 rendered + covers on R2; Shorts task trig_0148JaVnw3ywSwHDhuCmTiKQ (Dec 19 17:30).
+- McAllen golf course (owner's example): design/location verified; cost, borrowing and the Dec 14 contract appear only in AI meeting summaries; mcallen.net is blocked here. Held for the next City Hall Watch.
+- TikTok: #13 tt14 Harlingen Commerce St (Dec 17 22:20, 472171823); #14 tt15 UH+DHR McAllen center (Dec 18 18:20, 472148991); #15 tt16 Brownsville drainage fee (Dec 18 22:20, 472201055). VARIETY_OK.
+- Slot fills: none. s163 (hook "just approved", now 2 weeks old) and s180 ("$164M lined up" vs NADBank board approval) held. Dec 18 10:20/14:20/16:20 handed to the Ep23 Shorts task (prompt updated; s197 not before Dec 20 22:20).
+- Comments skipped: vidIQ has no YouTube channel linked.
