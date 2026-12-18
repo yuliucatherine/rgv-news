@@ -1,4 +1,6 @@
-ACCURACY GATE episodes/2026-12-valley-paychecks  post date 2026-12-19  PASS
+ACCURACY GATE episodes/2026-12-valley-paychecks  post date 2026-12-20  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  b1: superlative ['lowest']
+  b2: time-word ['now']
