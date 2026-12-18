@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -98.1954,
+  26.25041
+ ],
+ "out": "demo/ep26/v_closeup_edinburg_jackson.mp4",
+ "start_m": 6000,
+ "end_m": 850,
+ "pin": "N Jackson Rd at W Owassa Rd, Edinburg",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "drift_deg": 4,
+ "grade": "dusk"
+}

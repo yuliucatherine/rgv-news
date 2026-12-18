@@ -148,3 +148,12 @@ The Shorts task (Dec 19 17:30) schedules 3-4 of s206-s211. Claims checked Dec 16
 # Dec 17 (Ep23 Shorts task): Ep23 live https://www.youtube.com/watch?v=LPECBJYXGTw. Scheduled s195 Dec 17 18:20 (FB/IG/YT), s198 Dec 18 10:20 (FB/YT), s196 Dec 19 10:20 (FB/YT); ids in ep23_shorts_scheduled.txt. b and d claim rows re-checked Dec 17.
 - Ep23 queued: s197_mcallen_center (not before Dec 20 22:20; TikTok tt15 Dec 18 18:20 tells the same story); s199_dhr_residents (Harlingen close-up: not before Dec 21 10:20, 2 days after s196); s200_what_it_means (McAllen street photo: not before Dec 20 10:20, 2 days after s198; never TikTok). Re-check k/e/m rows before posting.
 - Dec 17 22:20 regular Short slot (FB/IG/YT) left open: two Ep23 health Shorts back to back fail variety, and no other queued Short passes for tonight.
+## Dec 17 daily check
+- s189_what_it_means (Ep21): m rows re-checked Dec 17 (optometry still in accreditation; dorm early 2027). Caption now credits "County map" (builder fix). Classifies health_jobs: needs a non-health Short between it and other health Shorts. Earliest Dec 20.
+- s190_valley_drop (Ep22): gate PASS for Dec 19 but shares the school-bus photo with s194 (Dec 18 12:20): not before Dec 20 12:20.
+- Dec 18 14:20/16:20 and Dec 19 12:20-16:20 left open: no queued Short passes both the variety and 2-day photo rules for them.
+## Ep26 (care and college close to home) Shorts, built Dec 17 (R2 shorts/2026-12-17 + covers; builder publish/make_ep26_shorts.py <url> <slots> 2026-12-17)
+The Shorts task (Dec 20 17:30) schedules 3-4 of s212-s216. Claims checked Dec 17 (valid through Dec 20).
+- s215 early college: TikTok tt18 (Dec 19 22:20) tells the same story over a Pharr close-up variant: s215 not before Dec 21 22:20.
+- s212 and s216 share the BSW Buda photo; s215 and s216 share the Pharr close-up: 2+ days apart.
+- s216 talks to investors/landlords: never TikTok.

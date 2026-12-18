@@ -112,5 +112,23 @@
   "script_id": "W1",
   "chunk": "watch",
   "text": "We'll watch November home sales, fuel prices into the new year, and the next federal wage report. Follow RGV News for the next one."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt17_cameron_wages",
+  "text": "Cameron County paychecks grew faster than in any other big Texas county over the past year. The catch: they're still more than five hundred dollars a week behind the nation."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt17_cameron_wages",
+  "text": "The average weekly wage reached nine hundred seventy-three dollars, up almost eleven percent in a year, federal labor data show. The U.S. average is fifteen hundred."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt17_cameron_wages",
+  "text": "An average can rise when lower-paying jobs disappear, not just from raises. Did your pay go up? Follow for what happens next."
  }
 ]

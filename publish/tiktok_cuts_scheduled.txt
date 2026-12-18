@@ -16,3 +16,5 @@ tt13_mission_plant 2026-12-17 18:20 TikTok VALLEY WATCH #12 id 470469214 uuid -3
 VALLEY WATCH #14 tt15_mcallen_center 2026-12-18T18:20 tiktok id=472148991 (Dec 16 daily check)
 VALLEY WATCH #13 tt14_harlingen_commerce 2026-12-17T22:20 tiktok id=472171823 (Dec 16 daily check)
 VALLEY WATCH #15 tt16_brownsville_drainage 2026-12-18T22:20 tiktok id=472201055 (Dec 16 daily check; card label re-rendered 'per Nov 3 report')
+VALLEY WATCH #16 tt17_cameron_wages 2026-12-19T18:20 tiktok id=473821014 (Dec 17 daily check)
+VALLEY WATCH #17 tt18_early_college 2026-12-19T22:20 tiktok id=473829150 (Dec 17 daily check)

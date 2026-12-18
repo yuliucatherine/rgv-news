@@ -1,13 +1,4 @@
-ACCURACY GATE episodes/2026-12-valley-paychecks  post date 2026-12-18  PASS
+ACCURACY GATE episodes/2026-12-valley-paychecks  post date 2026-12-19  PASS
 
-WARN visual: style 'locator_pins (navy)' also used in 2026-12-rgv-schools; pick another for variety
-WARN block 19 m1: line is about ['Cameron'], this picture is ['Hidalgo']: v_closeup_mcallen_nolana.mp4
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  c01: time-word ['now']
-  a2: superlative ['biggest']
-  a3: superlative ['only']
-  b1: superlative ['lowest']
-  b2: time-word ['now']
-  h3: time-word ['this month']
-  m1: superlative ['lowest']

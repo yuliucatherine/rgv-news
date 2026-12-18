@@ -24,3 +24,5 @@
 | E6 | Water reuse/reclamation in Hidalgo County | Project could produce up to 18M gallons a day | Texas Border Business | LEAD |
 | E7 | Ecotourism value (birding, SPI, refuges) | No recent economic-impact study found Dec 17; look for one before using | - | LEAD |
 | E8 | Air permits and data-center power (SpaceX) | Covered as news in tt12; economics angle only with sourced cost figures, after Dec 25 | RGVBJ (Dec 11, 2026) | HOLD to Dec 26+ |
+| E9 | Brownsville landfill methane into money | City "lays groundwork to turn landfill methane into money" (lead found Dec 17; read before use) | RGV Business Journal (Dec 3, 2026) | LEAD |
+| E10 | SpaceX bought Rio Grande water rights | Water-rights purchase; economics of water markets (SpaceX: neutral, after Dec 25) | RGV Business Journal (Oct 2, 2026) | HOLD to Dec 26+ |

@@ -1,0 +1,21 @@
+{
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "center": [
+  -98.18082,
+  26.21164
+ ],
+ "out": "demo/ep26/v_closeup_pharr_cage.mp4",
+ "start_m": 6000,
+ "end_m": 850,
+ "pin": "N Cage Blvd at E Ferguson Ave, Pharr",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "drift_deg": 5,
+ "grade": "mono"
+}

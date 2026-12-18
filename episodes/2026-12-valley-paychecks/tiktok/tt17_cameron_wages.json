@@ -1,0 +1,76 @@
+{
+ "timeline": "episodes/2026-12-valley-paychecks/timeline.json",
+ "blocks": [
+  {
+   "narr": "t01",
+   "visuals": [
+    {
+     "video": "demo/ep24/v_closeup_portisabel_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Cameron County avg weekly wage, Q2 2026",
+      "big": "$973",
+      "lines": [
+       "+10.9% in a year; U.S. $1,500"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Behind the U.S. average, per week",
+      "big": "~$527",
+      "lines": [
+       "averages can rise as low-pay jobs disappear"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt17_cameron_wages.mp4",
+ "hook": [
+  "CAMERON COUNTY PAY",
+  "+10.9%, STILL BEHIND"
+ ],
+ "series": "VALLEY WATCH #16",
+ "credit": "Source: U.S. Bureau of Labor Statistics, Q2 2026 (Dec 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (Port Isabel; pin marks an intersection)",
+ "music": {
+  "track": "assets/music/Rising_Tide.mp3",
+  "offset": 40
+ },
+ "question": "Did your pay go up this year?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

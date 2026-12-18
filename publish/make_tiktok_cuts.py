@@ -90,6 +90,16 @@ CUTS = [
   "Is a fee based on paved area fair? Tell us below.",
   "Sources: RGV Business Journal (Oct 7 and Nov 3, 2026).", "Deliberate Thought",
   "#Brownsville #CityHall #Drainage #RioGrandeValley #Texas"),
+ ("tt17_cameron_wages", "2026-12-19T18:20:00", "Cameron County paychecks grew fastest among big Texas counties. Still $527 a week behind the U.S.",
+  "Cameron County's average weekly wage rose 10.9% in a year, to $973 in the second quarter of 2026, the largest gain among Texas's large counties, federal labor data show. It still trails the U.S. average of $1,500 by about $527 a week, and an average can rise when lower-paying jobs disappear, not only from raises.",
+  "Did your pay go up this year? Tell us below.",
+  "Source: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026).", "Rising Tide",
+  "#CameronCounty #Wages #Jobs #RioGrandeValley #Texas"),
+ ("tt18_early_college", "2026-12-19T22:20:00", "227 Pharr high schoolers are up for college degrees and certificates this fall",
+  "PSJA ISD says 227 of its high school students are candidates for associate degrees and certificates this fall, up from 174 a year earlier. State data the district cites show 18% of its 2025 graduates earned an associate degree, versus 3% statewide. The district says families saved more than $96 million in tuition since 2013 but hasn't published its math.",
+  "Would your kid do early college? Tell us below.",
+  "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR.", "Deliberate Thought",
+  "#Pharr #EarlyCollege #Schools #RioGrandeValley #Texas"),
 ]
 out = []
 NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant"}   # Dec 14: photo + cards only

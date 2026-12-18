@@ -48,13 +48,13 @@ Neutral: university figures attributed to UTRGV; plans called plans; dates "expe
 | x2 | 'in November' | time-word | as above | 2026-12-12 |
 | x3 | UTRGV assistant professor Sarah Maestas: evaluate handheld thermal imagery units first, then drone-mounted thermal cameras | fact | TPR / KEDT, Nov 5, 2026 (via search quotes) | 2026-12-12 |
 | x3 | 'The plan ... start with ... then move to' | forecast | as above | 2026-12-12 |
-| m1 | 36,466 first-day students; 550 new campus beds expected in 2027 | fact | as e1, d1, d3 | 2026-12-12 |
-| m1 | 'in 2027' | forecast | as d3 | 2026-12-12 |
-| m2 | Analysis: even at 1,360 on-campus beds (reported), most of 36,466 students live off campus or commute (1,360 is under 4% of 36,466) | opinion | as d3, e1 (arithmetic) | 2026-12-12 |
-| m2 | 'will still' | forecast | as above | 2026-12-12 |
-| m3 | Analysis: more Valley-trained specialists over time; optometry still needs accreditation | opinion | as g1-g3, v1-v3 | 2026-12-12 |
-| m3 | 'could mean' / 'still needs' | status-word | as g3 | 2026-12-12 |
-| m4 | Analysis: seven consecutive first-day records = steady demand; watch dates (opinion, no prediction) | opinion | as e1 | 2026-12-12 |
+| m1 | 36,466 first-day students; 550 new campus beds expected in 2027 | fact | as e1, d1, d3 | 2026-12-17 |
+| m1 | 'in 2027' | forecast | as d3 | 2026-12-17 |
+| m2 | Analysis: even at 1,360 on-campus beds (reported), most of 36,466 students live off campus or commute (1,360 is under 4% of 36,466) | opinion | as d3, e1 (arithmetic) | 2026-12-17 |
+| m2 | 'will still' | forecast | as above | 2026-12-17 |
+| m3 | Analysis: more Valley-trained specialists over time; optometry still needs accreditation | opinion | as g1-g3, v1-v3 | 2026-12-17 |
+| m3 | 'could mean' / 'still needs' | status-word | as g3 | 2026-12-17 |
+| m4 | Analysis: seven consecutive first-day records = steady demand; watch dates (opinion, no prediction) | opinion | as e1 | 2026-12-17 |
 | w1 | Pending items: official fall count, optometry accreditation decision, Edinburg dorm opening | status-word | as e3, g3, d3 | 2026-12-12 |
 | t01 | 36,466 students on fall 2026's first day, a record; next dorm adds 550 beds | fact | as e1, d1 | 2026-12-12 |
 | t01 | 'opened this fall' / 'next dorm' | time-word | as above | 2026-12-12 |
@@ -77,3 +77,4 @@ Neutral: university figures attributed to UTRGV; plans called plans; dates "expe
 Re-check Dec 15, 2026 (Ep21 Shorts task; searches): optometry school still pending accreditation (ACOE Stage One; first class targeted fall 2027); residence hall: regents agenda Feb 2027, TDLR filing 12/1/2026, no later schedule change found ('early 2027, reports said' stands); no official fall 2026 census count found. d/g/e rows re-dated.
 
 Re-check Dec 15, 2026 (daily check): searches found no start date for UT Health RGV specialists at Harlingen VA facilities; v rows re-dated.
+Re-checked Dec 17 (daily check): UTRGV optometry school still in the accreditation process (Stage One; launch fall 2027 pending accreditation, The Rider); dorm completion early 2027 unchanged (checked Dec 15). m rows re-dated.

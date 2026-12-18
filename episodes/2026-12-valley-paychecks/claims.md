@@ -39,3 +39,10 @@ Researched Dec 15 (see research.md). Chunked episode. Neutral: averages called a
 | w1 | Watch list | opinion | n/a | 2026-12-15 |
 | hook:s201_cameron_wages | BLS Q2 2026 Texas release: Cameron +10.9%, largest over-the-year increase among large Texas counties -> 'fastest-growing paychecks in Texas' says no more than the source (large counties) | headline-ok | BLS (Dec 9, 2026); RGV Business Journal (Dec 9, 2026) | 2026-12-15 |
 | hook:s202_hidalgo_wages | BLS Q2 2026 Texas release: "average weekly wages ranged from $1,958 in Travis to $873 in Hidalgo" among the large counties -> 'Hidalgo ... $873, the lowest among big Texas counties' says no more than the source | headline-ok | BLS (Dec 9, 2026), via search quotes | 2026-12-15 |
+| t01 | as a1/a2 (Cameron +10.9%, largest gain among large Texas counties; trails U.S. $1,500 by ~$527/wk) | fact | BLS QCEW Q2 2026 (Texas release Dec 9, 2026); RGVBJ (Dec 9, 2026); re-checked by search Dec 17, 2026 | 2026-12-17 |
+| t01 | 'faster than in any other big Texas county' | superlative | as above | 2026-12-17 |
+| t01 | 'over the past year' / 'still' | time-word | as above | 2026-12-17 |
+| t02 | $973 avg weekly wage, +10.9% (Q2 2025 to Q2 2026); U.S. $1,500 | fact | BLS QCEW Q2 2026 | 2026-12-17 |
+| t02 | 'in a year' | time-word | BLS QCEW Q2 2026 | 2026-12-17 |
+| t03 | averages can rise from job-mix changes (as a3); question | fact | BLS QCEW methodology (average of all covered wages) | 2026-12-17 |
+| hook:tt17_cameron_wages | BLS (Dec 2026): Cameron had the largest gain among large Texas counties (+10.9%) and $973 vs U.S. $1,500 -> 'Cameron paychecks grew fastest in Texas. Still $527 a week behind' says no more than the source | headline-ok | BLS QCEW Q2 2026; RGVBJ, Dec 9, 2026 | 2026-12-17 |

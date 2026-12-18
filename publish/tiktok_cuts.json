@@ -543,6 +543,74 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt17_cameron_wages",
+   "date": "2026-12-19T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt17_cameron_wages.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-19T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Cameron County paychecks grew fastest among big Texas counties. Still $527 a week behind the U.S.\n\nAI narrator voice. Every number is sourced below.\n\nCameron County's average weekly wage rose 10.9% in a year, to $973 in the second quarter of 2026, the largest gain among Texas's large counties, federal labor data show. It still trails the U.S. average of $1,500 by about $527 a week, and an average can rise when lower-paying jobs disappear, not only from raises.\n\nDid your pay go up this year? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: U.S. Bureau of Labor Statistics, County Employment and Wages, Q2 2026 (Dec 2026). Close-up maps over USGS imagery with Census street names. Music: \"Rising Tide\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#CameronCounty #Wages #Jobs #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Cameron County paychecks grew fastest among big Texas counties. Still $527 a week behind the U.S.",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt18_early_college",
+   "date": "2026-12-19T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt18_early_college.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-19T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "227 Pharr high schoolers are up for college degrees and certificates this fall\n\nAI narrator voice. Every number is sourced below.\n\nPSJA ISD says 227 of its high school students are candidates for associate degrees and certificates this fall, up from 174 a year earlier. State data the district cites show 18% of its 2025 graduates earned an associate degree, versus 3% statewide. The district says families saved more than $96 million in tuition since 2013 but hasn't published its math.\n\nWould your kid do early college? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR. Close-up maps over USGS imagery with Census street names. Music: \"Deliberate Thought\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Pharr #EarlyCollege #Schools #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "227 Pharr high schoolers are up for college degrees and certificates this fall",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

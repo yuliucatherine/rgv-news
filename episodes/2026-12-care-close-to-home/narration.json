@@ -1,0 +1,134 @@
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "A new specialty hospital is planned for the Valley, an Edinburg hospital says it did the Valley's first epilepsy brain implant, and two hundred twenty-seven Pharr high schoolers are up for college degrees."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's what's changing in care and college close to home, what's still unknown, and what it means for you."
+ },
+ {
+  "id": "h1",
+  "script_id": "H1",
+  "chunk": "s212_specialty_hospital",
+  "text": "UTRGV and Baylor Scott and White plan a specialty hospital in the Valley. They haven't said where, what it will cost, or when it would open."
+ },
+ {
+  "id": "h2",
+  "script_id": "H2",
+  "chunk": "s212_specialty_hospital",
+  "text": "On December eleventh, the UT System regents approved a formal partnership to develop an academic health campus with a specialty hospital and a medical office building. Baylor Scott and White is described as the largest not-for-profit health system in Texas."
+ },
+ {
+  "id": "h3",
+  "script_id": "H3",
+  "chunk": "s212_specialty_hospital",
+  "text": "The partners say they'll choose the services and training programs together. The plan is in its early stages and still needs other approvals."
+ },
+ {
+  "id": "e1",
+  "script_id": "E1",
+  "chunk": "s213_epilepsy_first",
+  "text": "Valley patients with epilepsy that drugs can't control used to travel to Houston or San Antonio for deep brain stimulation. DHR Health in Edinburg says it has now done the Valley's first."
+ },
+ {
+  "id": "e2",
+  "script_id": "E2",
+  "chunk": "s213_epilepsy_first",
+  "text": "Deep brain stimulation uses a surgically implanted device that stimulates part of the brain. DHR says it's an option for some adults whose seizures continue despite medication and who can't have surgery to remove the area where seizures start."
+ },
+ {
+  "id": "e3",
+  "script_id": "E3",
+  "chunk": "s213_epilepsy_first",
+  "text": "The hospital hasn't said how many patients it can treat or what it costs. If you think you qualify, ask your neurologist and your insurer."
+ },
+ {
+  "id": "f1",
+  "script_id": "F1",
+  "chunk": "s214_free_clinic",
+  "text": "Uninsured women in the Valley can get free breast exams and birth control from a mobile clinic. Its next stop is January thirteenth in Donna."
+ },
+ {
+  "id": "f2",
+  "script_id": "F2",
+  "chunk": "s214_free_clinic",
+  "text": "UT Health R G V's Healthy Mujeres unit sees about fifteen patients a stop. The January thirteenth clinic is at the Valverde Flea Market on West Business eighty-three in Donna."
+ },
+ {
+  "id": "f3",
+  "script_id": "F3",
+  "chunk": "s214_free_clinic",
+  "text": "Appointments are encouraged and walk-ins are welcome. The booking number KRGV published is on screen."
+ },
+ {
+  "id": "k1",
+  "script_id": "K1",
+  "chunk": "s215_early_college",
+  "text": "In Pharr, two hundred twenty-seven high school students are up for college degrees and certificates this fall, up about thirty percent from a year ago."
+ },
+ {
+  "id": "k2",
+  "script_id": "K2",
+  "chunk": "s215_early_college",
+  "text": "PSJA I S D says one hundred twenty-four of them are associate degree candidates. State data the district cites show eighteen percent of its 2025 graduates earned an associate degree, compared with seven percent across the region and three percent statewide."
+ },
+ {
+  "id": "k3",
+  "script_id": "K3",
+  "chunk": "s215_early_college",
+  "text": "The district says families have saved more than ninety-six million dollars in tuition since 2013 through its South Texas College partnership. It hasn't published how it calculated that."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s216_what_it_means",
+  "text": "A hospital plan, a first-in-the-Valley treatment, a free clinic and college credit in high school. Here's what it means for you."
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s216_what_it_means",
+  "text": "Patients: more care may be closer to home, but check that your insurance covers a new procedure before you plan on it."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s216_what_it_means",
+  "text": "Parents: early college can cut tuition costs. Ask your district which programs your child can join, and when to sign up."
+ },
+ {
+  "id": "m4",
+  "script_id": "M4",
+  "chunk": "s216_what_it_means",
+  "text": "Investors and landlords: a new hospital campus could bring jobs and housing demand wherever it's built, but there's no site yet."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "watch",
+  "text": "We'll watch for the hospital's location, the January clinic in Donna, and next spring's early college numbers. Follow RGV News."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt18_early_college",
+  "text": "Some Pharr students are earning college degrees while they're still in high school. This fall, two hundred twenty-seven are up for one."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt18_early_college",
+  "text": "That's up about thirty percent from last year, PSJA I S D says. In 2025, eighteen percent of its graduates had an associate degree, versus three percent statewide."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt18_early_college",
+  "text": "The district says families saved ninety-six million dollars in tuition since 2013, but it hasn't shown the math. Would your kid do it? Follow for what happens next."
+ }
+]

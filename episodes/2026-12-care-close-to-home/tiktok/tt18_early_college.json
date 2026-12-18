@@ -1,0 +1,76 @@
+{
+ "timeline": "episodes/2026-12-care-close-to-home/timeline.json",
+ "blocks": [
+  {
+   "narr": "t01",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_pharr_cage_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "PSJA grads with an associate degree, 2025",
+      "big": "18%",
+      "lines": [
+       "Texas: 3%"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "PSJA's tuition-savings claim (no math shown)",
+      "big": "$96M",
+      "lines": [
+       "since 2013"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt18_early_college.mp4",
+ "hook": [
+  "PHARR TEENS EARNING",
+  "COLLEGE DEGREES"
+ ],
+ "series": "VALLEY WATCH #17",
+ "credit": "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection area, not a school)",
+ "music": {
+  "track": "assets/music/Deliberate_Thought.mp3",
+  "offset": 80
+ },
+ "question": "Would your kid do early college?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

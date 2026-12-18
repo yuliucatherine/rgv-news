@@ -1,0 +1,556 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep26/episode26.mp4",
+ "audio_dir": "episodes/2026-12-care-close-to-home/audio",
+ "narration_json": "episodes/2026-12-care-close-to-home/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 0,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 1,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 2,
+    "offset": 45
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 3,
+    "offset": 60
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 4,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/I_Can_Feel_it_Coming.mp3",
+    "chapter": 5,
+    "offset": 30
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_edinburg_jackson.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: care and college closer to home",
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "CARE AND COLLEGE CLOSE TO HOME",
+      "items": [
+       "A specialty hospital plan",
+       "Valley's first epilepsy implant (DHR says)",
+       "Free clinic for uninsured women",
+       "College degrees in high school"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Texas Border Business",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "A SPECIALTY HOSPITAL PLAN",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: UTRGV and Baylor Scott & White's hospital plan",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "h1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep26/ground/g_bsw_buda.jpg",
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Baylor Scott & White Medical Center, Buda, Texas (not the Valley site) · Photo: Larry D. Moore, CC BY 4.0",
+   "credit_y": 1000
+  },
+  {
+   "narr": "h2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "UT System regents approved the partnership",
+      "big": "Dec 11",
+      "lines": [
+       "academic campus: specialty hospital",
+       "+ medical office building"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 12, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "h3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "NOT ANNOUNCED YET",
+      "items": [
+       "Site",
+       "Cost",
+       "Number of beds",
+       "Opening date"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 12, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "EPILEPSY CARE IN EDINBURG",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: The Valley's first epilepsy brain implant, DHR says",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "e1",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_edinburg_jackson.mp4",
+     "ss": 5.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Deep brain stimulation for epilepsy",
+      "big": "1st in Valley",
+      "lines": [
+       "DHR Health's claim; patients went to",
+       "Houston or San Antonio before"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 13, 2026), citing DHR Health",
+   "credit_y": 1000
+  },
+  {
+   "narr": "e3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "NOT STATED",
+      "items": [
+       "How many patients",
+       "Cost",
+       "Ask your neurologist and insurer"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: RGV Business Journal (Dec 13, 2026), citing DHR Health",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "A FREE CLINIC FOR WOMEN",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: A free mobile clinic for uninsured women",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "f1",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_donna_salinas.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Next Healthy Mujeres stop, Donna",
+      "big": "Jan 13",
+      "lines": [
+       "Valverde Flea Market, 935 W. Business 83",
+       "about 15 patients a stop"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 12, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "f3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Healthy Mujeres booking (walk-ins welcome)",
+      "big": "833-887-4863",
+      "lines": [
+       "UT Health RGV mobile clinic"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 12, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "COLLEGE DEGREES IN HIGH SCHOOL",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Pharr high schoolers earning college degrees",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "k1",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_pharr_cage.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "2025 GRADUATES WITH AN ASSOCIATE DEGREE",
+      "rows": [
+       [
+        "PSJA ISD",
+        18,
+        "18%"
+       ],
+       [
+        "Region",
+        7,
+        "7%"
+       ],
+       [
+        "Texas",
+        3,
+        "3%"
+       ]
+      ],
+      "accent": "blue",
+      "note": "State accountability data cited by PSJA ISD"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR",
+   "credit_y": 1000
+  },
+  {
+   "narr": "k3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "PSJA's tuition-savings claim since 2013",
+      "big": "$96M+",
+      "lines": [
+       "district figure; method not published"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: What it means for patients, parents and investors",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_pharr_cage.mp4",
+     "ss": 8.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU'RE A PATIENT",
+      "items": [
+       "Care may be closer to home",
+       "Check insurance coverage first"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Texas Border Business",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU'RE A PARENT",
+      "items": [
+       "Early college can cut tuition",
+       "Ask your district how to sign up"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m4",
+   "visuals": [
+    {
+     "image": "assets/photos/ep26/ground/g_bsw_buda.jpg",
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Baylor Scott & White Medical Center, Buda, Texas (not the Valley site) · Photo: Larry D. Moore, CC BY 4.0",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Hospital site",
+       "Jan 13 clinic in Donna",
+       "Spring early college numbers"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: RGV Business Journal; KRGV; Texas Border Business",
+   "credit_y": 1000
+  }
+ ]
+}

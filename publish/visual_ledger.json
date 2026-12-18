@@ -484,5 +484,46 @@
   "style": "commons_photo",
   "episode": "2026-12-city-hall-watch-1",
   "credit": "25or6to4, CC BY-SA 3.0"
+ },
+ "demo/ep26/v_closeup_edinburg_jackson.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-care-close-to-home",
+  "config": "shots/ep26/closeup_edinburg_jackson.json"
+ },
+ "demo/ep26/v_closeup_donna_salinas.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-care-close-to-home",
+  "config": "shots/ep26/closeup_donna_salinas.json"
+ },
+ "demo/ep26/v_closeup_pharr_cage.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-care-close-to-home",
+  "config": "shots/ep26/closeup_pharr_cage.json"
+ },
+ "demo/ep26/v_closeup_pharr_cage_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-care-close-to-home",
+  "config": "shots/ep26/closeup_pharr_cage_tt.json"
+ },
+ "demo/ep24/v_closeup_portisabel_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-valley-paychecks",
+  "config": "shots/ep24/closeup_portisabel_tt.json"
+ },
+ "assets/photos/ep26/ground/g_bsw_buda.jpg": {
+  "framing": "ground",
+  "style": "commons_photo",
+  "episode": "2026-12-care-close-to-home",
+  "credit": "Larry D. Moore, CC BY 4.0"
  }
 }

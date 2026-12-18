@@ -1,0 +1,10 @@
+{
+ "photo": "demo/ep26/thumb_bg.jpg",
+ "crop": [0, 0, 1920, 1080],
+ "chip": "VALLEY BRIEF",
+ "kicker": "CARE AND COLLEGE",
+ "number": "227",
+ "headline": ["PHARR TEENS UP FOR", "COLLEGE DEGREES"],
+ "sub": "Plus a hospital plan, epilepsy care in Edinburg and a free clinic.",
+ "pad_color": [25, 36, 56]
+}

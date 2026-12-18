@@ -223,3 +223,12 @@ Metricool TKPO metrics pulled Dec 17 (full-watch rate and avg watch time came ba
 - Weak: private-school accounts 147 (1 day old), VA specialists 261, canals 350, desal YOU ASKED 367.
 - Total reach: about 2,400 TikTok views a day (Dec 11-15) vs about 3,900 a day Dec 2-10, because we post 2 a day instead of ~3.4.
 - Recommendation: keep the format, adjust topic choice toward things families feel directly (school closures, utility bills, city tax decisions); avoid slow program explainers and YOU ASKED replies without a clear answer.
+
+## Dec 17 daily check (19:43 CT)
+- Gates PASS for everything in the next 48 h (tt14, s198, s194, Ep24, tt15, tt16, s196, Ep25). Fresh checks Dec 17: Brownsville drainage rates still pending; runoff results still unofficial; BLS county wages unchanged.
+- TikTok: VALLEY WATCH #16 tt17 Cameron wages (Dec 19 18:20, 473821014; new Port Isabel close-up variant); #17 tt18 Pharr early college (Dec 19 22:20, 473829150).
+- Slot fills: none possible. s190 shares the school-bus photo with s194 (Dec 18) -> Dec 20+; s189 re-checked (m rows) but classifies health_jobs next to s196 -> Dec 20+; caption bug fixed (s189 shows a county map, not close-ups). Dec 18 14:20/16:20 and Dec 19 12:20-16:20 stay open.
+- Found: my Dec 16 hand-made variety dumps lacked REEL/short fields, so variety.py had skipped regular Shorts; re-run with proper fields on Dec 17 (VARIETY_OK for Ep23 picks). Daily task prompt now warns about this.
+- Ep26 (Dec 20, education/health): care and college closer to home. 19 lines + 3 TikTok lines (+3 for Ep24 tt17) recorded (James, one take each), 3 close-ups (Edinburg, Donna, Pharr) + BSW Buda photo (not the Valley site), built 3.3 min, QC'd (thumbnail sub-line fixed), gate PASS, on R2, scheduled 17:00 (473837484) + story st20 (473837837). Shorts task trig_016MFkBSvUfd4NB9spwMaivB (Dec 20 17:30).
+- Env-econ register: added E9 (Brownsville landfill methane, RGVBJ Dec 3) and E10 (SpaceX water rights, hold).
+- Comments skipped: vidIQ has no YouTube channel linked.
