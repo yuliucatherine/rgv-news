@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.97474,
+  26.17125
+ ],
+ "pin": "N Airport Dr at E Pike Blvd, Weslaco",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "grade": "day",
+ "drift_deg": 4,
+ "start_m": 6000,
+ "end_m": 1000,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "out": "demo/ep27/v_closeup_weslaco_airport.mp4"
+}

@@ -43,4 +43,5 @@ allowed news domains above; then look for agenda previews ("set to consider", "w
 | C10 | Harlingen City Commission | Drafting a data center ordinance (SUP for 25 MW+, no potable-water cooling; first reading Jan 2027) | | Valley Morning Star via Yahoo | LEAD (see Ep25 note in episode_plan.md) |
 | C11 | Hidalgo County Commissioners Court, Sept 2026 | FY2027 budget $439M; tax rate cut to $0.5691 per $100 from $0.5750 | | KRGV | VERIFIED-ish (older; context only) |
 | C12 | Harlingen City Commission, ~Dec 2026 (KRGV Dec 5) | Commerce Street widening, nearly $25M, federal/state, city ~2%; phase one E Buchanan to 77; start hoped Oct 2027, 18-24 months; business concern | KRGV (Dec 5, 2026) | USED Ep25 + tt14 (Dec 17 22:20) |
+| C14 | Willacy County Commissioners Court (workshop Dec 15, 2026, Lyford CISD) | Soluna data center expansion; 15-yr abatement approved earlier for Kati One; second abatement application in progress (AI site) | Outcome of workshop not reported as of Dec 18 | KRGV (Dec 15) | USED Ep27 (d1-d3), tt19 |
 | C13 | Harlingen EDC (Dec 4, 2026) | 71-acre Medical District master plan ('Project Organic') proposed | KRGV (via search) | LEAD |

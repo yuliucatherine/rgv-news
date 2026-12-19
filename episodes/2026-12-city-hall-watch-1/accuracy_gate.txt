@@ -1,5 +1,6 @@
 ACCURACY GATE episodes/2026-12-city-hall-watch-1  post date 2026-12-19  PASS
 
+WARN visual: style 'commons_photo ()' also used in 2026-12-care-close-to-home; pick another for variety
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
   g1: status-word ['approved', 'plan to']

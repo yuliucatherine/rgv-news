@@ -525,5 +525,46 @@
   "style": "commons_photo",
   "episode": "2026-12-care-close-to-home",
   "credit": "Larry D. Moore, CC BY 4.0"
+ },
+ "demo/ep27/v_closeup_weslaco_texas18.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "mono",
+  "episode": "2026-12-weslaco-willacy-bay",
+  "config": "shots/ep27/closeup_weslaco_texas18.json"
+ },
+ "demo/ep27/v_closeup_lyford_main.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-weslaco-willacy-bay",
+  "config": "shots/ep27/closeup_lyford_main.json"
+ },
+ "demo/ep27/v_closeup_weslaco_airport.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-weslaco-willacy-bay",
+  "config": "shots/ep27/closeup_weslaco_airport.json"
+ },
+ "demo/ep27/v_closeup_lyford_main_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "day",
+  "episode": "2026-12-weslaco-willacy-bay",
+  "config": "shots/ep27/closeup_lyford_main_tt.json"
+ },
+ "demo/ep26/v_closeup_donna_salinas_tt.mp4": {
+  "framing": "close",
+  "style": "closeup_zoom",
+  "grade": "dusk",
+  "episode": "2026-12-care-close-to-home",
+  "config": "shots/ep26/closeup_donna_salinas_tt.json"
+ },
+ "assets/photos/ep27/ground/g_pi_lighthouse.jpg": {
+  "framing": "ground",
+  "style": "commons_photo",
+  "episode": "2026-12-weslaco-willacy-bay",
+  "credit": "Billy D. Wagner, CC BY-SA 4.0"
  }
 }

@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.99032,
+  26.14085
+ ],
+ "pin": "S Texas Blvd at 18th St, Weslaco",
+ "roads": "zip://data/geo/tl_2023_48215_roads.zip",
+ "grade": "mono",
+ "drift_deg": 7,
+ "start_m": 5500,
+ "end_m": 800,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "out": "demo/ep27/v_closeup_weslaco_texas18.mp4"
+}

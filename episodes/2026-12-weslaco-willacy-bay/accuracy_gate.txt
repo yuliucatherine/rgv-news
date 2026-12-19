@@ -1,0 +1,15 @@
+ACCURACY GATE episodes/2026-12-weslaco-willacy-bay  post date 2026-12-21  PASS
+
+WARN visual: style 'commons_photo ()' also used in 2026-12-city-hall-watch-1; pick another for variety
+WARN visual: style 'commons_photo ()' also used in 2026-12-care-close-to-home; pick another for variety
+
+Risky wording to read aloud once more (status, capacity, time words, superlatives):
+  w4: forecast ['expected']
+  d2: status-word ['approved']
+  d2: superlative ['first']
+  d3: forecast ['expects']
+  d3: superlative ['first', 'only']
+  g1: forecast ['project to']
+  g2: forecast ['expected']
+  m2: superlative ['first']
+  m3: forecast ['expect']

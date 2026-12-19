@@ -22,3 +22,4 @@ st17_ep23_new 2026-12-17 17:10 story id 468789834 uuid 1209379024924986551 (Dec 
 st18_ep24_new 2026-12-18 17:10 story id 470509911 uuid -8396592903533936205 (Dec 15 daily check)
 st19_ep25_new 2026-12-19 17:10 FB+IG story id 472170834 (Dec 16 daily check)
 st20_ep26_new 2026-12-20 17:10 FB+IG story id 473837837 (Dec 17 daily check)
+st21_ep27_new 2026-12-21 17:10 FB+IG story id 475408321 (Dec 18 daily check)

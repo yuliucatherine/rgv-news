@@ -611,6 +611,74 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt19_willacy_tax_break",
+   "date": "2026-12-20T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt19_willacy_tax_break.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-20T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "A data center near Lyford got a 15-year tax break. Its owner is preparing to apply for another\n\nAI narrator voice. Every number is sourced below.\n\nWillacy County approved a 15-year tax abatement for Soluna's first facility near Lyford, Kati One, which the company says is a fully running Bitcoin mining site. Across the road, work continues on a second site focused on AI, and Soluna has said it is working on an application for a second abatement; it expects about 40 permanent jobs. A county commissioner says the county's only role is whether to consider a tax break.\n\nWhat would you ask commissioners? Tell us below.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: KRGV (Dec 15, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Unanswered Questions\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Willacy #Lyford #DataCenter #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "A data center near Lyford got a 15-year tax break. Its owner is preparing to apply for another",
+     "isAigc": false
+    }
+   }
+  },
+  {
+   "name": "tt20_free_clinic",
+   "date": "2026-12-20T22:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt20_free_clinic.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-20T22:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "Free breast exams and birth control for uninsured Valley women. Next stop: Jan 13 in Donna\n\nAI narrator voice. Every number is sourced below.\n\nUT Health RGV's Healthy Mujeres mobile clinic offers free screenings, including breast exams and birth control, for qualifying uninsured women. It sees about 15 patients a stop; the next is Jan. 13 at the Valverde Flea Market, 935 W. Business Hwy 83, in Donna. Appointments are encouraged (833-887-4863), and walk-ins are welcome.\n\nKnow someone who needs this? Send it to them.\n\nFull breakdown on our YouTube channel: search RGV News.\n\nSource: KRGV (Dec 12, 2026). Close-up maps over USGS imagery with Census street names. Music: \"Inspired\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#Donna #WomensHealth #FreeClinic #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Free breast exams and birth control for uninsured Valley women. Next stop: Jan 13 in Donna",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

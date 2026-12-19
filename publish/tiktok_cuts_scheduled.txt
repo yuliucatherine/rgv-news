@@ -18,3 +18,5 @@ VALLEY WATCH #13 tt14_harlingen_commerce 2026-12-17T22:20 tiktok id=472171823 (D
 VALLEY WATCH #15 tt16_brownsville_drainage 2026-12-18T22:20 tiktok id=472201055 (Dec 16 daily check; card label re-rendered 'per Nov 3 report')
 VALLEY WATCH #16 tt17_cameron_wages 2026-12-19T18:20 tiktok id=473821014 (Dec 17 daily check)
 VALLEY WATCH #17 tt18_early_college 2026-12-19T22:20 tiktok id=473829150 (Dec 17 daily check)
+VALLEY WATCH #18 tt19_willacy_tax_break tiktok 2026-12-20T18:20 id=475402488
+VALLEY WATCH #19 tt20_free_clinic tiktok 2026-12-20T22:20 id=475407411

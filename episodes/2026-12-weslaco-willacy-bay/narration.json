@@ -1,0 +1,146 @@
+[
+ {
+  "id": "c00",
+  "script_id": "C00",
+  "chunk": "cold",
+  "text": "Weslaco is getting thirty-three million dollars for its sewer plant, and ten million of it never has to be paid back. Willacy County is weighing another tax break for a data center near Lyford. And a helicopter is dropping concrete reef balls into the bay near Port Isabel."
+ },
+ {
+  "id": "c01",
+  "script_id": "C01",
+  "chunk": "cold",
+  "text": "Here's who pays, who benefits, what's still unknown, and what it means for you."
+ },
+ {
+  "id": "w1",
+  "script_id": "W1",
+  "chunk": "s217_weslaco_sewer",
+  "text": "Weslaco's south wastewater plant treats about two and a half million gallons a day. A thirty-three million dollar package from the state is meant to take it to four and a half million."
+ },
+ {
+  "id": "w2",
+  "script_id": "W2",
+  "chunk": "s217_weslaco_sewer",
+  "text": "The money comes from the Texas Water Development Board's Clean Water State Revolving Fund: twenty-three million dollars in financing, plus ten million in principal forgiveness, money the city doesn't have to repay. The city says lower interest could save another seven and a half million over the life of the loan."
+ },
+ {
+  "id": "w3",
+  "script_id": "W3",
+  "chunk": "s217_weslaco_sewer",
+  "text": "Why would the state help pay for one city's sewer plant? Cleaner water leaving one town also benefits people downstream, so programs like this share the cost. State documents say the new plant is designed so treated water could be reused for irrigation."
+ },
+ {
+  "id": "w4",
+  "script_id": "W4",
+  "chunk": "s217_weslaco_sewer",
+  "text": "Construction is expected to start in twenty twenty-eight and wrap up in twenty thirty. Neither report mentions a change to sewer rates. The mayor says he wants the plant efficient, at a lower price, so the cost isn't a burden on residents."
+ },
+ {
+  "id": "a1",
+  "script_id": "A1",
+  "chunk": "s218_mid_valley_airport",
+  "text": "A new state study estimates Weslaco's Mid Valley Airport supports about one hundred jobs."
+ },
+ {
+  "id": "a2",
+  "script_id": "A2",
+  "chunk": "s218_mid_valley_airport",
+  "text": "The twenty twenty-six Texas Aviation Economic Impact Study, from TxDOT and the Texas A and M Transportation Institute, estimates seventeen million dollars a year in economic activity and five point six million in payroll."
+ },
+ {
+  "id": "a3",
+  "script_id": "A3",
+  "chunk": "s218_mid_valley_airport",
+  "text": "The study counts airport operations, aviation businesses, construction spending and visitors. The airport has a six-thousand-foot runway, with maintenance, fuel and customs clearance for pilots."
+ },
+ {
+  "id": "d1",
+  "script_id": "D1",
+  "chunk": "s219_willacy_data_center",
+  "text": "Near Lyford, Willacy County commissioners set a public workshop for December fifteenth on a data center expansion, so residents could ask about taxes, water and electricity."
+ },
+ {
+  "id": "d2",
+  "script_id": "D2",
+  "chunk": "s219_willacy_data_center",
+  "text": "Soluna's first site there, Kati One, is a Bitcoin mining facility the company says is fully running. The county approved a fifteen-year tax abatement for it. Across the road, work continues on a second site focused on artificial intelligence, and Soluna says it's working on an application for a second abatement."
+ },
+ {
+  "id": "d3",
+  "script_id": "D3",
+  "chunk": "s219_willacy_data_center",
+  "text": "Soluna expects about forty permanent jobs, and the first part of the A I site running by mid twenty twenty-eight. It plans closed-loop cooling that reuses the same water. Commissioner Ernesto Garcia says the county's only role is whether to consider a tax break."
+ },
+ {
+  "id": "r1",
+  "script_id": "R1",
+  "chunk": "s220_reef_balls",
+  "text": "A helicopter is lowering seven hundred forty concrete reef balls around three bird islands in the Bahia Grande, near Port Isabel, to slow erosion."
+ },
+ {
+  "id": "r2",
+  "script_id": "R2",
+  "chunk": "s220_reef_balls",
+  "text": "The Coastal Bend Bays and Estuaries Program says crews place about seventy to eighty a day, aiming to finish before birds nest in February. Flying them in avoids tearing up the bay bottom and seagrass."
+ },
+ {
+  "id": "r3",
+  "script_id": "R3",
+  "chunk": "s220_reef_balls",
+  "text": "The project manager told KRGV the approach was a little more economical. The National Fish and Wildlife Foundation is funding it, with support from the U.S. Fish and Wildlife Service. The total cost wasn't given."
+ },
+ {
+  "id": "g1",
+  "script_id": "G1",
+  "chunk": "s221_spi_gateway",
+  "text": "South Padre Island has started a one point two million dollar project to make the medians at the island's entrance greener and safer."
+ },
+ {
+  "id": "g2",
+  "script_id": "G2",
+  "chunk": "s221_spi_gateway",
+  "text": "Public Works says it adds native plants, lighting and more walkable medians, paid for by property taxes from designated areas of the island. The work is expected to take about three months."
+ },
+ {
+  "id": "m1",
+  "script_id": "M1",
+  "chunk": "s222_what_it_means",
+  "text": "So what does this mean for you?"
+ },
+ {
+  "id": "m2",
+  "script_id": "M2",
+  "chunk": "s222_what_it_means",
+  "text": "If you live in Weslaco, the sewer plant work is years away. The city plans a yearlong study first, to decide on upgrades and where it can cut costs."
+ },
+ {
+  "id": "m3",
+  "script_id": "M3",
+  "chunk": "s222_what_it_means",
+  "text": "If you live in Willacy County, a second Soluna tax break would have to come before commissioners. And if you're heading to the island, expect median work at the entrance for about three months."
+ },
+ {
+  "id": "x1",
+  "script_id": "X1",
+  "chunk": "close",
+  "text": "Our watch list: Weslaco's study, Soluna's second abatement request, and whether the reef balls are in before nesting season. Follow R G V News for what happens next."
+ },
+ {
+  "id": "t01",
+  "script_id": "T01",
+  "chunk": "tt19_willacy_tax_break",
+  "text": "A data center near Lyford already got a fifteen-year tax break from Willacy County. Now the company says it's working on an application for a second one."
+ },
+ {
+  "id": "t02",
+  "script_id": "T02",
+  "chunk": "tt19_willacy_tax_break",
+  "text": "The first abatement went to Soluna's Bitcoin site, Kati One. Across the road, work continues on a second site focused on A I, and Soluna expects about forty permanent jobs."
+ },
+ {
+  "id": "t03",
+  "script_id": "T03",
+  "chunk": "tt19_willacy_tax_break",
+  "text": "A county commissioner says the county's only role is whether to consider a tax break. What would you ask commissioners? Follow for what happens next."
+ }
+]

@@ -159,3 +159,11 @@ The Shorts task (Dec 20 17:30) schedules 3-4 of s212-s216. Claims checked Dec 17
 - s216 talks to investors/landlords: never TikTok.
 # Dec 18 (Ep24 Shorts task): Ep24 live https://www.youtube.com/watch?v=2QfQy5SMR_I. Scheduled s201 Dec 18 18:20 (FB/IG/YT), s202 Dec 20 10:20 (FB/YT); ids in ep24_shorts_scheduled.txt. a/b rows re-dated Dec 18 (BLS figures unchanged until ~March).
 - Ep24 queued: s204_home_sales HOLD (h3 says "November's numbers come out later this month"; statewide November sales were reported Dec 10, so Valley MSA data may already be out: confirm or re-cut h3). s203_fuel_prices HOLD (AAA Dec 4 prices; re-check current AAA Texas averages before posting; Mercedes close-up shared with s202, so not before Dec 22 10:20). s205_what_it_means (San Benito + McAllen close-ups; not within 2 days of s201 Dec 18 or s204; mentions fuel/home-sales trends: re-check f/h rows; never TikTok).
+## Dec 18 daily check
+- Scheduled: s190_valley_drop (Ep22) Dec 20 12:20 (FB/IG 475394929, YT 475395406); a rows re-dated Dec 18 (no new TEA data).
+- Dec 19 12:20-16:20 left open: no queued Short eligible (s189/s193 earliest Dec 20; s200 Dec 20 10:20+; s197 Dec 20 22:20+; s199 Dec 21+).
+- Dec 20 14:20/16:20 left open on purpose: remaining queue is health (s189, s200) or education right after s190; Ep26 health Shorts need the evening room.
+- TikTok #18 tt19 Willacy tax break (Dec 20 18:20, 475402488), #19 tt20 free clinic (Dec 20 22:20, 475407411): Ep26 s214 not before Dec 22 22:20.
+## Ep27 (Weslaco, Willacy and the Bay) Shorts, rendering Dec 18 (episodes/2026-12-weslaco-willacy-bay/shorts.sh; R2 shorts/2026-12-18 + covers; builder publish/make_ep27_shorts.py <url> <slots> 2026-12-18)
+The Shorts task trig_01PRT7UQqBNqkzqVjFhGXaK5 (Dec 21 17:30) schedules 3-4 of s217-s222. Claims checked Dec 18 (valid through Dec 21).
+- s219 not before Dec 22 18:20 (tt19 same story); s219/s222 share Lyford close-up; s220/s221 share lighthouse photo (2+ days apart); s217 = env-econ main topic.

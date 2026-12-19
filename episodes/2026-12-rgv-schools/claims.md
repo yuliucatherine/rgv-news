@@ -8,13 +8,13 @@ Neutral: causes attributed to officials/TEA; ESA program described without judgm
 | c00 | 'Now' / 'are closing' (closures took effect for 2026-27) | status-word | KRGV (Jan 2026; Apr 17, 2026) | 2026-12-13 |
 | c00 | 'in a single school year' / 'Now' | time-word | as above | 2026-12-13 |
 | c01 | framing | status-word | as below | 2026-12-13 |
-| a1 | ESC Region One (Rio Grande Valley) public school enrollment fell ~11,400 students (-2.6%) in 2025-26 | fact | Texas 2036 enrollment report (May 2026), via Texas Tribune / Community Impact (May 11-12, 2026) | 2026-12-16 |
-| a1 | 'in the 2025-26 school year' | time-word | as above | 2026-12-16 |
-| a2 | Texas 2036: Region One among the hardest-hit of 20 ESC regions by percentage (with Region 16 -3%, Region 18 -3.1%) | fact | Texas 2036 (May 2026) | 2026-12-16 |
-| a2 | 'one of the steepest' (attributed) | status-word | as above | 2026-12-16 |
-| a3 | Preliminary TEA data (SBOE, Nov 18, 2026): ~135,000 fewer Texas public school students in fall 2026; largest one-year drop on record; official count reported in February | fact | TPR/KERA (Nov 19, 2026); Fox 4 / CBS Austin (Nov 2026) | 2026-12-16 |
-| a3 | 'Preliminary' / 'largest ... on record' (attributed to state data) | status-word | as above | 2026-12-16 |
-| a3 | 'in November' / 'this fall' / 'comes in February' | time-word | as above | 2026-12-16 |
+| a1 | ESC Region One (Rio Grande Valley) public school enrollment fell ~11,400 students (-2.6%) in 2025-26 | fact | Texas 2036 enrollment report (May 2026), via Texas Tribune / Community Impact (May 11-12, 2026) | 2026-12-18 |
+| a1 | 'in the 2025-26 school year' | time-word | as above | 2026-12-18 |
+| a2 | Texas 2036: Region One among the hardest-hit of 20 ESC regions by percentage (with Region 16 -3%, Region 18 -3.1%) | fact | Texas 2036 (May 2026) | 2026-12-18 |
+| a2 | 'one of the steepest' (attributed) | status-word | as above | 2026-12-18 |
+| a3 | Preliminary TEA data (SBOE, Nov 18, 2026): ~135,000 fewer Texas public school students in fall 2026; largest one-year drop on record; official count reported in February | fact | TPR/KERA (Nov 19, 2026); Fox 4 / CBS Austin (Nov 2026) | 2026-12-18 |
+| a3 | 'Preliminary' / 'largest ... on record' (attributed to state data) | status-word | as above | 2026-12-18 |
+| a3 | 'in November' / 'this fall' / 'comes in February' | time-word | as above | 2026-12-18 |
 | b1 | La Joya ISD board voted to close four campuses starting 2026-27; district projected savings up to $27.2M | fact | KRGV (Jan 21-22, 2026; Nov 2025 proposal) | 2026-12-16 |
 | b1 | 'voted to close' / 'starting this school year' / 'could save' | status-word | as above; no reversal found Dec 13, 2026 | 2026-12-16 |
 | b1 | 'this school year' | time-word | as above | 2026-12-16 |

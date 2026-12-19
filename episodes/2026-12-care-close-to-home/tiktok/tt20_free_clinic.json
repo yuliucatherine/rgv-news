@@ -1,0 +1,78 @@
+{
+ "timeline": "episodes/2026-12-care-close-to-home/timeline.json",
+ "blocks": [
+  {
+   "narr": "t04",
+   "visuals": [
+    {
+     "video": "demo/ep26/v_closeup_donna_salinas_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t05",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Next Healthy Mujeres stop, Donna",
+      "big": "Jan 13",
+      "lines": [
+       "Valverde Flea Market, 935 W. Business 83",
+       "walk-ins welcome"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t06",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Healthy Mujeres booking",
+      "big": "833-887-4863",
+      "lines": [
+       "UT Health RGV mobile clinic",
+       "free for qualifying uninsured women"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt20_free_clinic.mp4",
+ "hook": [
+  "FREE CLINIC FOR",
+  "UNINSURED WOMEN"
+ ],
+ "series": "VALLEY WATCH #19",
+ "credit": "Source: KRGV (Dec 12, 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection in Donna, not the clinic)",
+ "music": {
+  "track": "assets/music/Inspired.mp3",
+  "offset": 30
+ },
+ "question": "Know someone who needs this?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

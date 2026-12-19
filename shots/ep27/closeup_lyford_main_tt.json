@@ -1,0 +1,21 @@
+{
+ "center": [
+  -97.79002,
+  26.41025
+ ],
+ "pin": "W Main St at US 77 Bus, Lyford",
+ "roads": "zip://data/geo/tl_2023_48489_roads.zip",
+ "grade": "day",
+ "drift_deg": 8,
+ "start_m": 5000,
+ "end_m": 650,
+ "seconds": 16,
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "label_below_m": 2600,
+ "max_labels": 6,
+ "out": "demo/ep27/v_closeup_lyford_main_tt.mp4"
+}

@@ -1,0 +1,22 @@
+{
+ "photo": "demo/ep27/thumb_bg.jpg",
+ "crop": [
+  0,
+  0,
+  1920,
+  1080
+ ],
+ "chip": "VALLEY BRIEF",
+ "kicker": "WESLACO",
+ "number": "$33M",
+ "headline": [
+  "SEWER PLANT PLAN:",
+  "$10M NEVER REPAID"
+ ],
+ "sub": "Plus a data center tax break question in Willacy and reef balls.",
+ "pad_color": [
+  25,
+  36,
+  56
+ ]
+}

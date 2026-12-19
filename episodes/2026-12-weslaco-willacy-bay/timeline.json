@@ -1,0 +1,618 @@
+{
+ "fps": 60,
+ "trim_narration": true,
+ "lively": true,
+ "source_tags": true,
+ "out": "demo/ep27/episode27.mp4",
+ "audio_dir": "episodes/2026-12-weslaco-willacy-bay/audio",
+ "narration_json": "episodes/2026-12-weslaco-willacy-bay/narration.json",
+ "music": {
+  "level_lufs": -27,
+  "segments": [
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 0,
+    "offset": 40
+   },
+   {
+    "track": "assets/music/Dreamer.mp3",
+    "chapter": 1,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/Rising_Tide.mp3",
+    "chapter": 2,
+    "offset": 30
+   },
+   {
+    "track": "assets/music/Unanswered_Questions.mp3",
+    "chapter": 3,
+    "offset": 90
+   },
+   {
+    "track": "assets/music/Inspired.mp3",
+    "chapter": 4,
+    "offset": 20
+   },
+   {
+    "track": "assets/music/I_Can_Feel_it_Coming.mp3",
+    "chapter": 5,
+    "offset": 70
+   },
+   {
+    "track": "assets/music/Deliberate_Thought.mp3",
+    "chapter": 6,
+    "offset": 100
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "narr": "c00",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_weslaco_texas18.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "chapter": "Cold open: Weslaco, Willacy and the Bay",
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "c01",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WESLACO, WILLACY AND THE BAY",
+      "items": [
+       "Weslaco's $33M sewer plan",
+       "An airport's estimated payroll",
+       "A second data center tax break?",
+       "Reef balls near Port Isabel",
+       "South Padre's new entrance"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Border Business; KRGV",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 1",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 1",
+      "title": "WHO PAYS FOR A SEWER PLANT",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 1: Weslaco's $33 million sewer plant plan",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "w1",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_weslaco_texas18.mp4",
+     "ss": 6.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w2",
+   "visuals": [
+    {
+     "card": {
+      "type": "bars",
+      "title": "WHERE WESLACO'S $33M COMES FROM",
+      "rows": [
+       [
+        "State financing",
+        23,
+        "$23M"
+       ],
+       [
+        "Forgiven",
+        10,
+        "$10M"
+       ]
+      ],
+      "accent": "teal",
+      "note": "Forgiven = principal the city does not repay (TWDB Clean Water State Revolving Fund)"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 11, 2026); KRGV (Dec 18, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHY THE STATE SHARES THE COST",
+      "items": [
+       "Clean water helps people downstream too",
+       "Plant designed so treated water",
+       "could be reused for irrigation (state documents)"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 11, 2026); KRGV (Dec 18, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "w4",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Construction expected",
+      "big": "2028-2030",
+      "lines": [
+       "a yearlong study comes first",
+       "no sewer rate change in either report"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 11, 2026); KRGV (Dec 18, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 2",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 2",
+      "title": "AN AIRPORT'S PAYCHECKS",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 2: Mid Valley Airport's estimated impact",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "a1",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_weslaco_airport.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Estimated yearly economic activity",
+      "big": "$17M",
+      "lines": [
+       "about 100 jobs, $5.6M payroll (estimates)",
+       "TxDOT + Texas A&M Transportation Institute"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 11, 2026), citing the 2026 Texas Aviation Economic Impact Study",
+   "credit_y": 1000
+  },
+  {
+   "narr": "a3",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_weslaco_airport.mp4",
+     "ss": 3.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 3",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 3",
+      "title": "A SECOND TAX BREAK?",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 3: Willacy County and Soluna's data center near Lyford",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "d1",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_lyford_main.mp4",
+     "ss": 0.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "SOLUNA NEAR LYFORD",
+      "items": [
+       "Kati One (Bitcoin): 15-year abatement, approved",
+       "Second site (A.I.): across the road",
+       "Second abatement: application in progress"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "d3",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Permanent jobs Soluna expects",
+      "big": "about 40",
+      "lines": [
+       "first A.I. phase by mid-2028 (company)",
+       "closed-loop cooling reuses the same water"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 4",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 4",
+      "title": "REEF BALLS IN THE BAY",
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 4: Reef balls in the Bahia Grande near Port Isabel",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "r1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep27/ground/g_pi_lighthouse.jpg",
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Port Isabel Lighthouse (not the reef site) · Photo: Billy D. Wagner, CC BY-SA 4.0",
+   "credit_y": 1000
+  },
+  {
+   "narr": "r2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Concrete reef balls, by helicopter",
+      "big": "740",
+      "lines": [
+       "about 70-80 a day",
+       "goal: done before February nesting"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "r3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WHO PAYS",
+      "items": [
+       "National Fish and Wildlife Foundation",
+       "Support: U.S. Fish and Wildlife Service",
+       "Total cost: not given"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 5",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 5",
+      "title": "THE ISLAND'S NEW ENTRANCE",
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 5: South Padre Island's $1.2 million entrance project",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "g1",
+   "visuals": [
+    {
+     "image": "assets/photos/ep27/ground/g_pi_lighthouse.jpg",
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Port Isabel Lighthouse, on the way to the island (not the project site) · Photo: Billy D. Wagner, CC BY-SA 4.0",
+   "credit_y": 1000
+  },
+  {
+   "narr": "g2",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Entrance medians project",
+      "big": "$1.2M",
+      "lines": [
+       "native plants, lighting, walkable medians",
+       "about 3 months; paid by island-area property taxes"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: KRGV (Dec 15, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "label": "part 6",
+   "dur": 1.5,
+   "visuals": [
+    {
+     "card": {
+      "type": "section",
+      "tag": "PART 6",
+      "title": "WHAT IT MEANS FOR YOU",
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "chapter": "Part 6: What it means for you",
+   "pad": [
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "narr": "m1",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_lyford_main.mp4",
+     "ss": 7.0,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Imagery: USGS The National Map · Streets: U.S. Census TIGER/Line (pins mark intersections, not buildings)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m2",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "IF YOU LIVE IN WESLACO",
+      "items": [
+       "Plant work is years away",
+       "A yearlong study comes first"
+      ],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Source: Texas Border Business (Dec 11, 2026); KRGV (Dec 18, 2026)",
+   "credit_y": 1000
+  },
+  {
+   "narr": "m3",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "WILLACY AND THE ISLAND",
+      "items": [
+       "A 2nd tax break would go to commissioners",
+       "Entrance median work: about 3 months"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.15,
+    0.3
+   ],
+   "credit": "Sources: Texas Border Business; KRGV",
+   "credit_y": 1000
+  },
+  {
+   "narr": "x1",
+   "visuals": [
+    {
+     "card": {
+      "type": "list",
+      "title": "OUR WATCH LIST",
+      "items": [
+       "Weslaco's study",
+       "Soluna's second abatement request",
+       "Reef balls in before nesting"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.3,
+    1.5
+   ],
+   "credit": "Sources: Texas Border Business; KRGV",
+   "credit_y": 1000
+  }
+ ]
+}

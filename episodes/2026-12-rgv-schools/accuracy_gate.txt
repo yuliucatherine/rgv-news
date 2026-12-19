@@ -1,4 +1,4 @@
-ACCURACY GATE episodes/2026-12-rgv-schools  post date 2026-12-19  PASS
+ACCURACY GATE episodes/2026-12-rgv-schools  post date 2026-12-20  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):

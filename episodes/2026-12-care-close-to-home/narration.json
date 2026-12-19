@@ -130,5 +130,23 @@
   "script_id": "T03",
   "chunk": "tt18_early_college",
   "text": "The district says families saved ninety-six million dollars in tuition since 2013, but it hasn't shown the math. Would your kid do it? Follow for what happens next."
+ },
+ {
+  "id": "t04",
+  "script_id": "T04",
+  "chunk": "tt20_free_clinic",
+  "text": "If you're a woman in the Valley without insurance, you can get a free breast exam and birth control. The next stop is January thirteenth in Donna."
+ },
+ {
+  "id": "t05",
+  "script_id": "T05",
+  "chunk": "tt20_free_clinic",
+  "text": "U T Health R G V's Healthy Mujeres mobile clinic sees about fifteen patients a stop. It'll be at the Valverde Flea Market on West Business eighty-three, and walk-ins are welcome."
+ },
+ {
+  "id": "t06",
+  "script_id": "T06",
+  "chunk": "tt20_free_clinic",
+  "text": "Appointments are encouraged, and the booking number is on screen. Know someone who needs this? Send it to them, and follow for more."
  }
 ]

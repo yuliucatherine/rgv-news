@@ -2,12 +2,3 @@ ACCURACY GATE episodes/2026-12-care-close-to-home  post date 2026-12-20  PASS
 
 
 Risky wording to read aloud once more (status, capacity, time words, superlatives):
-  c00: status-word ['planned']
-  c00: superlative ['first']
-  h1: forecast ['will cost']
-  h2: status-word ['approved']
-  h2: superlative ['largest']
-  e1: time-word ['now']
-  e1: superlative ['first']
-  k1: time-word ['this fall']
-  m1: superlative ['first']

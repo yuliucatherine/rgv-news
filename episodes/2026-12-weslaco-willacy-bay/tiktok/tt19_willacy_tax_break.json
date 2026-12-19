@@ -1,0 +1,78 @@
+{
+ "timeline": "episodes/2026-12-weslaco-willacy-bay/timeline.json",
+ "blocks": [
+  {
+   "narr": "t01",
+   "visuals": [
+    {
+     "video": "demo/ep27/v_closeup_lyford_main_tt.mp4",
+     "ss": 0.5,
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Soluna near Lyford",
+      "big": "15 years",
+      "lines": [
+       "first tax abatement: approved",
+       "second (A.I. site): application in progress"
+      ],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "t03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Willacy County's role, per a commissioner",
+      "big": "Tax break?",
+      "lines": [
+       "consider one, or not",
+       "about 40 permanent jobs expected (company)"
+      ],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt19_willacy_tax_break.mp4",
+ "hook": [
+  "A 2ND TAX BREAK",
+  "FOR A DATA CENTER?"
+ ],
+ "series": "VALLEY WATCH #18",
+ "credit": "Source: KRGV (Dec 15, 2026) \u00b7 Imagery: USGS The National Map \u00b7 Streets: U.S. Census TIGER/Line (pin marks an intersection in Lyford, not the data center)",
+ "music": {
+  "track": "assets/music/Unanswered_Questions.mp3",
+  "offset": 40
+ },
+ "question": "What would you ask commissioners?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

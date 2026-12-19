@@ -32,11 +32,11 @@ PLACES = {
     "Cameron": ["brownsville", "harlingen", "starbase", "boca chica", "port isabel", "south padre", "rio hondo",
                 "san benito", "los fresnos", "laguna madre", "sh 4", "state highway 4", "cameron county",
                 "port of harlingen", "queen isabella", "valley international airport", "fluidstack", "saronic",
-                "rio grande lng", "texas lng"],
+                "rio grande lng", "texas lng", "bahia grande"],
     "Hidalgo": ["mcallen", "pharr", "donna", "edinburg", "mission", "weslaco", "alamo", "san juan",
                 "hidalgo county", "anzalduas", "sharyland", "mercedes", "la joya", "palmview", "penitas"],
     "Starr": ["rio grande city", "starr county", "roma"],
-    "Willacy": ["raymondville", "willacy"],
+    "Willacy": ["raymondville", "willacy", "lyford", "sebastian", "port mansfield"],
     "Mexico": ["reynosa", "matamoros", "tamaulipas", "nuevo leon", "monterrey", "across the river", "maquila"],
 }
 # words that must never be on screen while the line talks about the other thing

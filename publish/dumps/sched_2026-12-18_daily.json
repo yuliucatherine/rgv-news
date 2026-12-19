@@ -1,0 +1,125 @@
+{
+ "data": [
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-18T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Brownsville is replacing its $6.25 resaca fee. Businesses could pay more drainage",
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "tiktokData": {
+    "title": "Brownsville is replacing its $6.25 resaca fee. Businesses could pay more drainage"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-19T10:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "UTRGV's medical school welcomed 56 new students. 35 grew up in the Valley",
+   "facebookData": {
+    "type": "REEL",
+    "title": "UTRGV's medical school welcomed 56 new students. 35 grew up in the Valley"
+   },
+   "youtubeData": {
+    "type": "short",
+    "title": "UTRGV's medical school welcomed 56 new students. 35 grew up in the Valley"
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    },
+    {
+     "network": "youtube"
+    }
+   ]
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-19T18:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Cameron County paychecks grew fastest among big Texas counties. wages",
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "tiktokData": {
+    "title": "Cameron County paychecks grew fastest among big Texas counties. wages"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-19T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "227 Pharr high schoolers are up for college degrees and certificates this fall",
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "tiktokData": {
+    "title": "227 Pharr high schoolers are up for college degrees and certificates this fall"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-20T10:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Hidalgo County's average weekly wage is $873, the lowest among big Texas counties",
+   "facebookData": {
+    "type": "REEL",
+    "title": "Hidalgo County's average weekly wage is $873, the lowest among big Texas counties"
+   },
+   "youtubeData": {
+    "type": "short",
+    "title": "Hidalgo County's average weekly wage is $873, the lowest among big Texas counties"
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    },
+    {
+     "network": "youtube"
+    }
+   ]
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-20T18:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "A data center near Lyford got a 15-year tax break. Now Soluna wants a second one",
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "tiktokData": {
+    "title": "A data center near Lyford got a 15-year tax break. Now Soluna wants a second one"
+   }
+  },
+  {
+   "publicationDate": {
+    "dateTime": "2026-12-20T22:20:00",
+    "timezone": "America/Chicago"
+   },
+   "text": "Free breast exams and birth control for uninsured Valley women: next stop Jan 13 in Donna clinic",
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "tiktokData": {
+    "title": "Free breast exams and birth control for uninsured Valley women: next stop Jan 13 in Donna clinic"
+   }
+  }
+ ]
+}

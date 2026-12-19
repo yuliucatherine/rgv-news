@@ -100,6 +100,16 @@ CUTS = [
   "Would your kid do early college? Tell us below.",
   "Source: Texas Border Business (Dec 7, 2026), PSJA ISD figures; 2025 TAPR.", "Deliberate Thought",
   "#Pharr #EarlyCollege #Schools #RioGrandeValley #Texas"),
+ ("tt19_willacy_tax_break", "2026-12-20T18:20:00", "A data center near Lyford got a 15-year tax break. Its owner is preparing to apply for another",
+  "Willacy County approved a 15-year tax abatement for Soluna's first facility near Lyford, Kati One, which the company says is a fully running Bitcoin mining site. Across the road, work continues on a second site focused on AI, and Soluna has said it is working on an application for a second abatement; it expects about 40 permanent jobs. A county commissioner says the county's only role is whether to consider a tax break.",
+  "What would you ask commissioners? Tell us below.",
+  "Source: KRGV (Dec 15, 2026).", "Unanswered Questions",
+  "#Willacy #Lyford #DataCenter #RioGrandeValley #Texas"),
+ ("tt20_free_clinic", "2026-12-20T22:20:00", "Free breast exams and birth control for uninsured Valley women. Next stop: Jan 13 in Donna",
+  "UT Health RGV's Healthy Mujeres mobile clinic offers free screenings, including breast exams and birth control, for qualifying uninsured women. It sees about 15 patients a stop; the next is Jan. 13 at the Valverde Flea Market, 935 W. Business Hwy 83, in Donna. Appointments are encouraged (833-887-4863), and walk-ins are welcome.",
+  "Know someone who needs this? Send it to them.",
+  "Source: KRGV (Dec 12, 2026).", "Inspired",
+  "#Donna #WomensHealth #FreeClinic #RioGrandeValley #Texas"),
 ]
 out = []
 NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant"}   # Dec 14: photo + cards only

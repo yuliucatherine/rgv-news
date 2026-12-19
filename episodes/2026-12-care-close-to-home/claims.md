@@ -53,3 +53,9 @@ Researched Dec 17 (see research.md). Chunked. Neutral: hospital and district cla
 | hook:s214_free_clinic | KRGV (Dec 12, 2026): free screenings for uninsured women; next Jan 13 in Donna | headline-ok | KRGV, Dec 12, 2026 | 2026-12-17 |
 | hook:s215_early_college | TBB (Dec 7, 2026): 227 candidates (+30.5%); district's $96M claim attributed | headline-ok | Texas Border Business, Dec 7, 2026 | 2026-12-17 |
 | hook:s216_what_it_means | recap of s212-s215 | headline-ok | as above | 2026-12-17 |
+| t04 | Free breast exams and birth control for qualifying uninsured women; next stop Jan 13 in Donna | fact | KRGV (Dec 12, 2026) | 2026-12-18 |
+| t04 | 'next stop is January thirteenth' | time-word | KRGV (Dec 12, 2026) | 2026-12-18 |
+| t05 | Healthy Mujeres (UT Health RGV) sees ~15 patients a stop; Valverde Flea Market, 935 W. Business Hwy 83, Donna; walk-ins welcome | fact | KRGV (Dec 12, 2026) | 2026-12-18 |
+| t05 | 'It'll be at' | forecast | KRGV (Dec 12, 2026) | 2026-12-18 |
+| t06 | Appointments encouraged; booking number 833-887-4863 shown on screen | fact | KRGV (Dec 12, 2026) | 2026-12-18 |
+| hook:tt20_free_clinic | KRGV (Dec 12, 2026): free screenings incl. breast exams and birth control for qualifying uninsured women; next stop Jan 13, Donna -> 'Free clinic for uninsured women' says no more than the source | headline-ok | KRGV, Dec 12, 2026 | 2026-12-18 |
