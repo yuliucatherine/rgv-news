@@ -566,5 +566,11 @@
   "style": "commons_photo",
   "episode": "2026-12-weslaco-willacy-bay",
   "credit": "Billy D. Wagner, CC BY-SA 4.0"
+ },
+ "assets/photos/yasked/ground/g_timber_frame.jpg": {
+  "framing": "ground",
+  "style": "commons_photo",
+  "episode": "2026-12-you-asked-homes",
+  "credit": "L Maule, CC BY-SA 4.0"
  }
 }

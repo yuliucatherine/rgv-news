@@ -110,12 +110,19 @@ CUTS = [
   "Know someone who needs this? Send it to them.",
   "Source: KRGV (Dec 12, 2026).", "Inspired",
   "#Donna #WomensHealth #FreeClinic #RioGrandeValley #Texas"),
+ ("tt21_cardboard_homes", "2026-12-21T18:20:00", "You asked: new homes use the same wood and drywall. So what changed, and why 'cardboard homes'?",
+  "A viewer asked why new houses get called cardboard homes when they still use wood framing, drywall and shingles. Most changes are hidden: since Sept. 1, 2016, Texas has required new one- and two-family homes to meet the 2015 edition of its energy rules (cities can adopt newer ones), and federal minimums for new central air conditioners in the South rose in 2015 and again in 2023. The cardboard jab usually means OSB wall panels (pressed wood strands) or rushed finishes, which vary by builder. Buying an older home? U.S. production and import of R-22 refrigerant ended in 2020, so ask what the AC runs on. Either way, get an inspection.",
+  "What should we explain next? Tell us below.",
+  "Sources: Texas Comptroller SECO (single-family energy code, effective Sept. 1, 2016); U.S. DOE central AC standards (2015, 2023); U.S. EPA HCFC-22 phaseout guide. Photo: L Maule, CC BY-SA 4.0, via Wikimedia Commons (New Zealand, not the Valley).", "Dreamer",
+  "#YouAsked #Homes #RealEstate #RioGrandeValley #Texas"),
 ]
 out = []
-NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant"}   # Dec 14: photo + cards only
+NO_MAPS = {"tt11_private_school_pay", "tt12_air_permit", "tt13_mission_plant", "tt21_cardboard_homes"}   # Dec 14: photo + cards only
+NO_YT = {"tt21_cardboard_homes"}
 for n, when, title, body, q, src, track, tags in CUTS:
     assert len(title) <= 100, title
-    text = (f"{title}\n\n{trust_line.TRUST_SHORT}\n\n{body}\n\n{q}\n\n{YT}\n\n"
+    yt = "" if n in NO_YT else f"{YT}\n\n"   # Dec 19: YOU ASKED cuts with no episode behind them skip the YouTube line
+    text = (f"{title}\n\n{trust_line.TRUST_SHORT}\n\n{body}\n\n{q}\n\n{yt}"
             f"{src}{'' if n in NO_MAPS else ' Close-up maps over USGS imagery with Census street names.'} {MUS.format(track)} {TAIL}\n\n{tags}")
     p = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentText": "", "hasNotReadNotes": False,
          "media": [f"{R2}/tiktok/{DAY}/{n}.mp4"], "mediaAltText": [],

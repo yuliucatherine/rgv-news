@@ -679,6 +679,40 @@
      "isAigc": false
     }
    }
+  },
+  {
+   "name": "tt21_cardboard_homes",
+   "date": "2026-12-21T18:20:00",
+   "social": {
+    "autoPublish": true,
+    "descendants": [],
+    "draft": false,
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://pub-d5fcbef93b824664bb534c8643fb48b4.r2.dev/tiktok/2026-12-10/tt21_cardboard_homes.mp4"
+    ],
+    "mediaAltText": [],
+    "publicationDate": {
+     "dateTime": "2026-12-21T18:20:00",
+     "timezone": "America/Chicago"
+    },
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "text": "You asked: new homes use the same wood and drywall. So what changed, and why 'cardboard homes'?\n\nAI narrator voice. Every number is sourced below.\n\nA viewer asked why new houses get called cardboard homes when they still use wood framing, drywall and shingles. Most changes are hidden: since Sept. 1, 2016, Texas has required new one- and two-family homes to meet the 2015 edition of its energy rules (cities can adopt newer ones), and federal minimums for new central air conditioners in the South rose in 2015 and again in 2023. The cardboard jab usually means OSB wall panels (pressed wood strands) or rushed finishes, which vary by builder. Buying an older home? U.S. production and import of R-22 refrigerant ended in 2020, so ask what the AC runs on. Either way, get an inspection.\n\nWhat should we explain next? Tell us below.\n\nSources: Texas Comptroller SECO (single-family energy code, effective Sept. 1, 2016); U.S. DOE central AC standards (2015, 2023); U.S. EPA HCFC-22 phaseout guide. Photo: L Maule, CC BY-SA 4.0, via Wikimedia Commons (New Zealand, not the Valley). Music: \"Dreamer\" by Kevin MacLeod (incompetech.com), CC BY 4.0. Narration is AI-generated. Not financial advice.\n\n#YouAsked #Homes #RealEstate #RioGrandeValley #Texas",
+    "providers": [
+     {
+      "network": "tiktok"
+     }
+    ],
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "You asked: new homes use the same wood and drywall. So what changed, and why 'cardboard homes'?",
+     "isAigc": false
+    }
+   }
   }
  ]
 }

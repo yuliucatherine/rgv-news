@@ -1,0 +1,91 @@
+{
+ "timeline": "episodes/2026-12-you-asked-homes/timeline.json",
+ "blocks": [
+  {
+   "narr": "y01",
+   "visuals": [
+    {
+     "image": "assets/photos/yasked/ground/g_timber_frame.jpg",
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "y02",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "Texas energy rules for new homes: 2015 edition",
+      "big": "Since 2016",
+      "lines": [],
+      "accent": "teal"
+     },
+     "weight": 1.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Federal AC efficiency minimums raised in the South",
+      "big": "2015 + 2023",
+      "lines": [],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  },
+  {
+   "narr": "y03",
+   "visuals": [
+    {
+     "card": {
+      "type": "stat",
+      "label": "\"Cardboard\" usually means OSB wall panels or rushed finishes",
+      "big": "OSB?",
+      "lines": [],
+      "accent": "orange"
+     },
+     "weight": 1.0
+    },
+    {
+     "card": {
+      "type": "stat",
+      "label": "Older home? Ask if the AC uses R-22 (phased out 2020)",
+      "big": "R-22",
+      "lines": [],
+      "accent": "blue"
+     },
+     "weight": 1.0
+    }
+   ],
+   "pad": [
+    0.12,
+    0.2
+   ]
+  }
+ ],
+ "out": "demo/tiktok/tt21_cardboard_homes.mp4",
+ "hook": [
+  "NEW HOMES:",
+  "\"CARDBOARD\"?"
+ ],
+ "series": "YOU ASKED",
+ "credit": "Sources: Texas SECO (2016 energy code); U.S. DOE AC standards (2015, 2023); U.S. EPA R-22 phaseout \u00b7 Photo: L Maule, CC BY-SA 4.0 (New Zealand, not the Valley)",
+ "music": {
+  "track": "assets/music/Dreamer.mp3",
+  "offset": 100
+ },
+ "question": "What should we explain next?",
+ "end_text": "Follow RGV News for the next one",
+ "layout": "full",
+ "cap_chars": 18
+}

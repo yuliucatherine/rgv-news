@@ -241,3 +241,4 @@ Metricool TKPO metrics pulled Dec 17 (full-watch rate and avg watch time came ba
 - TikTok: VALLEY WATCH #18 tt19 Willacy tax break (Dec 20 18:20, 475402488; Lyford _tt close-up), #19 tt20 Donna free clinic (Dec 20 22:20, 475407411; Donna _tt close-up). Ep26 Shorts task updated: s214 not before Dec 22 22:20.
 - Gate now knows Lyford/Sebastian/Port Mansfield (Willacy) and Bahia Grande (Cameron).
 - Ep27 Shorts s217-s222 rendered, QC'd (no freezes) and on R2 shorts/2026-12-18 + covers (publish/ep27_shorts_r2.log).
+- Dec 19 (owner request): YOU ASKED TikTok tt21 "cardboard homes" (viewer questions on the McAllen homes-for-sale Short s29), Dec 21 18:20 (476339790). episodes/2026-12-you-asked-homes (own claims: SECO 2015 energy rules effective Sept 1, 2016; DOE 2015/2023 AC minimums; EPA R-22 production/import end 2020). Photo-only (NO_MAPS), no YouTube line (NO_YT). Dec 21 22:20 TikTok slot still open. Owner pasted the two comment replies drafted Dec 18-19.
