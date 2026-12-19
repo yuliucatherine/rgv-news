@@ -164,6 +164,6 @@ The Shorts task (Dec 20 17:30) schedules 3-4 of s212-s216. Claims checked Dec 17
 - Dec 19 12:20-16:20 left open: no queued Short eligible (s189/s193 earliest Dec 20; s200 Dec 20 10:20+; s197 Dec 20 22:20+; s199 Dec 21+).
 - Dec 20 14:20/16:20 left open on purpose: remaining queue is health (s189, s200) or education right after s190; Ep26 health Shorts need the evening room.
 - TikTok #18 tt19 Willacy tax break (Dec 20 18:20, 475402488), #19 tt20 free clinic (Dec 20 22:20, 475407411): Ep26 s214 not before Dec 22 22:20.
-## Ep27 (Weslaco, Willacy and the Bay) Shorts, rendering Dec 18 (episodes/2026-12-weslaco-willacy-bay/shorts.sh; R2 shorts/2026-12-18 + covers; builder publish/make_ep27_shorts.py <url> <slots> 2026-12-18)
+## Ep27 (Weslaco, Willacy and the Bay) Shorts, rendered Dec 18 (all 6 + covers R2_OK; QC: no freezes; s222 cover re-cut on the Lyford close-up) (episodes/2026-12-weslaco-willacy-bay/shorts.sh; R2 shorts/2026-12-18 + covers; builder publish/make_ep27_shorts.py <url> <slots> 2026-12-18)
 The Shorts task trig_01PRT7UQqBNqkzqVjFhGXaK5 (Dec 21 17:30) schedules 3-4 of s217-s222. Claims checked Dec 18 (valid through Dec 21).
 - s219 not before Dec 22 18:20 (tt19 same story); s219/s222 share Lyford close-up; s220/s221 share lighthouse photo (2+ days apart); s217 = env-econ main topic.

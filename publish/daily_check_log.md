@@ -240,3 +240,4 @@ Metricool TKPO metrics pulled Dec 17 (full-watch rate and avg watch time came ba
 - Shorts: s190 (Ep22 schools) Dec 20 12:20 FB/IG + YT. Dec 19 12:20-16:20 and Dec 20 14:20/16:20 left open (nothing eligible that passes variety/visual rules; health room left for Ep26 task).
 - TikTok: VALLEY WATCH #18 tt19 Willacy tax break (Dec 20 18:20, 475402488; Lyford _tt close-up), #19 tt20 Donna free clinic (Dec 20 22:20, 475407411; Donna _tt close-up). Ep26 Shorts task updated: s214 not before Dec 22 22:20.
 - Gate now knows Lyford/Sebastian/Port Mansfield (Willacy) and Bahia Grande (Cameron).
+- Ep27 Shorts s217-s222 rendered, QC'd (no freezes) and on R2 shorts/2026-12-18 + covers (publish/ep27_shorts_r2.log).
